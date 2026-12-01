@@ -1,41 +1,83 @@
-<!-- Lightbox globale per visualizzazione immagini HD -->
+<!-- Lightbox globale HD con Zoom (click / rotellina) e Pan (drag) -->
 <div
   id="image-lightbox"
   data-open="false"
   role="dialog"
   aria-modal="true"
-  class="fixed inset-0 z-[100] flex flex-col items-center justify-center gap-3 p-4 sm:p-8 bg-slate-950/90 backdrop-blur-xl opacity-0 pointer-events-none invisible transition-all duration-300 ease-out cursor-zoom-out"
+  class="fixed inset-0 z-[100] flex flex-col items-center justify-center gap-3 p-2 sm:p-4 bg-slate-950/92 backdrop-blur-xl opacity-0 pointer-events-none invisible transition-all duration-300 ease-out cursor-zoom-out select-none"
 >
+  <!-- Barra controlli Zoom in alto al centro -->
+  <div
+    data-lightbox-content
+    class="fixed top-4 left-1/2 -translate-x-1/2 z-20 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-slate-900/95 border border-white/15 backdrop-blur-xl shadow-2xl text-xs font-mono text-slate-200 cursor-default"
+  >
+    <button
+      id="lightbox-zoom-out"
+      type="button"
+      aria-label="Zoom out"
+      class="w-7 h-7 rounded-full hover:bg-slate-800 text-slate-300 hover:text-cyan-300 flex items-center justify-center font-bold transition cursor-pointer"
+    >
+      −
+    </button>
+    <span id="lightbox-zoom-level" class="min-w-[46px] text-center text-[11px] text-cyan-300 font-bold">
+      100%
+    </span>
+    <button
+      id="lightbox-zoom-in"
+      type="button"
+      aria-label="Zoom in"
+      class="w-7 h-7 rounded-full hover:bg-slate-800 text-slate-300 hover:text-cyan-300 flex items-center justify-center font-bold transition cursor-pointer"
+    >
+      +
+    </button>
+    <div class="w-[1px] h-4 bg-white/15 mx-0.5"></div>
+    <button
+      id="lightbox-zoom-reset"
+      type="button"
+      class="px-2 py-1 rounded-full hover:bg-slate-800 text-[11px] text-slate-400 hover:text-white transition cursor-pointer"
+    >
+      Reset
+    </button>
+  </div>
+
   <!-- Bottone chiudi in alto a destra -->
   <button
     id="lightbox-close-btn"
     type="button"
     aria-label="Close image preview"
-    class="fixed top-4 right-4 sm:top-6 sm:right-6 z-10 w-10 h-10 rounded-full bg-slate-900/90 border border-white/15 hover:border-cyan-400 text-slate-300 hover:text-white flex items-center justify-center text-lg shadow-2xl transition-all duration-200 cursor-pointer"
+    class="fixed top-4 right-4 sm:top-6 sm:right-6 z-20 w-10 h-10 rounded-full bg-slate-900/95 border border-white/15 hover:border-cyan-400 text-slate-300 hover:text-white flex items-center justify-center text-lg shadow-2xl transition-all duration-200 cursor-pointer"
   >
     ✕
   </button>
 
-  <!-- Cornice immagine centrata (scala fluida fino alla dimensione originale / limite schermo) -->
+  <!-- Cornice immagine centrata -->
   <div
     id="lightbox-frame"
-    class="relative max-w-[94vw] max-h-[84vh] flex items-center justify-center scale-95 transition-transform duration-300 ease-out pointer-events-none"
+    class="relative max-w-[96vw] max-h-[86vh] flex items-center justify-center scale-95 transition-transform duration-300 ease-out pointer-events-none"
   >
     <img
       id="lightbox-img"
       data-lightbox-content
       src=""
       alt=""
-      class="pointer-events-auto max-w-[94vw] max-h-[84vh] w-auto h-auto object-contain rounded-2xl border border-white/15 shadow-[0_25px_70px_rgba(0,0,0,0.9)] bg-slate-950 cursor-default select-none"
+      draggable="false"
+      class="pointer-events-auto max-w-[96vw] max-h-[86vh] w-auto h-auto object-contain rounded-2xl border border-white/15 shadow-[0_25px_70px_rgba(0,0,0,0.9)] bg-slate-950 cursor-zoom-in select-none will-change-transform"
     />
   </div>
 
-  <!-- Didascalia opzionale -->
-  <p
-    id="lightbox-caption"
+  <!-- Didascalia + Micro-suggerimento controlli -->
+  <div
     data-lightbox-content
-    class="hidden pointer-events-auto max-w-2xl text-center text-xs sm:text-sm font-mono text-slate-300 bg-slate-900/80 border border-white/10 px-4 py-1.5 rounded-full backdrop-blur-md"
-  ></p>
+    class="fixed bottom-4 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-1 max-w-[92vw] pointer-events-auto cursor-default"
+  >
+    <p
+      id="lightbox-caption"
+      class="hidden text-center text-xs sm:text-sm font-mono text-slate-200 bg-slate-900/90 border border-white/15 px-4 py-1.5 rounded-full backdrop-blur-md shadow-xl"
+    ></p>
+    <span class="text-[10px] font-mono text-slate-400/80 hidden sm:inline">
+      Click or scroll to zoom · Drag to pan · Click outside or Esc to close
+    </span>
+  </div>
 </div>
 
 <script>
@@ -45,19 +87,87 @@
     const lightboxImg = document.getElementById('lightbox-img') as HTMLImageElement | null;
     const captionEl = document.getElementById('lightbox-caption');
     const closeBtn = document.getElementById('lightbox-close-btn');
+    const zoomInBtn = document.getElementById('lightbox-zoom-in');
+    const zoomOutBtn = document.getElementById('lightbox-zoom-out');
+    const zoomResetBtn = document.getElementById('lightbox-zoom-reset');
+    const zoomLevelEl = document.getElementById('lightbox-zoom-level');
 
     if (!lightbox || !frame || !lightboxImg) return;
 
-    // Sposta su document.body per evitare che transform/backdrop-filter degli antenati blocchino fixed
     if (lightbox.parentElement !== document.body) {
       document.body.appendChild(lightbox);
+    }
+
+    let scale = 1;
+    let panX = 0;
+    let panY = 0;
+    let isDragging = false;
+    let justDragged = false;
+    let startX = 0;
+    let startY = 0;
+    let startPanX = 0;
+    let startPanY = 0;
+    let dragDistance = 0;
+
+    function applyTransform(smooth = true) {
+      if (!lightboxImg) return;
+      lightboxImg.style.transition = smooth ? 'transform 0.22s cubic-bezier(0.16, 1, 0.3, 1)' : 'none';
+      lightboxImg.style.transform = `translate3d(${panX}px, ${panY}px, 0) scale(${scale})`;
+      lightboxImg.style.cursor = scale > 1.02 ? (isDragging ? 'grabbing' : 'grab') : 'zoom-in';
+      if (zoomLevelEl) zoomLevelEl.textContent = `${Math.round(scale * 100)}%`;
+    }
+
+    function clampPan() {
+      if (!lightboxImg || scale <= 1) {
+        panX = 0;
+        panY = 0;
+        return;
+      }
+      const maxPanX = (lightboxImg.clientWidth * (scale - 1)) / 2 + 120;
+      const maxPanY = (lightboxImg.clientHeight * (scale - 1)) / 2 + 120;
+      panX = Math.max(-maxPanX, Math.min(maxPanX, panX));
+      panY = Math.max(-maxPanY, Math.min(maxPanY, panY));
+    }
+
+    function zoomAroundPoint(newScale: number, clientX?: number, clientY?: number, smooth = true) {
+      if (!lightboxImg) return;
+      const clamped = Math.max(1, Math.min(3.5, newScale));
+      if (clamped <= 1.02) {
+        scale = 1;
+        panX = 0;
+        panY = 0;
+        applyTransform(smooth);
+        return;
+      }
+
+      if (clientX !== undefined && clientY !== undefined) {
+        const rect = lightboxImg.getBoundingClientRect();
+        const visualCenterX = rect.left + rect.width / 2;
+        const visualCenterY = rect.top + rect.height / 2;
+        const ratio = clamped / scale - 1;
+        panX -= (clientX - visualCenterX) * ratio;
+        panY -= (clientY - visualCenterY) * ratio;
+      }
+
+      scale = clamped;
+      clampPan();
+      applyTransform(smooth);
     }
 
     function openLightbox(sourceImg: HTMLImageElement) {
       if (!lightbox || !frame || !lightboxImg) return;
 
-      lightboxImg.src = sourceImg.currentSrc || sourceImg.src;
+      const src = sourceImg.currentSrc || sourceImg.src;
+      const isSvg = src.toLowerCase().includes('.svg');
+
+      scale = 1;
+      panX = 0;
+      panY = 0;
+      applyTransform(false);
+
+      lightboxImg.src = src;
       lightboxImg.alt = sourceImg.alt || '';
+      lightboxImg.style.width = isSvg ? 'min(94vw, 1520px)' : '';
 
       const caption = sourceImg.getAttribute('data-caption') || sourceImg.alt || '';
       if (captionEl) {
@@ -81,8 +191,8 @@
       if (!lightbox || !frame || !lightboxImg) return;
 
       lightbox.dataset.open = 'false';
-      lightbox.classList.add('opacity-0', 'pointer-events-none');
-      lightbox.classList.remove('opacity-100', 'pointer-events-auto');
+      lightbox.classList.add('opacity-0', 'pointer-events-none', 'invisible');
+      lightbox.classList.remove('opacity-100', 'pointer-events-auto', 'visible');
       frame.classList.add('scale-95');
       frame.classList.remove('scale-100');
       document.body.style.overflow = '';
@@ -90,6 +200,11 @@
       setTimeout(() => {
         if (lightbox.dataset.open !== 'true') {
           lightboxImg.src = '';
+          lightboxImg.style.width = '';
+          scale = 1;
+          panX = 0;
+          panY = 0;
+          applyTransform(false);
         }
       }, 250);
     }
@@ -98,6 +213,10 @@
       lightbox.dataset.bound = 'true';
 
       lightbox.addEventListener('click', (e: MouseEvent) => {
+        if (justDragged) {
+          justDragged = false;
+          return;
+        }
         const target = e.target as HTMLElement;
         if (!target.closest('[data-lightbox-content]')) {
           closeLightbox();
@@ -107,6 +226,76 @@
       closeBtn?.addEventListener('click', (e) => {
         e.stopPropagation();
         closeLightbox();
+      });
+
+      zoomInBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        zoomAroundPoint(scale + 0.5);
+      });
+
+      zoomOutBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        zoomAroundPoint(scale - 0.5);
+      });
+
+      zoomResetBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        zoomAroundPoint(1);
+      });
+
+      lightbox.addEventListener('wheel', (e: WheelEvent) => {
+        if (lightbox.dataset.open !== 'true') return;
+        e.preventDefault();
+        const delta = e.deltaY < 0 ? 0.25 : -0.25;
+        zoomAroundPoint(scale + delta, e.clientX, e.clientY, false);
+      }, { passive: false });
+
+      lightboxImg.addEventListener('pointerdown', (e: PointerEvent) => {
+        if (e.button !== 0) return;
+        e.preventDefault();
+        isDragging = true;
+        dragDistance = 0;
+        startX = e.clientX;
+        startY = e.clientY;
+        startPanX = panX;
+        startPanY = panY;
+        lightboxImg.setPointerCapture(e.pointerId);
+        applyTransform(false);
+      });
+
+      lightboxImg.addEventListener('pointermove', (e: PointerEvent) => {
+        if (!isDragging) return;
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        dragDistance = Math.hypot(dx, dy);
+
+        if (scale > 1.02) {
+          panX = startPanX + dx;
+          panY = startPanY + dy;
+          clampPan();
+          applyTransform(false);
+        }
+      });
+
+      lightboxImg.addEventListener('pointerup', (e: PointerEvent) => {
+        if (!isDragging) return;
+        isDragging = false;
+        if (lightboxImg.hasPointerCapture(e.pointerId)) {
+          lightboxImg.releasePointerCapture(e.pointerId);
+        }
+
+        if (dragDistance > 6) {
+          justDragged = true;
+          setTimeout(() => { justDragged = false; }, 50);
+          applyTransform(true);
+        } else {
+          // Click rapido sull'immagine: toggle tra 1x e 2x sul punto cliccato
+          if (scale <= 1.05) {
+            zoomAroundPoint(2, e.clientX, e.clientY, true);
+          } else {
+            zoomAroundPoint(1, undefined, undefined, true);
+          }
+        }
       });
     }
 
@@ -124,7 +313,6 @@
       window.addEventListener('keydown', (e: KeyboardEvent) => {
         const activeLightbox = document.getElementById('image-lightbox');
         if ((e.key === 'Escape' || e.key === 'Esc') && activeLightbox?.dataset.open === 'true') {
-          // Chiude solo la lightbox
           activeLightbox.click();
         }
       });

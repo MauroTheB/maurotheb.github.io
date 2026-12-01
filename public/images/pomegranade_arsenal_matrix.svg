@@ -1,0 +1,184 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="260" cy="220" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+  <circle cx="1020" cy="520" r="220" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    POMEGRANADE: LIMBO // COMBAT &amp; ARSENAL BALANCING
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Weapon Archetype Matrix, Resource Coupling &amp; Tactical Niche Map
+  </text>
+  <rect x="1032" y="42" width="212" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1138" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    GDD SECT. 6.2.1 · 9.2
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== 1. TABELLA COMPARATIVA ARSENALE ==================== -->
+  <rect x="36" y="112" width="1208" height="332" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="56" y="138" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. ARSENAL BALANCING MATRIX (PROTOTYPE vs. GDD EXPANSION)
+  </text>
+
+  <!-- Intestazioni Colonne -->
+  <rect x="52" y="148" width="1176" height="26" rx="6" fill="#0f172a"/>
+  <text x="64" y="165" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">WEAPON</text>
+  <text x="234" y="165" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">SCOPE</text>
+  <text x="346" y="165" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">PHYSICS / RANGE</text>
+  <text x="538" y="165" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">DAMAGE / ROF</text>
+  <text x="742" y="165" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">AMMO / RESOURCE RULE</text>
+  <text x="976" y="165" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">SQUAD TACTICAL ROLE</text>
+
+  <!-- Riga 1: Seedshot -->
+  <rect x="52" y="180" width="1176" height="36" rx="8" fill="#082f49" fill-opacity="0.32" stroke="#0e7490" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="64" y="203" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Seedshot (Pistol)</text>
+  <rect x="234" y="188" width="84" height="20" rx="5" fill="#06b6d4" fill-opacity="0.22"/>
+  <text x="276" y="202" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PLAYABLE</text>
+  <text x="346" y="202" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Direct · High Accuracy</text>
+  <text x="538" y="202" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Moderate / Medium RoF</text>
+  <text x="742" y="202" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Low Cost · Small Magazine</text>
+  <text x="976" y="202" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Disciplined Ammo Conservation</text>
+
+  <!-- Riga 2: Seedsrusher -->
+  <rect x="52" y="220" width="1176" height="36" rx="8" fill="#082f49" fill-opacity="0.32" stroke="#0e7490" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="64" y="243" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Seedsrusher (Rifle)</text>
+  <rect x="234" y="228" width="84" height="20" rx="5" fill="#06b6d4" fill-opacity="0.22"/>
+  <text x="276" y="242" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PLAYABLE</text>
+  <text x="346" y="242" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">3-Barrel · Mid Spread</text>
+  <text x="538" y="242" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Low/Shot · Very High DPS</text>
+  <text x="742" y="242" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">High Drain · Large Mag</text>
+  <text x="976" y="242" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Suppressive Cover for Carriers</text>
+
+  <!-- Riga 3: Pomegranade -->
+  <rect x="52" y="260" width="1176" height="36" rx="8" fill="#082f49" fill-opacity="0.32" stroke="#0e7490" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="64" y="283" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Pomegranade (Grenade)</text>
+  <rect x="234" y="268" width="84" height="20" rx="5" fill="#06b6d4" fill-opacity="0.22"/>
+  <text x="276" y="282" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PLAYABLE</text>
+  <text x="346" y="282" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Arched Throw · Blast AoE</text>
+  <text x="538" y="282" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Very High AoE · Fuse Delay</text>
+  <text x="742" y="282" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">High Pomegranate Cost</text>
+  <text x="976" y="282" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Cluster Clear · High-Risk Burst</text>
+
+  <!-- Separatore Espansioni GDD -->
+  <line x1="52" y1="305" x2="1228" y2="305" stroke="#334155" stroke-dasharray="4 4" stroke-width="1"/>
+
+  <!-- Riga 4: XBowrter -->
+  <rect x="52" y="313" width="1176" height="36" rx="8" fill="#1e1b4b" fill-opacity="0.38" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="64" y="336" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">XBowrter (Crossbow)</text>
+  <rect x="234" y="321" width="84" height="20" rx="5" fill="#8b5cf6" fill-opacity="0.22"/>
+  <text x="276" y="335" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">GDD DESIGN</text>
+  <text x="346" y="335" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Parabolic Bolt · Long</text>
+  <text x="538" y="335" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">High Single / Moderate RoF</text>
+  <text x="742" y="335" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Single-Bolt Precision Cost</text>
+  <text x="976" y="335" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Priority Pickoff Through Gaps</text>
+
+  <!-- Riga 5: Firepome -->
+  <rect x="52" y="353" width="1176" height="36" rx="8" fill="#1e1b4b" fill-opacity="0.38" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="64" y="376" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Firepome (Flamer)</text>
+  <rect x="234" y="361" width="84" height="20" rx="5" fill="#8b5cf6" fill-opacity="0.22"/>
+  <text x="276" y="375" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">GDD DESIGN</text>
+  <text x="346" y="375" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Short Range · Wide Cone</text>
+  <text x="538" y="375" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Low/Tick · High Total DoT</text>
+  <text x="742" y="375" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Steady Continuous Drain</text>
+  <text x="976" y="375" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Frontline Chokepoint Denial</text>
+
+  <!-- Riga 6: S-Axe-Seed -->
+  <rect x="52" y="393" width="1176" height="36" rx="8" fill="#1e1b4b" fill-opacity="0.38" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="64" y="416" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">S-Axe-Seed (Axe)</text>
+  <rect x="234" y="401" width="84" height="20" rx="5" fill="#8b5cf6" fill-opacity="0.22"/>
+  <text x="276" y="415" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">GDD DESIGN</text>
+  <text x="346" y="415" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Curved Boomerang Return</text>
+  <text x="538" y="415" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">High (Piercing 2-Way)</text>
+  <text x="742" y="415" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Durability (Consumed on Hit)</text>
+  <text x="976" y="415" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">High-Skill Return Path Control</text>
+
+  <!-- ==================== 2. QUADRANTE TATTICO (BOTTOM LEFT) ==================== -->
+  <rect x="36" y="458" width="716" height="192" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="484" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. DESIGN NICHE MAP: SKILL / TRAJECTORY RISK vs. CROWD CONTROL
+  </text>
+
+  <!-- Assi Quadrante -->
+  <rect x="114" y="498" width="610" height="122" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <line x1="114" y1="559" x2="724" y2="559" stroke="#334155" stroke-dasharray="4 4" stroke-width="1"/>
+  <line x1="419" y1="498" x2="419" y2="620" stroke="#334155" stroke-dasharray="4 4" stroke-width="1"/>
+
+  <!-- Etichette Assi -->
+  <text x="76" y="559" text-anchor="middle" transform="rotate(-90 76 559)" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">
+    CROWD / AoE IMPACT
+  </text>
+  <text x="124" y="638" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Forgiving / Direct</text>
+  <text x="716" y="638" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">High Skill / Prediction</text>
+
+  <!-- Punti Armi (Playable = Cyan, GDD = Violet) -->
+  <!-- Seedsrusher -->
+  <circle cx="190" cy="530" r="6" fill="#22d3ee"/>
+  <text x="202" y="534" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Seedsrusher</text>
+
+  <!-- Firepome -->
+  <circle cx="322" cy="518" r="6" fill="#a78bfa"/>
+  <text x="334" y="522" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Firepome</text>
+
+  <!-- Seedshot -->
+  <circle cx="215" cy="596" r="6" fill="#22d3ee"/>
+  <text x="227" y="600" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Seedshot</text>
+
+  <!-- XBowrter -->
+  <circle cx="515" cy="596" r="6" fill="#a78bfa"/>
+  <text x="527" y="600" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">XBowrter</text>
+
+  <!-- Pomegranade -->
+  <circle cx="545" cy="524" r="6" fill="#22d3ee"/>
+  <text x="557" y="528" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Pomegranade</text>
+
+  <!-- S-Axe-Seed -->
+  <circle cx="622" cy="554" r="6" fill="#a78bfa"/>
+  <text x="634" y="558" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">S-Axe-Seed</text>
+
+  <!-- ==================== 3. GAME FEEL & READABILITY (BOTTOM RIGHT) ==================== -->
+  <rect x="772" y="458" width="472" height="192" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="794" y="484" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    3. COMBAT FEEL &amp; FEEDBACK (VERTICAL SLICE)
+  </text>
+
+  <rect x="794" y="498" width="428" height="38" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="810" y="521" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">› Enemy-Specific Hitboxes:</text>
+  <text x="998" y="521" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">readable hit registration</text>
+
+  <rect x="794" y="544" width="428" height="38" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="810" y="567" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">› Impact VFX &amp; Flinch:</text>
+  <text x="972" y="567" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">instant hit clarity in 4P chaos</text>
+
+  <rect x="794" y="590" width="428" height="38" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="810" y="613" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">› Scarcity Coupling:</text>
+  <text x="960" y="613" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">ammo crafted from world fruit</text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Design Goal: Every weapon occupies a distinct skill, physics &amp; squad-utility niche (zero redundant hitscan guns)
+  </text>
+  <text x="1224" y="685" text-anchor="end" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    CYAN = PLAYABLE PROTOTYPE · VIOLET = GDD EXPANSION
+  </text>
+</svg>

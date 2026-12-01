@@ -1,0 +1,152 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="640" cy="300" r="260" fill="#8b5cf6" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    POMEGRANADE: LIMBO // TECHNICAL DESIGN &amp; INDUSTRY VALIDATION
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Mirror Host-Client Server Authority &amp; 4-Player Showcase Results
+  </text>
+  <rect x="1032" y="42" width="212" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1138" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    UNITY · MIRROR · HOST-CLIENT
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== 1. ARCHITETTURA HOST-CLIENT ==================== -->
+  <rect x="36" y="114" width="1208" height="412" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    SERVER-AUTHORITATIVE CO-OP SYNC (DIRECT IP HOST-CLIENT, NO DEDICATED SERVERS)
+  </text>
+
+  <!-- Colonna 1: Clients -->
+  <rect x="56" y="160" width="320" height="346" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="216" y="186" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    2–4 PLAYER CLIENTS (INPUT)
+  </text>
+
+  <rect x="74" y="204" width="284" height="62" rx="10" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1"/>
+  <text x="90" y="229" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Physical Carry / Pass / Throw</text>
+  <text x="90" y="249" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Grab logs/fruit or toss to teammates</text>
+
+  <rect x="74" y="276" width="284" height="62" rx="10" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1"/>
+  <text x="90" y="301" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Pair Co-op Interactions</text>
+  <text x="90" y="321" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">2-player tree shake &amp; shelter repair</text>
+
+  <rect x="74" y="348" width="284" height="62" rx="10" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1"/>
+  <text x="90" y="373" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Combat &amp; Barrier Damage</text>
+  <text x="90" y="393" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Shooting, flinch hits &amp; wall breaches</text>
+
+  <rect x="74" y="420" width="284" height="62" rx="10" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1"/>
+  <text x="90" y="445" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Emote Ping Request</text>
+  <text x="90" y="465" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Radial wheel ping trigger</text>
+
+  <!-- Frecce Col 1 -> Col 2 -->
+  <line x1="376" y1="235" x2="434" y2="235" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <line x1="376" y1="307" x2="434" y2="307" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <line x1="376" y1="379" x2="434" y2="379" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <line x1="376" y1="451" x2="434" y2="451" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <!-- Colonna 2: Host Authority -->
+  <rect x="440" y="160" width="400" height="346" rx="14" fill="#1e1b4b" fill-opacity="0.65" stroke="#8b5cf6" stroke-width="1.8"/>
+  <text x="640" y="186" text-anchor="middle" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    HOST / SERVER AUTHORITY (MIRROR)
+  </text>
+
+  <rect x="460" y="204" width="360" height="62" rx="10" fill="#0f172a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="476" y="229" fill="#c4b5fd" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Item Ownership &amp; Anti-Desync Lock</text>
+  <text x="476" y="249" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Prevents duplicate grabs on shared 3D items</text>
+
+  <rect x="460" y="276" width="360" height="62" rx="10" fill="#0f172a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="476" y="301" fill="#c4b5fd" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Authoritative Co-op &amp; Bonfire State</text>
+  <text x="476" y="321" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Validates pair proximity &amp; flame fuel/drain</text>
+
+  <rect x="460" y="348" width="360" height="62" rx="10" fill="#0f172a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="476" y="373" fill="#c4b5fd" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Procedural Barrier &amp; Wave Authority</text>
+  <text x="476" y="393" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Syncs tile HP, break visuals &amp; dawn freeze</text>
+
+  <rect x="460" y="420" width="360" height="62" rx="10" fill="#0f172a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="476" y="445" fill="#c4b5fd" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Cooldown Gate &amp; Broadcast</text>
+  <text x="476" y="465" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Enforces 6-use / 10s rule before relay</text>
+
+  <!-- Frecce Col 2 -> Col 3 -->
+  <line x1="840" y1="235" x2="898" y2="235" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <line x1="840" y1="307" x2="898" y2="307" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <line x1="840" y1="379" x2="898" y2="379" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <line x1="840" y1="451" x2="898" y2="451" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Colonna 3: Synced State -->
+  <rect x="904" y="160" width="320" height="346" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="1064" y="186" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    REPLICATED WORLD STATE
+  </text>
+
+  <rect x="922" y="204" width="284" height="62" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  <text x="938" y="229" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Consistent 3D World Items</text>
+  <text x="938" y="249" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Clean handoff without item duplication</text>
+
+  <rect x="922" y="276" width="284" height="62" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  <text x="938" y="301" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Shared Survival Tension</text>
+  <text x="938" y="321" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">All clients read identical bonfire intensity</text>
+
+  <rect x="922" y="348" width="284" height="62" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  <text x="938" y="373" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Aligned Tactical Breaches</text>
+  <text x="938" y="393" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Matching barrier damage across team</text>
+
+  <rect x="922" y="420" width="284" height="62" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  <text x="938" y="445" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">Synced Head &amp; Edge Pings</text>
+  <text x="938" y="465" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Instant SFX + directional UI feedback</text>
+
+  <!-- ==================== 2. VALIDAZIONE INDUSTRY SHOWCASE ==================== -->
+  <rect x="36" y="542" width="1208" height="106" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="568" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    LIVE VALIDATION · NEW GAME DESIGNER 2025 SHOWCASE
+  </text>
+
+  <rect x="58" y="582" width="380" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="248" y="611" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    Pitched Live: Milestone · Ubisoft · Nacon
+  </text>
+
+  <rect x="454" y="582" width="380" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="644" y="611" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    4-Player Hands-On Co-op Playtests
+  </text>
+
+  <rect x="850" y="582" width="372" height="48" rx="10" fill="#451a03" fill-opacity="0.45" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="1036" y="611" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">
+    ★ Awarded 3rd Place
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Technical Ownership: Co-developed Mirror co-op gameplay state with networking programmer &amp; led team design direction
+  </text>
+</svg>

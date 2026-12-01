@@ -114,9 +114,15 @@ export const PORTFOLIO_EN = {
           title: "Day-Night Pacing, Petrifying Dawn & Physical Co-op Economy",
           scopeBadge: "Playable Prototype",
           media: {
-            type: "image",
-            src: "/images/immagine_falo_personaggio.png",
+            type: "video",
+            src: "/videos/pomegranade_economy.mp4",
             caption: "Bonfire defense & physical resource-carrying loop in the forest arena"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_economy_diagram.svg",
+            alt: "Pomegranade: Limbo — System & Economy Loop Diagram",
+            caption: "System breakdown: dual-use tree lifecycle (GDD 5.5.3), physical carry limits & day-night pacing"
           },
           whatAndWhy: "To create Overcooked-style cooperative tension without UI clutter, there is no abstract inventory: carrying wood or enchanted pomegranates occupies your hands and unequipped weapons, forcing players to constantly trade off firefighting, repairs, and harvesting. At dawn, surviving creatures petrify in place instead of vanishing, preserving spatial pressure while opening a tight recovery window.",
           processDetails: {
@@ -136,8 +142,14 @@ export const PORTFOLIO_EN = {
           scopeBadge: "Prototype (3) + GDD (3)",
           media: {
             type: "video",
-            src: "/videos/pomegranade.mp4",
+            src: "/videos/pomegranade_combat.mp4",
             caption: "In-engine combat & shooting feel in the playable vertical slice"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_arsenal_matrix.svg",
+            alt: "Pomegranade: Limbo — Weapon Archetype Matrix & Role Quadrant",
+            caption: "Combat balancing breakdown: playable prototype vs. GDD weapon niches & resource rules"
           },
           whatAndWhy: "Shooting is tied directly to the world economy: players split harvested pomegranates into ammo rather than picking up generic drops. In the playable prototype, three distinct weapons let teammates specialize between covering carriers, holding chokepoints, and clearing clustered threats.",
           processDetails: {
@@ -159,7 +171,14 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/players_vs_monsters.png",
+            transparent: true,
             caption: "Manta wave assault pressure around the shelter perimeter"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_ai_architecture.svg",
+            alt: "Pomegranade: Limbo — Manta AI Decision Flow & Enemy Threat Triangle",
+            caption: "AI & encounter breakdown: Manta barrier-breach flowchart (playable) & asymmetric 3-family synergy (GDD 6.3)"
           },
           whatAndWhy: "Even with a lean prototype AI, enemy targeting was designed to punish passive camping. Implemented Manta enemies scan for already-damaged barrier segments to exploit weak spots, and automatically bypass broken tiles to siphon the bonfire—turning neglected repairs into immediate danger.",
           processDetails: {
@@ -178,10 +197,16 @@ export const PORTFOLIO_EN = {
           title: "Server-Authoritative Co-op Sync, Casual Camera & Emote Wheel",
           scopeBadge: "Playable Prototype",
           media: {
-            type: "placeholder",
-            src: "",
-            alt: "Radial Emote Ping Wheel & Mirror Host-Client Sync",
-            caption: "In-engine UI & networking capture currently being prepared for archive update"
+            type: "image",
+            src: "/images/pomegranade_ux_camera.svg",
+            alt: "Pomegranade: Limbo — Radial Emote Wheel & Casual 360° Camera",
+            caption: "Co-op UX spec: 10-ping radial wheel, off-screen edge clamping & pitch-locked 360° camera"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_mirror_sync.svg",
+            alt: "Pomegranade: Limbo — Mirror Host-Client Sync & Showcase Validation",
+            caption: "Server-authoritative Mirror state sync & live demos to Milestone, Ubisoft & Nacon (3rd Place)"
           },
           whatAndWhy: "A chaotic party game fails if players fight the camera or can't coordinate without voice chat. I designed a pitch-clamped 360° camera for low cognitive load, an edge-clamped Emote Ping Wheel with audio cues, and co-developed Mirror Host-Client gameplay logic with server authority on shared physical items.",
           processDetails: {

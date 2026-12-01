@@ -33,17 +33,21 @@ export interface DetailedContributions {
   authoredDocs?: string[];
 }
 
+export interface DesignFeatureMedia {
+  type: 'image' | 'video' | 'placeholder';
+  src?: string;
+  caption?: string;
+  alt?: string;
+  transparent?: boolean; // Rimuove box/sfondo per PNG scontornate
+}
+
 export interface DesignFeatureSection {
   id?: string;
   discipline: string;
   title: string;
   scopeBadge?: string; // Es. "Playable Prototype" | "Prototype + GDD Expansion"
-  media: {
-    type: 'image' | 'video' | 'placeholder';
-    src?: string;
-    caption?: string;
-    alt?: string;
-  };
+  media: DesignFeatureMedia;
+  processMedia?: DesignFeatureMedia; // 2a immagine/clip visibile solo aprendo i dettagli
   whatAndWhy: string; // Livello 1m: obiettivo di design e scelta fatta
   processDetails?: {  // Livello 10m: processo, tuning e iterazioni
     ideation?: string;

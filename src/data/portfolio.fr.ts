@@ -97,9 +97,15 @@ export const PORTFOLIO_FR = {
           title: "Rythme Jour-Nuit, Aube Pétrifiante & Économie Physique Co-op",
           scopeBadge: "Prototype Jouable",
           media: {
-            type: "image",
-            src: "/images/immagine_falo_personaggio.png",
+            type: "video",
+            src: "/videos/pomegranade_economy.mp4",
             caption: "Défense du feu de camp et boucle physique de transport des ressources"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_economy_diagram.svg",
+            alt: "Pomegranade: Limbo — Schéma Économie & Cycle Jour-Nuit",
+            caption: "Schéma système : cycle de vie des arbres (GDD 5.5.3), portage physique & rythme jour-nuit"
           },
           whatAndWhy: "Pour retrouver la tension coopérative d'un Overcooked sans surcharger l'interface, il n'y a aucun inventaire abstrait : porter du bois ou des grenades occupe les mains et déséquipe l'arme, obligeant l'équipe à arbitrer entre tir, réparations et récolte. À l'aube, les créatures se pétrifient sur place au lieu de disparaître, maintenant une pression spatiale constante.",
           processDetails: {
@@ -119,8 +125,14 @@ export const PORTFOLIO_FR = {
           scopeBadge: "Prototype (3) + GDD (3)",
           media: {
             type: "video",
-            src: "/videos/pomegranade.mp4",
+            src: "/videos/pomegranade_combat.mp4",
             caption: "Sensations de combat et de tir in-engine dans la vertical slice jouable"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_arsenal_matrix.svg",
+            alt: "Pomegranade: Limbo — Matrice de l'Arsenal & Carte des Rôles",
+            caption: "Équilibrage combat : armes jouables vs extensions GDD selon physique, coût et rôle d'équipe"
           },
           whatAndWhy: "Le tir est directement lié à l'économie de la carte : les joueurs fendent les grenades récoltées pour en extraire des munitions plutôt que de ramasser des drops génériques. Dans le prototype, trois armes distinctes permettent de répartir les rôles entre couverture des porteurs, tenue des goulets et nettoyage de zone.",
           processDetails: {
@@ -142,7 +154,14 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/players_vs_monsters.png",
+            transparent: true,
             caption: "Assaut des Mantas autour du périmètre défensif du refuge"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_ai_architecture.svg",
+            alt: "Pomegranade: Limbo — Arbre Décisionnel Manta & Triangle des Menaces",
+            caption: "Architecture IA : logigramme de brèche Manta (jouable) & synergie asymétrique des 3 familles (GDD 6.3)"
           },
           whatAndWhy: "Même avec une IA légère de prototype, le ciblage punit le camping passif. Les Mantas implémentées ciblent en priorité les segments de barrière déjà endommagés pour exploiter les points faibles, et contournent automatiquement les brèches ouvertes pour siphonner le feu de camp.",
           processDetails: {
@@ -161,10 +180,16 @@ export const PORTFOLIO_FR = {
           title: "Sync Host-Client Mirror, Caméra Accessible & Roue d'Emotes",
           scopeBadge: "Prototype Jouable",
           media: {
-            type: "placeholder",
-            src: "",
-            alt: "Roue d'Emotes Radiale & Synchronisation Mirror Host-Client",
-            caption: "Capture UI in-game et schéma de synchronisation réseau en cours de mise à jour"
+            type: "image",
+            src: "/images/pomegranade_ux_camera.svg",
+            alt: "Pomegranade: Limbo — Roue d'Emotes Radiale & Caméra 360°",
+            caption: "UX co-op : roue radiale à 10 pings, icônes ancrées aux bords d'écran & caméra 360° à tangage borné"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_mirror_sync.svg",
+            alt: "Pomegranade: Limbo — Sync Host-Client Mirror & Validation Showcase",
+            caption: "Synchronisation serveur-autoritaire Mirror & démos live devant Milestone, Ubisoft et Nacon (3e Place)"
           },
           whatAndWhy: "Un party-game nerveux échoue si le joueur se bat contre la caméra ou ne peut pas communiquer sans chat vocal. J'ai conçu une caméra 360° à tangage borné pour réduire la charge cognitive, une Roue d'Emotes avec indicateurs hors-écran et audio dédié, et co-développé la logique co-op Host-Client sous Mirror avec autorité serveur sur les objets physiques.",
           processDetails: {

@@ -1,0 +1,245 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo e griglia tecnica -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <!-- Glow ambientali leggeri -->
+  <circle cx="240" cy="200" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+  <circle cx="1020" cy="360" r="260" fill="#8b5cf6" fill-opacity="0.07"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    POMEGRANADE: LIMBO // SYSTEM &amp; ECONOMY ARCHITECTURE
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Dual-Use Tree Trade-off &amp; Day–Night Pacing Loop
+  </text>
+  <rect x="1032" y="42" width="212" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1138" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    GDD SECT. 5.2 · 5.5.3 · 9.2
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO TOP: TREE ECONOMY ==================== -->
+  <rect x="36" y="114" width="716" height="340" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. THE RESOURCE DILEMMA: TREE LIFECYCLE (GDD 5.5.3)
+  </text>
+
+  <!-- Nodo Centrale Albero -->
+  <rect x="204" y="156" width="380" height="58" rx="14" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="394" y="180" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="800">
+    Adult Pomegranate Tree
+  </text>
+  <text x="394" y="201" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    Start: X mature trees · Map cap: Y trees · Excess drops fruit
+  </text>
+
+  <!-- Frecce di diramazione -->
+  <path d="M 310 214 L 310 228 L 216 228 L 216 244" stroke="#22d3ee" stroke-width="2" fill="none" marker-end="url(#arrowCyan)"/>
+  <path d="M 478 214 L 478 228 L 572 228 L 572 244" stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#arrowAmber)"/>
+
+  <!-- Ramo A: Co-op Shake -->
+  <rect x="56" y="248" width="320" height="148" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.5"/>
+  <rect x="72" y="260" width="176" height="22" rx="6" fill="#06b6d4" fill-opacity="0.2"/>
+  <text x="160" y="275" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    CO-OP SHAKE (2 PLAYERS)
+  </text>
+  <text x="72" y="304" fill="#f1f5f9" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Harvest Enchanted Pomegranates
+  </text>
+  <text x="72" y="326" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Requires pair coordination to shake
+  </text>
+  <text x="72" y="346" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Spliced directly into weapon ammo
+  </text>
+  <text x="72" y="366" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Tree stays alive (fruit recharge state)
+  </text>
+
+  <!-- Ramo B: Chop for Wood -->
+  <rect x="412" y="248" width="320" height="148" rx="14" fill="#451a03" fill-opacity="0.38" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="428" y="260" width="144" height="22" rx="6" fill="#f59e0b" fill-opacity="0.2"/>
+  <text x="500" y="275" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    CHOP FOR WOOD
+  </text>
+  <text x="428" y="304" fill="#f1f5f9" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Fuel Bonfire &amp; Repair Barriers
+  </text>
+  <text x="428" y="326" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Yields physical logs for defense
+  </text>
+  <text x="428" y="346" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Respawns elsewhere ONLY by day
+  </text>
+  <text x="428" y="366" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Newborn trees grow NO fruit at first
+  </text>
+
+  <!-- Barra Trade-off -->
+  <rect x="56" y="408" width="676" height="32" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="394" y="428" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    STRATEGIC TRADE-OFF: Immediate Shelter/Fire Survival vs. Future Ammo Generation
+  </text>
+
+  <!-- ==================== PANNELLO SINISTRO BOTTOM: PHYSICAL RULES ==================== -->
+  <rect x="36" y="468" width="716" height="178" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="496" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. PHYSICAL CO-OP CONSTRAINTS &amp; ANTI SOFT-LOCK (GDD 2.2.4 / 9.2)
+  </text>
+
+  <!-- Card 1 -->
+  <rect x="56" y="512" width="214" height="116" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="72" y="536" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    NO INVENTORY UI
+  </text>
+  <text x="72" y="560" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Carry 1 physical 3D object
+  </text>
+  <text x="72" y="580" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    at a time; holding logs or
+  </text>
+  <text x="72" y="600" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    fruit unequips your weapon.
+  </text>
+
+  <!-- Card 2 -->
+  <rect x="287" y="512" width="214" height="116" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="303" y="536" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    ROLE SPECIALIZATION
+  </text>
+  <text x="303" y="560" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Drop, pass, or throw items
+  </text>
+  <text x="303" y="580" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    across the arena—forcing
+  </text>
+  <text x="303" y="600" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    cover-shooter vs. carrier splits.
+  </text>
+
+  <!-- Card 3 -->
+  <rect x="518" y="512" width="214" height="116" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="534" y="536" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    BONFIRE FALLBACK
+  </text>
+  <text x="534" y="560" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Ever-burning central flame
+  </text>
+  <text x="534" y="580" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    guarantees baseline firepower
+  </text>
+  <text x="534" y="600" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    so teams never hard-lock.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: DAY-NIGHT PACING ==================== -->
+  <rect x="772" y="114" width="472" height="532" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="794" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    3. DAY–NIGHT PACING LOOP (GDD 5.2.1 / 5.2.3)
+  </text>
+
+  <!-- Fase 1: Night -->
+  <rect x="794" y="160" width="396" height="122" rx="14" fill="#1e1b4b" fill-opacity="0.7" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="812" y="186" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PHASE A · NIGHT WAVE ASSAULT
+  </text>
+  <text x="812" y="210" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Escalating Creature Waves
+  </text>
+  <text x="812" y="233" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Mantas target damaged barrier tiles
+  </text>
+  <text x="812" y="253" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Gathering remains live &amp; high-risk
+  </text>
+
+  <!-- Freccia A -> B -->
+  <line x1="992" y1="282" x2="992" y2="312" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <text x="1004" y="302" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    Dawn Breaks
+  </text>
+
+  <!-- Fase 2: Dawn -->
+  <rect x="794" y="316" width="396" height="132" rx="14" fill="#1e293b" fill-opacity="0.75" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="812" y="342" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PHASE B · DAWN PETRIFICATION
+  </text>
+  <text x="812" y="366" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Grayscale Freeze (No Despawn)
+  </text>
+  <text x="812" y="389" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Surviving enemies turn stone-still
+  </text>
+  <text x="812" y="409" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Cannot be slain while petrified
+  </text>
+  <text x="812" y="429" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Stay clustered near fire as latent threat
+  </text>
+
+  <!-- Freccia B -> C -->
+  <line x1="992" y1="448" x2="992" y2="478" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <text x="1004" y="468" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    Daylight Window
+  </text>
+
+  <!-- Fase 3: Day & Malus -->
+  <rect x="794" y="482" width="396" height="142" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="812" y="508" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PHASE C · DAY RECOVERY &amp; MALUS
+  </text>
+  <text x="812" y="532" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Tree Regrowth &amp; Coordination Twists
+  </text>
+  <text x="812" y="555" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Felled trees respawn in new map spots
+  </text>
+  <text x="812" y="575" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Repairs, harvesting &amp; ammo crafting
+  </text>
+  <text x="812" y="595" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Every 5 waves (GDD): Heavy / Body Swap
+  </text>
+
+  <!-- Freccia di ritorno del ciclo -->
+  <path d="M 1190 553 L 1222 553 L 1222 221 L 1196 221" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#arrowViolet)"/>
+  <text x="1214" y="388" text-anchor="middle" transform="rotate(-90 1214 388)" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">
+    NEXT NIGHT · THREATS UNFREEZE
+  </text>
+
+  <!-- FOOTER VALIDATION STRIP -->
+  <rect x="36" y="662" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="683" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Design Pillar: Overcooked-style Task Juggling × CoD Zombies Wave Pressure (Single Seamless Arena)
+  </text>
+  <text x="1224" y="683" text-anchor="end" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    ★ New Game Designer 2025 · 3rd Place
+  </text>
+</svg>

@@ -112,9 +112,15 @@ export const PORTFOLIO_IT = {
           title: "Ciclo Giorno-Notte, Alba Pietrificante ed Economia Fisica Co-op",
           scopeBadge: "Prototipo Giocabile",
           media: {
-            type: "image",
-            src: "/images/immagine_falo_personaggio.png",
+            type: "video",
+            src: "/videos/pomegranade_economy.mp4",
             caption: "Difesa del falò e loop fisico di trasporto risorse nell'arena"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_economy_diagram.svg",
+            alt: "Pomegranade: Limbo — Schema Economia & Ciclo Giorno-Notte",
+            caption: "Schema di sistema: ciclo di vita alberi (GDD 5.5.3), limiti fisici di trasporto & pacing giorno-notte"
           },
           whatAndWhy: "Per creare tensione cooperativa stile Overcooked senza ingombrare la UI, non esiste inventario astratto: trasportare legna o melograni occupa le mani e disequipaggia l'arma, obbligando a scegliere tra sparare, riparare o raccogliere. All'alba i nemici si pietrificano sul posto invece di sparire, mantenendo pressione spaziale in una breve finestra di respiro.",
           processDetails: {
@@ -134,8 +140,14 @@ export const PORTFOLIO_IT = {
           scopeBadge: "Prototipo (3) + GDD (3)",
           media: {
             type: "video",
-            src: "/videos/pomegranade.mp4",
+            src: "/videos/pomegranade_combat.mp4",
             caption: "Combat e feeling di shooting dal vivo nello vertical slice giocabile"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_arsenal_matrix.svg",
+            alt: "Pomegranade: Limbo — Matrice Arsenale & Quadrante Ruoli",
+            caption: "Bilanciamento combat: confronto tra armi giocabili ed espansioni GDD per ruolo e fisica"
           },
           whatAndWhy: "Lo shooting è legato all'economia della mappa: i giocatori aprono i melograni raccolti per ricavare munizioni invece di trovare drop pronti. Nel prototipo giocabile tre armi distinte permettono di coprire ruoli complementari tra chi trasporta risorse, chi tiene i varchi e chi pulisce i gruppi.",
           processDetails: {
@@ -157,7 +169,14 @@ export const PORTFOLIO_IT = {
           media: {
             type: "image",
             src: "/images/players_vs_monsters.png",
+            transparent: true,
             caption: "Assalto delle Mante attorno al perimetro del rifugio"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_ai_architecture.svg",
+            alt: "Pomegranade: Limbo — Flusso Decisionale Manta & Triangolo Minacce",
+            caption: "Schema IA & ondate: albero decisionale Manta (giocabile) & sinergia asimmetrica dei 3 archetipi (GDD 6.3)"
           },
           whatAndWhy: "Anche con un'IA snella da prototipo, il targeting è progettato per punire il camping passivo. Le Mante implementate danno priorità ai segmenti di barriera già danneggiati per aprire brecce e, se il varco è rotto, puntano direttamente a drenare il falò—trasformando ogni riparazione trascurata in emergenza immediata.",
           processDetails: {
@@ -176,10 +195,16 @@ export const PORTFOLIO_IT = {
           title: "Sync Host-Client Mirror, Camera Casual & Ruota Emote Non-Verbale",
           scopeBadge: "Prototipo Giocabile",
           media: {
-            type: "placeholder",
-            src: "",
-            alt: "Ruota Emote Radiale & Sincronizzazione Mirror Host-Client",
-            caption: "Acquisizione UI e schema di sincronizzazione in fase di aggiornamento"
+            type: "image",
+            src: "/images/pomegranade_ux_camera.svg",
+            alt: "Pomegranade: Limbo — Ruota Emote Radiale & Camera Casual 360°",
+            caption: "UX co-op: ruota radiale a 10 ping, indicatori agganciati ai bordi & camera 360° con pitch bloccato"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/pomegranade_mirror_sync.svg",
+            alt: "Pomegranade: Limbo — Sync Host-Client Mirror & Validazione Showcase",
+            caption: "Sync server-authoritative su Mirror e sessioni live per Milestone, Ubisoft & Nacon (3° Posto)"
           },
           whatAndWhy: "Un party-game frenetico fallisce se la telecamera disorienta o se serve per forza la chat vocale. Ho progettato una camera a 360° con pitch bloccato per ridurre il carico cognitivo, una Ruota Emote con indicatori agganciati ai bordi schermo e audio dedicati, e co-sviluppato la logica di gioco Host-Client su Mirror sugli oggetti fisici condivisi.",
           processDetails: {
