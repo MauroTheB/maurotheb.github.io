@@ -1,0 +1,152 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="300" cy="380" r="240" fill="#f43f5e" fill-opacity="0.05"/>
+  <circle cx="960" cy="340" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    SOULSLIKE TESTBED // TECHNICAL ART &amp; DIEGETIC FEEDBACK
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    MRT Armor-Anchored Blood Rendering &amp; Physics Helmet Detachment
+  </text>
+  <rect x="1032" y="42" width="212" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1138" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    MRT PIPELINE + PHYSICS
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: DECAL PROJECTORS VS MRT ==================== -->
+  <rect x="36" y="114" width="590" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. SOLVING ANIMATED DECAL SLIDING VIA MRT
+  </text>
+
+  <!-- Rejected: Decal Projectors -->
+  <rect x="58" y="160" width="546" height="164" rx="14" fill="#4c0519" fill-opacity="0.32" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="78" y="186" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    REJECTED · UNITY DECAL PROJECTORS (BOX PROJECTION)
+  </text>
+  <text x="78" y="212" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Box-Projected Decals Slide During Fast Combat Animations
+  </text>
+  <text x="78" y="240" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Projects onto a static volume box while bones deform underneath
+  </text>
+  <text x="78" y="264" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Stains visibly drift across armor during dodges &amp; heavy swings
+  </text>
+  <text x="78" y="294" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    Result: Breaks visual realism on animated SkinnedMeshRenderers.
+  </text>
+
+  <line x1="331" y1="324" x2="331" y2="358" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <!-- Implemented: MRT -->
+  <rect x="58" y="362" width="546" height="266" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="78" y="388" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    IMPLEMENTED · MULTIPLE RENDER TARGETS (MRT) BLOOD PASS
+  </text>
+  <text x="78" y="414" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Blood Written Directly to Armor-Anchored Render Target
+  </text>
+
+  <rect x="78" y="434" width="506" height="44" rx="8" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="94" y="460" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">1. Impact Capture:</text>
+  <text x="234" y="460" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">maps hit onto player armor target space</text>
+
+  <rect x="78" y="486" width="506" height="44" rx="8" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="94" y="512" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">2. MRT Target Pass:</text>
+  <text x="242" y="512" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">accumulates blood stains in anchored mask</text>
+
+  <rect x="78" y="538" width="506" height="44" rx="8" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="94" y="564" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">3. Zero Drift:</text>
+  <text x="206" y="564" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">blood stays 100% locked across all animations</text>
+
+  <text x="78" y="610" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    › Guarantees crisp, persistent combat wear without sliding decals.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: HELMET DETACHMENT & DIEGETIC UX ==================== -->
+  <rect x="646" y="114" width="598" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="668" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. HELMET DETACHMENT &amp; DIEGETIC READABILITY
+  </text>
+
+  <!-- Sequenza distacco elmo -->
+  <rect x="668" y="160" width="554" height="206" rx="14" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="688" y="186" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    DYNAMIC ARMOR DAMAGE · PHYSICS HELMET EJECTION
+  </text>
+
+  <!-- 3 step visivi -->
+  <rect x="688" y="204" width="164" height="106" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="702" y="226" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">1. INTACT GEAR</text>
+  <text x="702" y="250" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Full knight armor</text>
+  <text x="702" y="269" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">accumulating MRT</text>
+  <text x="702" y="288" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">blood splatters</text>
+
+  <rect x="863" y="204" width="164" height="106" rx="10" fill="#0f172a" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="877" y="226" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">2. HEAVY HIT</text>
+  <text x="877" y="250" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Damage threshold</text>
+  <text x="877" y="269" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">detaches helmet</text>
+  <text x="877" y="288" fill="#fde68a" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">from armor rig</text>
+
+  <rect x="1038" y="204" width="164" height="106" rx="10" fill="#082f49" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="1052" y="226" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">3. LAUNCHED</text>
+  <text x="1052" y="250" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Physics impulse</text>
+  <text x="1052" y="269" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">catapults helmet;</text>
+  <text x="1052" y="288" fill="#67e8f9" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700">head exposed</text>
+
+  <text x="688" y="344" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Physical helmet ejection visually signals critical battle wear.
+  </text>
+
+  <!-- Rationale Diegetic Feedback -->
+  <rect x="668" y="384" width="554" height="244" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="688" y="412" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    WHY DIEGETIC COMBAT FEEDBACK MATTERS
+  </text>
+
+  <rect x="688" y="430" width="514" height="52" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
+  <text x="706" y="460" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#22d3ee" font-weight="700">› Zero Extra HUD Clutter: </tspan>eyes stay locked on boss tells, not screen corners.
+  </text>
+
+  <rect x="688" y="492" width="514" height="52" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
+  <text x="706" y="522" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#a78bfa" font-weight="700">› Visceral Impact Weight: </tspan>MRT blood &amp; flying helmet confirm hit lethality.
+  </text>
+
+  <rect x="688" y="554" width="514" height="52" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
+  <text x="706" y="584" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#fbbf24" font-weight="700">› Sustains Tension: </tspan>reinforces authentic Soulslike stakes during DDA tests.
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Technical Craft: MRT armor-anchored blood target + realistic physics helmet detachment elevate combat immersion
+  </text>
+</svg>

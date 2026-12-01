@@ -1,0 +1,153 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="300" cy="420" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+  <circle cx="960" cy="300" r="240" fill="#f43f5e" fill-opacity="0.05"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    WHISPER OF THE PUPPETEER // META XR VR &amp; THREAT AI
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Natural VR Gestures, Haptic Proximity Radar &amp; NavMesh A* Pursuit
+  </text>
+  <rect x="1032" y="42" width="212" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1138" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    META XR · COMPLETE BUILD
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: VR GESTURES & HAPTIC RADAR ==================== -->
+  <rect x="36" y="114" width="590" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. META XR PHYSICAL INTERACTIONS &amp; HAPTICS
+  </text>
+
+  <!-- 3 Gesti Naturali -->
+  <rect x="58" y="160" width="546" height="48" rx="10" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.2"/>
+  <text x="74" y="189" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">DOOR PUSH:</text>
+  <text x="166" y="189" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Physical hand push swings doors open (no button prompts)</text>
+
+  <rect x="58" y="218" width="546" height="48" rx="10" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.2"/>
+  <text x="74" y="247" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">ITEM GRAB:</text>
+  <text x="166" y="247" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Downward grab gesture with Meta Quest triggers</text>
+
+  <rect x="58" y="276" width="546" height="48" rx="10" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.2"/>
+  <text x="74" y="305" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">PIANO KEYS:</text>
+  <text x="166" y="305" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Direct physical finger/hand contact on each key</text>
+
+  <!-- Radar Aptico -->
+  <rect x="58" y="340" width="546" height="288" rx="14" fill="#1e1b4b" fill-opacity="0.5" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="76" y="366" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    HAPTIC PROXIMITY RADAR (REPLACES FLOATING HUD ARROWS)
+  </text>
+
+  <!-- Cerchi concentrici -->
+  <circle cx="178" cy="492" r="92" fill="#8b5cf6" fill-opacity="0.06" stroke="#6d28d9" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <circle cx="178" cy="492" r="62" fill="#8b5cf6" fill-opacity="0.1" stroke="#8b5cf6" stroke-dasharray="4 3" stroke-width="1.5"/>
+  <circle cx="178" cy="492" r="32" fill="#22d3ee" fill-opacity="0.18" stroke="#22d3ee" stroke-width="2"/>
+  <text x="178" y="496" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">GOAL</text>
+
+  <!-- Spiegazioni Haptics -->
+  <rect x="300" y="392" width="286" height="44" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="316" y="418" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">› Far Range: subtle / idle pulse</text>
+
+  <rect x="300" y="446" width="286" height="44" rx="8" fill="#0f172a" stroke="#6d28d9" stroke-width="1"/>
+  <text x="316" y="472" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">› Approaching: rising vibration</text>
+
+  <rect x="300" y="500" width="286" height="44" rx="8" fill="#082f49" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="316" y="526" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">› Near Target: strong haptic cue</text>
+
+  <text x="300" y="576" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">
+    Controller pulses act as a tactile sixth sense
+  </text>
+  <text x="300" y="596" fill="#a78bfa" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700">
+    without breaking blindfolded VR immersion.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: PUPPETEER THREAT AI ==================== -->
+  <rect x="646" y="114" width="598" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="668" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. DETERMINISTIC PUNISHMENT &amp; NAVMESH (A*) AI
+  </text>
+
+  <!-- Step 1: Triggers -->
+  <rect x="668" y="160" width="554" height="108" rx="14" fill="#451a03" fill-opacity="0.34" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="688" y="186" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    TWO PUNISHMENT TRIGGERS (NO RANDOM WANDERING)
+  </text>
+  <text x="688" y="214" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Route Mistake: reaching danger points after misreading Guiding Voice
+  </text>
+  <text x="688" y="238" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Acoustic Slip: squeezing the Heart Sonar within Puppeteer earshot
+  </text>
+
+  <line x1="945" y1="268" x2="945" y2="294" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Step 2: Spawn -->
+  <rect x="668" y="298" width="554" height="88" rx="14" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="688" y="324" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    SECTOR SPAWN ANCHOR
+  </text>
+  <text x="688" y="348" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Puppeteer Materializes in Designated Estate Zone
+  </text>
+  <text x="688" y="369" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    Turns audio navigation mistakes into immediate physical confrontation.
+  </text>
+
+  <line x1="945" y1="386" x2="945" y2="412" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Step 3: NavMesh A* -->
+  <rect x="668" y="416" width="554" height="106" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="688" y="442" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    UNITY NAVMESHAGENT · A* PATHFINDING
+  </text>
+  <text x="688" y="466" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Obstacle-Aware Pursuit + Steam Audio Occluded Footsteps
+  </text>
+  <text x="688" y="490" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Steers around manor furniture via NavMesh A* while walls/doors muffle steps.
+  </text>
+
+  <line x1="945" y1="522" x2="945" y2="548" stroke="#fb7185" stroke-width="2" marker-end="url(#arrowRose)"/>
+
+  <!-- Step 4: Game Over -->
+  <rect x="668" y="552" width="554" height="76" rx="14" fill="#4c0519" fill-opacity="0.45" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="688" y="578" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    CAPTURE OUTCOME
+  </text>
+  <text x="688" y="604" fill="#ffe4e6" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    On Contact: Player Is Transformed Into a Living Marionette (Game Over)
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Scope Discipline: Lean deterministic A* threat keeps focus on sensory audio/VR tension rather than bloated stealth FSMs
+  </text>
+</svg>

@@ -1,0 +1,203 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="640" cy="260" r="260" fill="#8b5cf6" fill-opacity="0.06"/>
+  <circle cx="300" cy="540" r="220" fill="#06b6d4" fill-opacity="0.05"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    DDA RESEARCH FRAMEWORK // PLUG-AND-PLAY ARCHITECTURE
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Decoupled, Genre-Agnostic Black-Box Integration (IP Encapsulated)
+  </text>
+  <rect x="1032" y="42" width="212" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1138" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    DROP-IN UNITY MODULE
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== 1. BLACK-BOX BOUNDARY ==================== -->
+  <rect x="36" y="114" width="1208" height="282" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. BLACK-BOX INTERFACE BOUNDARY (ZERO HARDCODED GAME COUPLING)
+  </text>
+
+  <!-- Colonna 1: Telemetry Sensors -->
+  <rect x="56" y="162" width="336" height="212" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="76" y="190" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    GAME CLIENT SENSORS
+  </text>
+  <text x="76" y="216" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="800">
+    Normalized Telemetry Signals
+  </text>
+  <text x="76" y="246" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Feeds abstract performance events
+  </text>
+  <text x="76" y="270" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Zero dependency on enemy scripts
+  </text>
+  <text x="76" y="294" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Lightweight adapter per project
+  </text>
+  <rect x="76" y="320" width="296" height="36" rx="8" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="224" y="343" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    AGNOSTIC INPUT ADAPTER
+  </text>
+
+  <!-- Freccia Input -->
+  <line x1="392" y1="268" x2="454" y2="268" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+  <text x="423" y="256" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Signal</text>
+
+  <!-- Colonna 2: Protected Core -->
+  <rect x="460" y="156" width="360" height="224" rx="16" fill="#1e1b4b" fill-opacity="0.72" stroke="#a855f7" stroke-width="2"/>
+  <rect x="524" y="172" width="232" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+  <text x="640" y="188" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    PROTECTED IP // BLACK-BOX
+  </text>
+  <text x="640" y="224" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="800">
+    Encapsulated DDA Core
+  </text>
+  <text x="640" y="254" text-anchor="middle" fill="#ddd6fe" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    Internal heuristics, weighting logic,
+  </text>
+  <text x="640" y="274" text-anchor="middle" fill="#ddd6fe" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    and mathematical flow models remain
+  </text>
+  <text x="640" y="294" text-anchor="middle" fill="#ddd6fe" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    isolated from external game code.
+  </text>
+  <rect x="488" y="320" width="304" height="38" rx="8" fill="#0f172a" stroke="#7c3aed" stroke-width="1"/>
+  <text x="640" y="344" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    SELF-CONTAINED UNITY PACKAGE
+  </text>
+
+  <!-- Freccia Output -->
+  <line x1="820" y1="268" x2="882" y2="268" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#arrowViolet)"/>
+  <text x="851" y="256" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Delta</text>
+
+  <!-- Colonna 3: Designer Safety Bounds -->
+  <rect x="888" y="162" width="336" height="212" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="908" y="190" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    DESIGNER SAFETY ENVELOPE
+  </text>
+  <text x="908" y="216" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="800">
+    Bounded Parameter Multipliers
+  </text>
+  <text x="908" y="246" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Strict [Min .. Max] safety clamps
+  </text>
+  <text x="908" y="270" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Preserves core genre identity
+  </text>
+  <text x="908" y="294" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Imperceptible to veteran players
+  </text>
+  <rect x="908" y="320" width="296" height="36" rx="8" fill="#082f49" fill-opacity="0.5" stroke="#0891b2" stroke-width="1"/>
+  <text x="1056" y="343" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    DESIGNER-CONTROLLED HOOKS
+  </text>
+
+  <!-- ==================== 2. PORTABILITA' CROSS-GENRE (BOTTOM LEFT) ==================== -->
+  <rect x="36" y="412" width="690" height="236" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="440" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. GENRE-AGNOSTIC PORTABILITY (SOULSLIKE = STRESS-TEST CLIENT)
+  </text>
+
+  <!-- Card Testbed 1 -->
+  <rect x="56" y="458" width="206" height="118" rx="12" fill="#082f49" fill-opacity="0.5" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="159" y="484" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    ACTIVE TESTBED
+  </text>
+  <text x="159" y="512" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Soulslike ARPG
+  </text>
+  <text x="159" y="538" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    15-Player Validated
+  </text>
+  <text x="159" y="556" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    High-Friction Bosses
+  </text>
+
+  <!-- Card Testbed 2 -->
+  <rect x="278" y="458" width="206" height="118" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.2"/>
+  <text x="381" y="484" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    DROP-IN READY
+  </text>
+  <text x="381" y="512" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Survival / Wave
+  </text>
+  <text x="381" y="538" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    Bind pacing &amp; spawns
+  </text>
+  <text x="381" y="556" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    without core edits
+  </text>
+
+  <!-- Card Testbed 3 -->
+  <rect x="500" y="458" width="206" height="118" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.2"/>
+  <text x="603" y="484" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    DROP-IN READY
+  </text>
+  <text x="603" y="512" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Action / Shooter
+  </text>
+  <text x="603" y="538" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    Bind encounter levers
+  </text>
+  <text x="603" y="556" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    via bounded hooks
+  </text>
+
+  <rect x="56" y="590" width="650" height="40" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="381" y="615" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Same core module plugs across genres simply by swapping the thin I/O hooks.
+  </text>
+
+  <!-- ==================== 3. PRODUCTION-READY PRINCIPLES (BOTTOM RIGHT) ==================== -->
+  <rect x="746" y="412" width="498" height="236" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="768" y="440" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    3. PRODUCTION INTEGRATION GUARANTEES
+  </text>
+
+  <rect x="768" y="458" width="454" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="784" y="487" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">› Decoupled Package:</text>
+  <text x="944" y="487" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">zero hardcoded enemy/level code</text>
+
+  <rect x="768" y="516" width="454" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="784" y="545" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">› Designer Control:</text>
+  <text x="936" y="545" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">min/max envelopes limit every change</text>
+
+  <rect x="768" y="574" width="454" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="784" y="603" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">› Load Validated:</text>
+  <text x="922" y="603" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">stress-tested in real-time ARPG combat</text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    IP Notice: Internal heuristic variables, weights &amp; mathematical formulas are strictly encapsulated and omitted from public view.
+  </text>
+</svg>

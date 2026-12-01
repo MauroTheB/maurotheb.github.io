@@ -1,0 +1,191 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="340" cy="340" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+  <circle cx="960" cy="360" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    WHISPER OF THE PUPPETEER // SPATIAL AUDIO &amp; AURALIZATION
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    FMOD Window-Weighted Attenuation, Steam Audio &amp; 5 SOFA HRTF Profiles
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    FMOD + STEAM AUDIO + SOFA
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: PIANTA FINESTRE & RIFLESSIONI ==================== -->
+  <rect x="36" y="114" width="610" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. SPATIAL ROOM MODEL (WINDOW WEIGHTING &amp; OCCLUSION)
+  </text>
+
+  <!-- Pianta della casa -->
+  <rect x="64" y="164" width="554" height="316" rx="12" fill="#0f172a" stroke="#78350f" stroke-width="4"/>
+  <text x="80" y="186" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    WOODEN WALLS (ABSORPTIVE STEAM AUDIO MATERIAL)
+  </text>
+
+  <!-- 4 Finestre sui lati -->
+  <rect x="291" y="160" width="100" height="8" rx="3" fill="#22d3ee"/>
+  <text x="341" y="154" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">WINDOW N</text>
+
+  <rect x="291" y="476" width="100" height="8" rx="3" fill="#22d3ee"/>
+  <text x="341" y="497" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">WINDOW S</text>
+
+  <rect x="60" y="282" width="8" height="80" rx="3" fill="#22d3ee"/>
+  <text x="74" y="274" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">W</text>
+
+  <rect x="614" y="282" width="8" height="80" rx="3" fill="#22d3ee"/>
+  <text x="604" y="274" text-anchor="end" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">E</text>
+
+  <!-- Parete interna con porta -->
+  <line x1="220" y1="220" x2="220" y2="294" stroke="#92400e" stroke-width="5"/>
+  <line x1="220" y1="354" x2="220" y2="438" stroke="#92400e" stroke-width="5"/>
+  <line x1="220" y1="296" x2="220" y2="352" stroke="#f59e0b" stroke-width="3" stroke-dasharray="4 3"/>
+  <text x="230" y="328" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">DOOR OCCLUSION</text>
+
+  <!-- Sorgente Voce/Burattinaio + 3a Riflessione -->
+  <circle cx="132" cy="322" r="10" fill="#a855f7"/>
+  <text x="132" y="349" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Voice / Boss</text>
+  <polyline points="142,316 206,248 156,204 214,274" stroke="#a78bfa" stroke-width="1.6" stroke-dasharray="4 3" fill="none" marker-end="url(#arrowViolet)"/>
+  <text x="150" y="232" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">3rd-Order Reflections</text>
+
+  <!-- Raggi dalle finestre verso il centro -->
+  <line x1="341" y1="168" x2="430" y2="322" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <line x1="341" y1="476" x2="430" y2="322" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <line x1="68" y1="322" x2="430" y2="322" stroke="#22d3ee" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <line x1="614" y1="322" x2="430" y2="322" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="4 4"/>
+
+  <!-- Punto Centro Casa -->
+  <circle cx="430" cy="322" r="11" fill="#06b6d4" fill-opacity="0.3" stroke="#22d3ee" stroke-width="2"/>
+  <circle cx="430" cy="322" r="4" fill="#67e8f9"/>
+  <rect x="336" y="340" width="234" height="44" rx="8" fill="#020617" fill-opacity="0.9" stroke="#0891b2" stroke-width="1"/>
+  <text x="453" y="358" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    CENTER = MAX MUFFLING
+  </text>
+  <text x="453" y="375" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+    Nearest window + avg of all windows
+  </text>
+
+  <!-- Box Modularità Esterni -->
+  <rect x="58" y="512" width="566" height="116" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="538" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    › MODULAR EXTERIOR ATTENUATION ARCHITECTURE
+  </text>
+  <text x="76" y="563" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Weighted window distance drives a real-time FMOD Low-Pass filter.
+  </text>
+  <text x="76" y="584" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Currently modulates exterior rain &amp; thunder ambience; built modularly
+  </text>
+  <text x="76" y="605" fill="#67e8f9" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="700">
+    so any future exterior sound automatically inherits this attenuation curve.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: PIPELINE 3 STADI ==================== -->
+  <rect x="666" y="114" width="578" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="688" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. HYBRID AUDIO PIPELINE (FMOD -&gt; STEAM AUDIO -&gt; SOFA)
+  </text>
+
+  <!-- Stage 1: FMOD -->
+  <rect x="688" y="160" width="534" height="128" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="708" y="186" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    STAGE 1 · FMOD STUDIO (PROCEDURAL EVENTS &amp; FILTERS)
+  </text>
+  <text x="708" y="212" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Window-Weighted Low-Pass: continuous exterior muffling parameter
+  </text>
+  <text x="708" y="234" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Procedural Footsteps: 5 surface layers (sand, gravel, dirt, grass, wood)
+  </text>
+  <text x="708" y="256" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Dynamic Weather &amp; Creaks: parameter-driven crossfades inside Unity
+  </text>
+
+  <line x1="955" y1="288" x2="955" y2="314" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <!-- Stage 2: Steam Audio -->
+  <rect x="688" y="318" width="534" height="136" rx="14" fill="#1e1b4b" fill-opacity="0.6" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="708" y="344" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    STAGE 2 · STEAM AUDIO (ACOUSTIC PHYSICS &amp; AURALIZATION)
+  </text>
+  <text x="708" y="370" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Wooden Material Absorption: realistic frequency damping on manor surfaces
+  </text>
+  <text x="708" y="392" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Wall &amp; Door Occlusion: Puppeteer steps &amp; Voice muffled behind obstacles
+  </text>
+  <text x="708" y="414" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › 3rd-Order Room Reflections: authentic reverb cues across corridors
+  </text>
+  <text x="708" y="436" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Lets players judge open vs. closed doors purely by ear
+  </text>
+
+  <line x1="955" y1="454" x2="955" y2="480" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Stage 3: 5 SOFA HRTF Profiles -->
+  <rect x="688" y="484" width="534" height="144" rx="14" fill="#451a03" fill-opacity="0.34" stroke="#d97706" stroke-width="1.5"/>
+  <text x="708" y="510" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    STAGE 3 · 5 SELECTABLE SOFA HRTF PROFILES (PLAYER CALIBRATION)
+  </text>
+  <text x="708" y="536" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Pre-game A/B Listening Test: player auditions test audio across 5 SOFA profiles
+  </text>
+  <text x="708" y="556" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    and locks the best match for their ear anatomy before entering the manor.
+  </text>
+
+  <!-- 5 pillole SOFA -->
+  <rect x="708" y="576" width="90" height="32" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="753" y="596" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SOFA 01</text>
+
+  <rect x="808" y="576" width="90" height="32" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="853" y="596" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SOFA 02</text>
+
+  <rect x="908" y="576" width="90" height="32" rx="8" fill="#451a03" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="953" y="596" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">SOFA 03 ✓</text>
+
+  <rect x="1008" y="576" width="90" height="32" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1053" y="596" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SOFA 04</text>
+
+  <rect x="1108" y="576" width="94" height="32" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1155" y="596" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SOFA 05</text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Gameplay Payoff: Individual ear calibration + physical room acoustics make directional threat &amp; Voice reading reliable without HUD
+  </text>
+</svg>

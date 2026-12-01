@@ -1,0 +1,163 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="300" cy="340" r="240" fill="#f43f5e" fill-opacity="0.05"/>
+  <circle cx="960" cy="340" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    SOULSLIKE TESTBED // COMBAT FEEL &amp; TELEMETRY INTEGRITY
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Why Tight AAA-Style Combat Design Was Mandatory for Clean DDA Data
+  </text>
+  <rect x="1032" y="42" width="212" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1138" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    COMBAT DESIGN · TESTBED
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: CLEAN SIGNAL VS DIRTY DATA ==================== -->
+  <rect x="36" y="114" width="590" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. PREVENTING "DIRTY TELEMETRY" VIA DESIGN CRAFT
+  </text>
+
+  <!-- Bad Prototype Box -->
+  <rect x="58" y="162" width="546" height="184" rx="14" fill="#4c0519" fill-opacity="0.32" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="78" y="188" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    SLOPPY PROTOTYPE TRAP = NOISY DATA
+  </text>
+  <text x="78" y="214" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Bad Game Feel Pollutes Difficulty Datasets
+  </text>
+  <text x="78" y="242" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Unreadable boss windups -&gt; unavoidable cheap hits
+  </text>
+  <text x="78" y="266" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Mushy hitboxes &amp; input lag -&gt; frustration deaths
+  </text>
+  <text x="78" y="294" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    Result: DDA reacts to prototype jank, not real skill friction.
+  </text>
+
+  <line x1="331" y1="346" x2="331" y2="386" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <text x="344" y="371" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    Design Solution
+  </text>
+
+  <!-- Good Testbed Box -->
+  <rect x="58" y="390" width="546" height="238" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="78" y="416" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    AAA-STANDARD TESTBED = CLEAN SIGNAL
+  </text>
+  <text x="78" y="442" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Strict Soulslike Fairness Isolates True Player Skill
+  </text>
+  <text x="78" y="470" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Weighty, animation-committed attacks &amp; dodge timings
+  </text>
+  <text x="78" y="494" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Consistent boss tells &amp; tight hit validation
+  </text>
+  <text x="78" y="518" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Recorded errors reflect genuine tactical mistakes
+  </text>
+
+  <rect x="78" y="544" width="506" height="62" rx="10" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="331" y="571" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    15-PLAYER STUDY OUTCOME:
+  </text>
+  <text x="331" y="592" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    Zero control-induced noise across all empirical test sessions.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: COMBAT ANATOMY ==================== -->
+  <rect x="646" y="114" width="598" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="668" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. BOSS &amp; PLAYER COMBAT ANATOMY
+  </text>
+
+  <!-- Sub-card A: Boss Frame Timeline -->
+  <rect x="668" y="162" width="554" height="168" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="688" y="188" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    BOSS ATTACK READABILITY TIMELINE
+  </text>
+
+  <!-- 3 fasi temporali -->
+  <rect x="688" y="206" width="180" height="72" rx="10" fill="#451a03" fill-opacity="0.45" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="702" y="228" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">1. TELEGRAPH</text>
+  <text x="702" y="248" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Clear windup tell</text>
+  <text x="702" y="265" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11">Player reads timing</text>
+
+  <rect x="878" y="206" width="140" height="72" rx="10" fill="#4c0519" fill-opacity="0.45" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="892" y="228" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">2. ACTIVE HIT</text>
+  <text x="892" y="248" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Tight hitbox</text>
+  <text x="892" y="265" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11">Dodge window</text>
+
+  <rect x="1028" y="206" width="174" height="72" rx="10" fill="#082f49" fill-opacity="0.5" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="1042" y="228" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">3. RECOVERY</text>
+  <text x="1042" y="248" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Punish opening</text>
+  <text x="1042" y="265" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11">Rewards patience</text>
+
+  <text x="688" y="308" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Predictable attack windows make every death feel earned, never cheap.
+  </text>
+
+  <!-- Sub-card B: Commitment & Stamina -->
+  <rect x="668" y="346" width="554" height="142" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="688" y="372" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PLAYER COMMITMENT &amp; STAMINA PRESSURE
+  </text>
+
+  <rect x="688" y="388" width="248" height="82" rx="10" fill="#1e1b4b" fill-opacity="0.45" stroke="#6d28d9" stroke-width="1"/>
+  <text x="704" y="412" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">ANIMATION COMMITMENT</text>
+  <text x="704" y="434" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Deliberate swings &amp; dodges</text>
+  <text x="704" y="453" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">punish panic button-mashing.</text>
+
+  <rect x="954" y="388" width="248" height="82" rx="10" fill="#082f49" fill-opacity="0.4" stroke="#0891b2" stroke-width="1"/>
+  <text x="970" y="412" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">STAMINA ECONOMY</text>
+  <text x="970" y="434" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Shared budget across offense</text>
+  <text x="970" y="453" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">&amp; evasion enforces spacing.</text>
+
+  <!-- Sub-card C: 2-Phase Escalation -->
+  <rect x="668" y="504" width="554" height="124" rx="14" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="688" y="530" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    TWO-PHASE BOSS ESCALATION
+  </text>
+  <text x="688" y="556" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Phase 1 (Core Duel) -&gt; Phase 2 (Lightning Escalation)
+  </text>
+  <text x="688" y="582" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Phase 1 establishes baseline reads; Phase 2 ramps visual &amp; spatial
+  </text>
+  <text x="688" y="602" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    pressure to stress-test DDA flow retention under escalating stakes.
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Core Principle: Reliable adaptive difficulty requires honest, responsive combat design at its foundation
+  </text>
+</svg>

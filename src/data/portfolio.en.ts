@@ -277,15 +277,21 @@ export const PORTFOLIO_EN = {
           scopeBadge: "Complete PC & VR Build",
           media: {
             type: "video",
-            src: "/videos/puppeteer.mp4",
-            caption: "VR gameplay & sensory exploration inside the manor"
+            src: "/videos/puppeteer_echolocation.mp4",
+            caption: "Focused gameplay clip: monocle aperture & white-light heart echolocation"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/puppeteer_echolocation_loop.svg",
+            alt: "Whisper of the Puppeteer — Sensory Deprivation & Heart Sonar Risk Loop",
+            caption: "Sensory design breakdown: difficulty-scaled monocle darkness & acoustic risk of squeezing the Heart"
           },
           whatAndWhy: "Rather than treating darkness as passive atmosphere, I mechanically replaced sight with sound. Early in the game the player is blinded and restricted to a tiny circular monocle slit; an NPC grants a Heart that, when squeezed, emits an acoustic pulse rendered as stylized white-light echolocation across the house.",
           processDetails: {
             ideation: "Designed to force players to actually listen to room acoustics and the Guiding Voice instead of rushing visually through corridors.",
             mechanicsOrTuning: [
-              "Monocle Constraint: narrow circular aperture removes peripheral awareness and forces deliberate auditory scanning.",
-              "Heart Echolocation Pulse: squeezing the heart sends a propagating sound wave that briefly silhouettes walls and geometry in stark white light.",
+              "Monocle Difficulty Scaling: difficulty presets shrink the circular aperture and darken the outer screen, increasing reliance on audio cues.",
+              "Heart Echolocation Risk-Reward: squeezing the Heart emits a white-light sonar pulse on a cooldown—if triggered too close to the Puppeteer's voice, he hears it and hunts immediately.",
               "Dynamic Guiding Voice: shifts audio sources room-by-room as objectives complete—misreading its direction leads straight into lethal Puppeteer spawn rooms."
             ],
             iterationOrResult: "Produced a focused 30-minute to 2-hour tension loop where audio cues directly govern survival and route choice."
@@ -298,13 +304,20 @@ export const PORTFOLIO_EN = {
           scopeBadge: "FMOD Studio + Steam Audio",
           media: {
             type: "image",
-            src: "/images/puppeteer_immagine3.png",
-            caption: "Manor environment driven by FMOD procedural filtering & Steam Audio occlusion"          },
+            src: "/images/puppeteer_fmod_rain.png",
+            caption: "FMOD Studio setup: procedural exterior rain event driven by window-distance attenuation"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/puppeteer_audio_architecture.svg",
+            alt: "Whisper of the Puppeteer — FMOD, Steam Audio & 5 SOFA HRTF Pipeline",
+            caption: "Acoustic architecture: window-weighted low-pass, 3rd-order Steam Audio reflections & SOFA HRTF test"
+          },
           whatAndWhy: "When navigation depends on hearing which room a sound comes from, basic stereo panning fails. I engineered a physically grounded audio pipeline in FMOD Studio and Steam Audio—starting with an interactive 5-profile HRTF calibration test—so exterior rain, footsteps, and threats behave realistically across walls, doors, and materials.",
           processDetails: {
-            ideation: "Because ear geometry varies per person, offering 5 selectable HRTF profiles via a quick test lets each player maximize directional accuracy before entering the manor.",
+            ideation: "Because ear geometry varies per person, offering a pre-game listening test across 5 selectable SOFA HRTF profiles lets each player lock in peak directional accuracy before entering the manor.",
             mechanicsOrTuning: [
-              "Weighted Window Low-Pass (FMOD): exterior weather audio is procedurally muffled based on distance to the nearest window averaged with all other windows—reaching peak muffling at the exact center of the house.",
+              "Modular Window-Weighted Low-Pass (FMOD): exterior ambience (currently rain/weather, built so any future exterior sound inherits it) is muffled using distance to the nearest window averaged with all others—peaking at the house center.",
               "Procedural Footsteps (FMOD): dynamic surface-driven footsteps across sand, gravel, dirt, grass, and wood.",
               "Steam Audio Auralization: absorptive wood materials, wall/door occlusion on Puppeteer footsteps and voice cues, and room reverb computed up to 3rd-order reflections."
             ],
@@ -317,17 +330,24 @@ export const PORTFOLIO_EN = {
           title: "Playable Physics Piano Puzzle & Non-Musician Balancing",
           scopeBadge: "Playtested & Iterated",
           media: {
+            type: "video",
+            src: "/videos/puppeteer_piano.mp4",
+            caption: "VR gameplay capture: interacting directly with the playable physics piano"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/puppeteer_immagine1.png",
-            caption: "Atmospheric exploration leading toward the manor's puzzle room"          },
-          whatAndWhy: "The manor's central progression blocker is a fully playable piano: players must gather environmental clues in the room to deduce and perform the right melody. Early playtests revealed an accessibility wall—only musicians with absolute pitch could solve it—leading to structured design iterations.",
+            src: "/images/puppeteer_piano_iteration.svg",
+            alt: "Whisper of the Puppeteer — Piano Puzzle Playtest Iteration (16 to 7 Keys)",
+            caption: "Playtest log: matching piano pitch to the humming voice & trimming the sequence from 16 to 7 keys"
+          },
+          whatAndWhy: "The manor's central progression blocker is a fully playable piano with zero visual sheet-music hints: players listen to the Guiding Voice humming the melody and reproduce it by ear. Early playtests proved brutal—only musicians with absolute pitch could solve it—triggering structured tuning rounds.",
           processDetails: {
-            ideation: "Built the main puzzle around active listening and musical interaction rather than standard key-and-lock backtracking.",
+            ideation: "Built the main puzzle around pure auditory recall and tactile interaction rather than standard key-and-lock backtracking or UI hints.",
             mechanicsOrTuning: [
-              "Fully Playable Instrument: every key produces real-time notes and reacts physically to input on both PC and Meta XR hands.",
-              "Diegetic Clues: solution hints are embedded in the piano room itself rather than explicit UI tutorials."
+              "Fully Playable Instrument: every key produces real-time notes and reacts physically to PC input and direct Meta XR hand presses.",
+              "Diegetic Audio Clue: the Guiding Voice hums the target melody as the sole clue, forcing careful ear-to-key matching."
             ],
-            iterationOrResult: "Playtest Pivot: progressively simplified the target melody and sharpened clue clarity across test rounds until non-musician players could reliably solve it (30m for musicians, up to ~2h for casual testers)."
+            iterationOrResult: "Playtest Pivot: first collaborated with musicians to match the piano's pitch accurately to the humming voice, then progressively shortened the sequence from 16 keys down to 7—making it solvable by non-musicians (30m for musicians, up to ~2h for casual players)."
           }
         },
         {
@@ -338,7 +358,13 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/puppeteer_immagine2.png",
-            caption: "Puppeteer pursuit encounter & Meta XR VR interaction build"
+            caption: "In-engine encounter: Puppeteer emerging in the manor with expanding white acoustic footstep rings"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/puppeteer_vr_threat_map.svg",
+            alt: "Whisper of the Puppeteer — Meta XR VR Gestures, Haptic Radar & NavMesh A* Pursuit",
+            caption: "VR UX & threat flow: physical gestures, distance-scaled haptics & deterministic A* chase"
           },
           whatAndWhy: "For the complete Meta XR VR version, I redesigned interactions around natural physical gestures and replaced visual HUD markers with distance-scaled controller haptics—while keeping the Puppeteer as a clean, deterministic punishment threat for losing the Guiding Voice.",
           processDetails: {
@@ -425,6 +451,7 @@ export const PORTFOLIO_EN = {
       authors: "Mauro Brochier (Supervisor: Prof. Laura Ripamonti)",
       teamRoles: "Solo Researcher, Technical Game Designer, Systems Programmer",
       tags: ["Dynamic Difficulty Adjustment", "System Design", "Player Telemetry", "Combat Design", "Technical Art (MRT)", "Unity"],
+      gameplayId: "yCxeOZm4RtE",
       designFeatures: [
         {
           id: "dda-architecture",
@@ -434,7 +461,13 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/dda_immagine2.png",
-            caption: "Boss encounter testbed driven by the decoupled DDA module"
+            caption: "Phase-2 lightning boss encounter running live under the decoupled DDA module"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/dda_blackbox_architecture.svg",
+            alt: "DDA Research Framework — Decoupled Black-Box Plug-and-Play Architecture",
+            caption: "Integration architecture: normalized input sensors, protected DDA core & designer-bounded hooks"
           },
           whatAndWhy: "Difficulty systems fail in production when hardcoded into enemy scripts. I engineered the DDA software as an independent, decoupled Unity module—completely separate from the Soulslike testbed—so it can ingest normalized telemetry and drive designer-exposed difficulty levers in virtually any action or survival game.",
           processDetails: {
@@ -455,7 +488,13 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/dda_immagine3.png",
-            caption: "High-friction Soulslike encounter evaluated during the 15-player Flow study"
+            caption: "15-player empirical results: increased Flow-channel retention, modulation invisibility & perceived fairness"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/dda_study_protocol.svg",
+            alt: "DDA Empirical Study — 15-Player Triangulation Protocol",
+            caption: "Validation methodology: skill-tier stratification & telemetry-to-Flow survey cross-analysis"
           },
           whatAndWhy: "An adaptive system is only as good as real player data. I conducted a structured qualitative and quantitative study across 15 players of varying skill levels to verify whether real-time modulation improved Flow retention and session engagement without veterans noticing artificial help.",
           processDetails: {
@@ -464,7 +503,7 @@ export const PORTFOLIO_EN = {
               "Tested across mixed skill tiers from casual action players to Soulslike veterans.",
               "Evaluated perceived fairness, tension sustainability, and engagement duration across punishing boss encounters."
             ],
-            iterationOrResult: "Demonstrated measurable improvements in Flow retention and perceived fairness (Master's research supervised by Prof. Laura Ripamonti, University of Milan)."
+            iterationOrResult: "Recorded +28.9% time in the Flow channel, 73.3% modulation invisibility, -55% stress recovery time, +0.28 mastery acceleration, and 4.53/7 perceived agency (Master's research supervised by Prof. Laura Ripamonti, University of Milan)."
           }
         },
         {
@@ -475,7 +514,13 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/dda_immagine1.png",
-            caption: "Punishing Soulslike combat loop built for uncorrupted telemetry"
+            caption: "Phase-1 Soulslike boss duel: backlit silhouettes, spacing & committed melee attack timing"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/dda_combat_design.svg",
+            alt: "Soulslike Testbed — Combat Feel Integrity & Boss Encounter Anatomy",
+            caption: "Why tight combat matters: preventing noisy telemetry via readable boss timelines & stamina discipline"
           },
           whatAndWhy: "Poor combat feel produces noisy data: if players die to clunky controls or unfair hitboxes, telemetry cannot measure true difficulty friction. I designed and built a weighty, punishing Soulslike combat loop with readable boss tells so every mistake reflected authentic gameplay challenge.",
           processDetails: {
@@ -490,20 +535,25 @@ export const PORTFOLIO_EN = {
         {
           id: "dda-mrt-gore",
           discipline: "Technical Art & Diegetic Feedback",
-          title: "Dynamic Armor Breakage & MRT Animated Blood Rendering",
+          title: "Physics Helmet Detachment & MRT Armor-Anchored Blood",
           scopeBadge: "Technical Craft",
           media: {
-            type: "placeholder",
-            src: "",
-            alt: "Dynamic Armor Breakage & MRT Animated Blood Pipeline",
-            caption: "Before/after armor fracture & MRT render target capture queued for archive update"
+            type: "video",
+            src: "/videos/dda_armor_blood.mp4",
+            caption: "Spliced combat clip: non-sliding MRT armor blood buildup & physics helmet detachment"
           },
-          whatAndWhy: "To communicate combat lethality viscerally without cluttering the screen, I implemented dynamic armor breakage with real-time texture damage and a custom blood-rendering pipeline using Multiple Render Targets (MRT), preventing blood decals from sliding during player animations.",
+          processMedia: {
+            type: "image",
+            src: "/images/dda_mrt_pipeline.svg",
+            alt: "Soulslike Testbed — MRT Armor-Anchored Blood & Helmet Detachment",
+            caption: "Technical breakdown: replacing sliding Decal Projectors with an MRT armor-anchored target & helmet ejection"
+          },
+          whatAndWhy: "To communicate combat lethality viscerally without cluttering the HUD, I implemented physics-driven helmet detachment—catapulting the helmet off to leave the player's head exposed—paired with a Multiple Render Targets (MRT) blood pipeline anchored directly to the armor so stains never slide during animations.",
           processDetails: {
             ideation: "Standard Unity Decal Projectors slide awkwardly across deforming SkinnedMeshRenderers during fast combat animations, breaking immersion.",
             mechanicsOrTuning: [
-              "Dynamic Armor Breakage: progressive structural damage triggers real-time armor fracturing and texture wear.",
-              "MRT Blood Pipeline: paints blood directly onto the character's render target space so stains stay locked to animated armor and limbs."
+              "Physics Helmet Detachment: heavy damage detaches the helmet from the armor rig with a realistic launch impulse, exposing the character's head.",
+              "MRT Blood Pipeline: writes blood stains directly onto a render target anchored to the player's armor so stains deform 1:1 with movement."
             ],
             iterationOrResult: "Delivered crisp, non-sliding visceral feedback that reinforced high-stakes Soulslike immersion throughout testing."
           }

@@ -1,0 +1,208 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="280" cy="300" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+  <circle cx="980" cy="360" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    WHISPER OF THE PUPPETEER // SENSORY REPLACEMENT DESIGN
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Monocle Deprivation, Heartbeat Sonar Risk &amp; Acoustic Navigation
+  </text>
+  <rect x="1032" y="42" width="212" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1138" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    PC &amp; META XR VR · AUDIO-FIRST
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: MONOCLE & DIFFICULTY ==================== -->
+  <rect x="36" y="114" width="520" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. SENSORY DIFFICULTY SCALING (MONOCLE FOV)
+  </text>
+
+  <!-- Confronto Visivo Facile vs Difficile -->
+  <!-- Box Easy -->
+  <rect x="58" y="162" width="228" height="196" rx="14" fill="#1e293b" fill-opacity="0.55" stroke="#475569" stroke-width="1.2"/>
+  <text x="172" y="186" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    EASIER DIFFICULTY
+  </text>
+  <circle cx="172" cy="258" r="52" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+  <circle cx="172" cy="258" r="32" fill="#22d3ee" fill-opacity="0.12" stroke="#67e8f9" stroke-dasharray="4 3" stroke-width="1"/>
+  <text x="172" y="262" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">Wider Slit</text>
+  <text x="172" y="338" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">
+    Dim ambient surround visible
+  </text>
+
+  <!-- Box Hard -->
+  <rect x="306" y="162" width="228" height="196" rx="14" fill="#020617" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="420" y="186" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    HIGHER DIFFICULTY
+  </text>
+  <circle cx="420" cy="258" r="32" fill="#0f172a" stroke="#a78bfa" stroke-width="2"/>
+  <circle cx="420" cy="258" r="14" fill="#a78bfa" fill-opacity="0.15"/>
+  <text x="420" y="262" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Tight</text>
+  <text x="420" y="338" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">
+    Near-black surround (ear-first)
+  </text>
+
+  <!-- Card Razionale Design 1 -->
+  <rect x="58" y="376" width="476" height="118" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="402" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    › WHY REPLACE SIGHT WITH SOUND?
+  </text>
+  <text x="76" y="426" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    Standard horror lets players sprint using visual sightlines.
+  </text>
+  <text x="76" y="447" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    Stripping peripheral vision + removing HUD markers makes
+  </text>
+  <text x="76" y="468" fill="#67e8f9" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">
+    spatial hearing &amp; room acoustics mandatory to survive.
+  </text>
+
+  <!-- Card Razionale Design 2 -->
+  <rect x="58" y="510" width="476" height="118" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="536" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    › DIFFICULTY AS PERCEPTION FRICTION
+  </text>
+  <text x="76" y="560" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    Instead of inflating enemy HP, difficulty shrinks the monocle
+  </text>
+  <text x="76" y="581" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    aperture and darkens outer geometry—raising reliance on
+  </text>
+  <text x="76" y="602" fill="#c4b5fd" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">
+    3D Voice localization and timed Heart sonar pulses.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: NAVIGATION & RISK LOOP ==================== -->
+  <rect x="576" y="114" width="668" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="598" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. TWO-SIGNAL NAVIGATION &amp; HEART SONAR RISK-REWARD
+  </text>
+
+  <!-- Signal 1: Heart Sonar -->
+  <rect x="598" y="162" width="302" height="148" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="614" y="186" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    ACTIVE · HEART ECHOLOCATION
+  </text>
+  <text x="614" y="210" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Squeeze Heart -&gt; White-light sonar
+  </text>
+  <text x="614" y="229" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Cooldown gated (no free spam)
+  </text>
+  <rect x="612" y="244" width="274" height="52" rx="8" fill="#4c0519" fill-opacity="0.65" stroke="#fb7185" stroke-width="1"/>
+  <text x="622" y="264" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    STEALTH RISK: Emits audible pulse!
+  </text>
+  <text x="622" y="282" fill="#ffe4e6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    Too close to boss = instant hunt!
+  </text>
+
+  <!-- Signal 2: Guiding Voice -->
+  <rect x="920" y="162" width="302" height="148" rx="14" fill="#1e1b4b" fill-opacity="0.6" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="936" y="186" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PASSIVE · 3D GUIDING VOICE
+  </text>
+  <text x="936" y="210" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Spatialized via FMOD + HRTF
+  </text>
+  <text x="936" y="229" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Moves room-by-room per goal
+  </text>
+  <text x="936" y="248" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Zero minimap or HUD markers
+  </text>
+  <text x="936" y="276" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    › Requires careful ear triangulation
+  </text>
+
+  <!-- Frecce verso Decision Gate -->
+  <line x1="749" y1="310" x2="749" y2="338" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <line x1="1071" y1="310" x2="1071" y2="338" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Decision Gate -->
+  <rect x="650" y="342" width="520" height="66" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="910" y="368" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="800">
+    PLAYER NAVIGATION DECISION AT DOORWAYS
+  </text>
+  <text x="910" y="390" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Balance white-light spatial clues vs. Voice origin vs. Boss proximity
+  </text>
+
+  <!-- Frecce verso Outcomes -->
+  <path d="M 810 408 L 810 426 L 749 426 L 749 444" stroke="#22d3ee" stroke-width="2" fill="none" marker-end="url(#arrowCyan)"/>
+  <path d="M 1010 408 L 1010 426 L 1071 426 L 1071 444" stroke="#fb7185" stroke-width="2" fill="none" marker-end="url(#arrowRose)"/>
+
+  <!-- Outcome Safe -->
+  <rect x="598" y="448" width="302" height="180" rx="14" fill="#082f49" fill-opacity="0.38" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="614" y="474" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    CORRECT ROOM · PROGRESS
+  </text>
+  <text x="614" y="502" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">
+    Voice Advances Objective
+  </text>
+  <text x="614" y="528" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Unlocks next estate sector
+  </text>
+  <text x="614" y="550" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Guiding Voice shifts source
+  </text>
+  <text x="614" y="572" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Safe from spawn punishment
+  </text>
+
+  <!-- Outcome Hunt -->
+  <rect x="920" y="448" width="302" height="180" rx="14" fill="#4c0519" fill-opacity="0.35" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="936" y="474" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    WRONG DOOR OR LOUD SONAR
+  </text>
+  <text x="936" y="502" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">
+    Puppeteer Pursuit Triggered
+  </text>
+  <text x="936" y="528" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Wrong room trigger OR pulsing
+  </text>
+  <text x="936" y="546" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    Heart inside Puppeteer earshot
+  </text>
+  <text x="936" y="572" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Triggers NavMesh A* chase
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Design Pillar: Even the player's navigation aid (Heart Sonar) carries acoustic risk—forcing deliberate listening over spam
+  </text>
+</svg>

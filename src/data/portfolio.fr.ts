@@ -237,15 +237,21 @@ export const PORTFOLIO_FR = {
           scopeBadge: "Build PC & VR Complète",
           media: {
             type: "video",
-            src: "/videos/puppeteer.mp4",
-            caption: "Gameplay VR et exploration sensorielle à l'intérieur du manoir"
+            src: "/videos/puppeteer_echolocation.mp4",
+            caption: "Clip ciblé : ouverture du monocle & écholocalisation blanche du Cœur"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/puppeteer_echolocation_loop.svg",
+            alt: "Whisper of the Puppeteer — Schéma Privation Visuelle & Risque Sonar",
+            caption: "Design sensoriel : obscurcissement du monocle selon la difficulté & risque acoustique du Cœur"
           },
           whatAndWhy: "Plutôt que d'utiliser l'obscurité comme simple décor, j'ai mécaniquement remplacé la vue par l'ouïe. Dès le début, le joueur est aveuglé et ne perçoit le monde qu'à travers la fente circulaire d'un monocle ; un PNJ lui confie un Cœur qui, une fois pressé, émet une impulsion sonore illuminant brièvement l'architecture en lumière blanche.",
           processDetails: {
             ideation: "Conçu pour contraindre le joueur à écouter l'acoustique des pièces et la Voix Guide au lieu de foncer visuellement dans les couloirs.",
             mechanicsOrTuning: [
-              "Contrainte du Monocle : l'ouverture réduite supprime la vision périphérique et impose un repérage auditif actif.",
-              "Sonar du Cœur : presser le cœur propage une onde acoustique dessinant les volumes alentour en lumière blanche stylisée.",
+              "Monocle & Difficulté : plus la difficulté augmente, plus l'ouverture circulaire rétrécit et plus l'écran s'assombrit, rendant l'écoute indispensable.",
+              "Sonar du Cœur (Risque-Récompense) : presser le Cœur déclenche l'onde blanche avec un cooldown ; trop près de la voix du Marionnettiste, il vous entend et lance immédiatement la poursuite.",
               "Voix Guide Dynamique : déplace sa source sonore de pièce en pièce au fil des objectifs—une erreur d'orientation mène droit aux salles d'apparition du Marionnettiste."
             ],
             iterationOrResult: "Crée une boucle de tension ciblée (30 min à 2 h selon l'aisance spatiale et musicale) où l'écoute conditionne la survie."
@@ -258,14 +264,20 @@ export const PORTFOLIO_FR = {
           scopeBadge: "FMOD Studio + Steam Audio",
           media: {
             type: "image",
-            src: "/images/puppeteer_immagine3.png",
-            caption: "Environnement du manoir piloté par filtrage procédural FMOD et occlusion Steam Audio"
+            src: "/images/puppeteer_fmod_rain.png",
+            caption: "Événement pluie dans FMOD Studio avec atténuation procédurale pondérée par les fenêtres"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/puppeteer_audio_architecture.svg",
+            alt: "Whisper of the Puppeteer — Pipeline FMOD, Steam Audio & 5 Profils SOFA HRTF",
+            caption: "Architecture acoustique : passe-bas pondéré par les fenêtres, réflexions 3e ordre Steam Audio & test SOFA"
           },
           whatAndWhy: "Quand la survie dépend de la capacité à identifier la pièce d'origine d'un son, un simple panoramique stéréo ne suffit plus. J'ai conçu un pipeline acoustique sous FMOD Studio et Steam Audio—ouvert par un test de calibration sur 5 profils HRTF—pour que pluie extérieure, bruits de pas et menaces traversent murs et portes avec réalisme.",
           processDetails: {
-            ideation: "La morphologie auriculaire variant d'une personne à l'autre, proposer un test rapide de 5 profils HRTF assure à chaque joueur une localisation directionnelle fiable.",
+            ideation: "La morphologie auriculaire variant selon chacun, un test d'écoute pré-partie sur 5 profils SOFA HRTF permet au joueur de verrouiller le profil le plus précis pour son audition.",
             mechanicsOrTuning: [
-              "Atténuation par Fenêtres (FMOD) : filtre passe-bas procédural piloté par la distance à la fenêtre la plus proche moyennée avec toutes les autres—atteignant l'étouffement maximal au centre exact de la maison.",
+              "Atténuation Modulaire par Fenêtres (FMOD) : l'ambiance extérieure (pluie actuelle, pensée de façon modulaire pour tout futur son externe) est filtrée selon la distance à la fenêtre la plus proche moyennée avec les autres—étouffement maximal au centre de la maison.",
               "Bruits de Pas Procéduraux (FMOD) : variation dynamique sur 5 surfaces (sable, gravier, terre, herbe, bois).",
               "Auralisation Steam Audio : matériaux bois absorbants, occlusion murs/portes sur les pas du Marionnettiste et la Voix, et réverbération calculée jusqu'à la 3e réflexion."
             ],
@@ -277,19 +289,25 @@ export const PORTFOLIO_FR = {
           discipline: "Puzzle Design & Itération Playtest",
           title: "Piano Physique Jouable & Équilibrage pour Non-Musiciens",
           scopeBadge: "Itéré par Playtests",
-          media: {
-            type: "image",
-            src: "/images/puppeteer_immagine1.png",
-            caption: "Exploration atmosphérique menant à la salle de l'énigme musicale"
+         media: {
+            type: "video",
+            src: "/videos/puppeteer_piano.mp4",
+            caption: "Capture gameplay VR : interaction directe avec le piano physique jouable"
           },
-          whatAndWhy: "L'énigme centrale repose sur un piano entièrement jouable : le joueur doit relever des indices diégétiques dans la pièce pour rejouer la bonne mélodie. Les premiers playtests ont révélé un mur de difficulté—seuls les musiciens dotés de l'oreille absolue y arrivaient—ce qui a motivé plusieurs itérations de design.",
+          processMedia: {
+            type: "image",
+            src: "/images/puppeteer_piano_iteration.svg",
+            alt: "Whisper of the Puppeteer — Itération Playtest du Piano (16 à 7 touches)",
+            caption: "Journal d'itération : calibration du pitch sur la voix fredonnée & réduction de 16 à 7 touches"
+          },
+          whatAndWhy: "L'énigme centrale repose sur un piano entièrement jouable sans partition ni aide visuelle : le seul indice est la Voix féminine qui fredonne la mélodie. Les premiers playtests ont révélé un mur de difficulté—seuls les musiciens à l'oreille absolue y arrivaient—conduisant à un rééquilibrage précis.",
           processDetails: {
-            ideation: "Ancrer l'énigme principale dans la thématique sonore et tactile plutôt que dans une chasse aux clés classique.",
+            ideation: "Ancrer l'énigme principale dans l'écoute active et le jeu tactile plutôt que dans une chasse aux clés ou des indices HUD.",
             mechanicsOrTuning: [
-              "Instrument Temps Réel : chaque touche émet sa note et répond physiquement sur PC comme avec les mains en VR.",
-              "Indices Diégétiques : les repères de séquence sont intégrés au décor de la salle sans tutoriel intrusif."
+              "Instrument Temps Réel : chaque touche émet sa note et réagit physiquement sur PC comme sous les mains en Meta XR.",
+              "Indice Purement Auditif : la Voix Guide fredonne la mélodie cible comme unique repère diégétique."
             ],
-            iterationOrResult: "Pivot Playtest : simplification progressive de la mélodie cible et clarification des indices jusqu'à ce que des testeurs non-musiciens résolvent l'énigme de façon fiable (30 min pour musiciens, ~2 h pour joueurs occasionnels)."
+            iterationOrResult: "Pivot Playtest : d'abord calibré la hauteur (pitch) du piano avec des musiciens pour l'aligner exactement sur la voix, puis raccourci la séquence requise de 16 touches à 7—permettant aux non-musiciens de résoudre l'énigme à l'oreille (30 min à 2 h au total)."
           }
         },
         {
@@ -300,7 +318,13 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/puppeteer_immagine2.png",
-            caption: "Rencontre avec le Marionnettiste et build interactive Meta XR VR"
+            caption: "Rencontre in-game : le Marionnettiste dans le manoir avec ondes blanches sous ses pas"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/puppeteer_vr_threat_map.svg",
+            alt: "Whisper of the Puppeteer — Gestes VR Meta XR, Radar Haptique & Poursuite NavMesh A*",
+            caption: "UX VR & logique de menace : gestes physiques, haptique graduée & poursuite déterministe A*"
           },
           whatAndWhy: "Pour la version VR complète sur Meta XR, chaque interaction a été repensée autour de gestes naturels et de retours haptiques gradués selon la distance aux objectifs—tout en gardant le Marionnettiste comme punition déterministe en cas de perte de la Voix Guide.",
           processDetails: {
@@ -337,6 +361,7 @@ export const PORTFOLIO_FR = {
       authors: "Mauro Brochier (Sous la direction de la Prof. Laura Ripamonti)",
       teamRoles: "Chercheur Solo, Technical Game Designer, Systems Programmer",
       tags: ["Dynamic Difficulty Adjustment", "System Design", "Télémétrie Joueur", "Combat Design", "Technical Art (MRT)", "Unity"],
+      gameplayId: "https://www.youtube.com/watch?v=yCxeOZm4RtE",
       designFeatures: [
         {
           id: "dda-architecture",
@@ -346,7 +371,13 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/dda_immagine2.png",
-            caption: "Testbed de combat de boss piloté par le module DDA découplé"
+            caption: "Combat de boss Phase 2 (éclairs) exécuté en direct sous le module DDA découplé"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/dda_blackbox_architecture.svg",
+            alt: "Framework DDA — Architecture Black-Box Plug-and-Play Découplée",
+            caption: "Architecture d'intégration : capteurs normalisés, cœur DDA protégé & bornes de sécurité designer"
           },
           whatAndWhy: "Un système de difficulté échoue en production s'il est codé en dur dans les scripts ennemis. J'ai conçu le logiciel DDA comme un module Unity autonome, totalement séparé du testbed Soulslike : il consomme une télémétrie normalisée et pilote des leviers exposés au designer, le rendant intégrable sur n'importe quel jeu d'action ou de survie.",
           processDetails: {
@@ -367,7 +398,13 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/dda_immagine3.png",
-            caption: "Affrontement Soulslike exigeant évalué lors de l'étude de Flow sur 15 joueurs"
+            caption: "Résultats empiriques (n = 15) : temps accru dans le canal de Flow, forte invisibilité & équité perçue"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/dda_study_protocol.svg",
+            alt: "Étude Empirique DDA — Protocole de Triangulation sur 15 Joueurs",
+            caption: "Méthodologie de validation : cohorte multi-niveaux & croisement télémétrie / psychologie du Flow"
           },
           whatAndWhy: "Un système adaptatif ne vaut que par ses données terrain. J'ai mené une étude qualitative et quantitative auprès de 15 joueurs aux profils variés afin de vérifier si la modulation temps réel améliorait le maintien du Flow et la durée d'engagement sans que les vétérans ne perçoivent d'aide artificielle.",
           processDetails: {
@@ -376,7 +413,7 @@ export const PORTFOLIO_FR = {
               "Panel hétérogène allant de joueurs action occasionnels à des habitués de Soulslike.",
               "Mesure de l'équité perçue, de la tenue de la tension et de l'endurance sur des combats de boss punitifs."
             ],
-            iterationOrResult: "Gains mesurables sur la rétention du Flow et le sentiment de justesse (travail de Master encadré par la Prof. Laura Ripamonti, Université de Milan)."
+            iterationOrResult: "Résultats mesurés : +28.9 % de temps dans le canal de Flow, 73.3 % d'invisibilité perçue, -55 % de temps de récupération au stress, +0.28 d'accélération de maîtrise et 4.53/7 de sentiment d'agentivité (Master encadré par la Prof. Laura Ripamonti, UniMi)."
           }
         },
         {
@@ -387,7 +424,13 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/dda_immagine1.png",
-            caption: "Boucle de combat Soulslike exigeante conçue pour une télémétrie fiable"
+            caption: "Duel de boss Phase 1 en contre-jour : gestion d'espace et timing d'attaque engagé"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/dda_combat_design.svg",
+            alt: "Testbed Soulslike — Intégrité du Combat Feel & Anatomie du Boss",
+            caption: "Pourquoi soigner le combat : éviter une télémétrie bruitée grâce aux tells lisibles et à l'endurance"
           },
           whatAndWhy: "Un mauvais game design produit des données sales : si les joueurs meurent à cause de contrôles flottants ou de hitboxes imprécises, la télémétrie ne mesure plus la vraie difficulté. J'ai conçu un système de combat lourd, exigeant et lisible afin que chaque défaite reflète fidèlement le niveau d'erreur du joueur.",
           processDetails: {
@@ -402,20 +445,25 @@ export const PORTFOLIO_FR = {
         {
           id: "dda-mrt-gore",
           discipline: "Technical Art & Feedback Diégétique",
-          title: "Rupture Dynamique d'Armure & Rendu du Sang via MRT",
+          title: "Éjection Physique du Casque & Rendu du Sang MRT Ancré à l'Armure",
           scopeBadge: "Technical Craft",
           media: {
-            type: "placeholder",
-            src: "",
-            alt: "Rupture Dynamique d'Armure & Pipeline Sang MRT sur Mesh Animé",
-            caption: "Comparatif avant/après fracture d'armure et passes MRT en cours de mise à jour"
+            type: "video",
+            src: "/videos/dda_armor_blood.mp4",
+            caption: "Capture du testbed : sang MRT fixé à l'armure & éjection physique du casque"
           },
-          whatAndWhy: "Pour transmettre la brutalité des impacts sans surcharger le HUD, j'ai implémenté une rupture dynamique d'armure avec altération réelle des textures ainsi qu'un rendu du sang par Multiple Render Targets (MRT), évitant le glissement des décalcomanies pendant les animations du personnage.",
+          processMedia: {
+            type: "image",
+            src: "/images/dda_mrt_pipeline.svg",
+            alt: "Testbed Soulslike — Pipeline Sang MRT & Éjection du Casque",
+            caption: "Architecture technique : remplacement des Decal Projectors par un target MRT ancré à l'armure & éjection physique"
+          },
+          whatAndWhy: "Pour transmettre la brutalité des impacts sans surcharger le HUD, j'ai implémenté un détachement physique du casque—éjecté pour laisser la tête du joueur exposée—associé à un rendu du sang par Multiple Render Targets (MRT) sur une cible ancrée à l'armure afin qu'aucune tache ne glisse durant les animations.",
           processDetails: {
             ideation: "Les Decal Projectors classiques d'Unity (boîtes de projection) glissent visiblement sur les SkinnedMeshRenderers lors des animations rapides.",
             mechanicsOrTuning: [
-              "Rupture d'Armure : les dégâts accumulés fracturent progressivement les pièces et mettent à jour les textures en temps réel.",
-              "Pipeline Sang MRT : dessine le sang directement dans l'espace render target du personnage pour que les traces restent ancrées aux membres en mouvement."
+              "Éjection Physique du Casque : les dégâts détachent le casque du reste de l'armure avec une impulsion réaliste laissant le visage découvert.",
+              "Pipeline Sang MRT : écrit le sang dans un render target ancré à l'armure du joueur pour que les traces restent verrouillées en mouvement."
             ],
             iterationOrResult: "Un feedback viscéral net et réaliste qui renforce l'immersion durant les combats de boss."
           }
