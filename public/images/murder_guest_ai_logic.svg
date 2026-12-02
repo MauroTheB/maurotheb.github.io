@@ -1,0 +1,162 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="320" cy="360" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+  <circle cx="980" cy="360" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    MURDER MYSTERY INC. // AI &amp; SYSTEMS BALANCING
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Deterministic Guest Behavior Tree, Trait Decorators &amp; Suspicion Economy
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    GDD · BT &amp; SUSPICION 0–10
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: DETERMINISTIC SELECTOR ==================== -->
+  <rect x="36" y="114" width="640" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. BASE GUEST BEHAVIOR TREE (CLOCKWORK SELECTOR)
+  </text>
+
+  <!-- Root Selector -->
+  <rect x="126" y="160" width="460" height="52" rx="12" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="1.8"/>
+  <text x="356" y="183" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="800">
+    {Selector} Shared Base Guest AI
+  </text>
+  <text x="356" y="201" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    100% deterministic evaluation · modified only by Trait Decorators
+  </text>
+
+  <!-- Priority 1 -->
+  <rect x="58" y="228" width="596" height="70" rx="12" fill="#082f49" fill-opacity="0.5" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="76" y="252" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    PRIORITY 1 · LURE IN CURRENT ROOM
+  </text>
+  <text x="76" y="276" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    If matching Lure item is in current room -&gt; Take Lure [1 slot]
+  </text>
+
+  <!-- Priority 2 -->
+  <rect x="58" y="310" width="596" height="70" rx="12" fill="#082f49" fill-opacity="0.38" stroke="#0891b2" stroke-width="1.2"/>
+  <text x="76" y="334" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    PRIORITY 2 · LURE IN ADJACENT ROOM
+  </text>
+  <text x="76" y="358" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    If matching Lure is in neighbouring room -&gt; Move to Lure room [1 slot]
+  </text>
+
+  <!-- Priority 3 -->
+  <rect x="58" y="392" width="596" height="70" rx="12" fill="#1e1b4b" fill-opacity="0.45" stroke="#6d28d9" stroke-width="1.2"/>
+  <text x="76" y="416" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    PRIORITY 3 · SCHEDULED TIMELINE EVENT
+  </text>
+  <text x="76" y="440" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    If active Guest timeline event applies -&gt; Execute Event [1 slot]
+  </text>
+
+  <!-- Priority 4 -->
+  <rect x="58" y="474" width="596" height="70" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.2"/>
+  <text x="76" y="498" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    PRIORITY 4 (FALLBACK) · WEIGHTED ROOM WANDER
+  </text>
+  <text x="76" y="522" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+    Score neighbouring rooms (base + trait weights) -&gt; Move to highest
+  </text>
+
+  <!-- Why Deterministic -->
+  <rect x="58" y="560" width="596" height="68" rx="12" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="76" y="586" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    WHY ZERO RNG? (PUZZLE INTEGRITY)
+  </text>
+  <text x="76" y="608" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Identical plans always yield identical NPC outcomes—eliminating luck frustration.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: DECORATORS & SUSPICION ==================== -->
+  <rect x="696" y="114" width="548" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="716" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. DECORATOR TRAITS &amp; SUSPICION ECONOMY
+  </text>
+
+  <!-- Trait 1: Greedy -->
+  <rect x="716" y="160" width="508" height="74" rx="12" fill="#451a03" fill-opacity="0.34" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="734" y="186" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    DECORATOR · GREEDY
+  </text>
+  <text x="734" y="212" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Cash is treated as a high-priority Lure—reroutes Guest off schedule.
+  </text>
+
+  <!-- Trait 2: Alcoholic -->
+  <rect x="716" y="244" width="508" height="74" rx="12" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.4"/>
+  <text x="734" y="270" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    DECORATOR · ALCOHOLIC
+  </text>
+  <text x="734" y="296" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Wine acts as a Lure, consumed ONLY when unobserved by other Guests.
+  </text>
+
+  <!-- Trait 3: Suspicious -->
+  <rect x="716" y="328" width="508" height="74" rx="12" fill="#4c0519" fill-opacity="0.34" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="734" y="354" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    DECORATOR · SUSPICIOUS
+  </text>
+  <text x="734" y="380" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Keen observer—adds +2 EXTRA suspicion points on any witnessed anomaly.
+  </text>
+
+  <!-- Suspicion Economy Box -->
+  <rect x="716" y="418" width="508" height="210" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="736" y="446" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    SUSPICION BAR ECONOMY (0 -&gt; 10 FAIL THRESHOLD)
+  </text>
+
+  <!-- Barra 0 -> 10 -->
+  <rect x="736" y="460" width="468" height="16" rx="8" fill="#020617" stroke="#334155" stroke-width="1"/>
+  <rect x="738" y="462" width="188" height="12" rx="6" fill="#22d3ee" fill-opacity="0.7"/>
+  <rect x="928" y="462" width="140" height="12" rx="6" fill="#f59e0b" fill-opacity="0.75"/>
+  <rect x="1070" y="462" width="132" height="12" rx="6" fill="#e11d48" fill-opacity="0.85"/>
+  <text x="740" y="492" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">0 (Clean Plan)</text>
+  <text x="1200" y="492" text-anchor="end" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">10 pts = MISSION FAILED</text>
+
+  <!-- 4 Pillole Punteggi -->
+  <rect x="736" y="508" width="226" height="48" rx="8" fill="#4c0519" fill-opacity="0.35" stroke="#e11d48" stroke-width="1"/>
+  <text x="750" y="537" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Corpse in Room: +4 pts</text>
+
+  <rect x="978" y="508" width="226" height="48" rx="8" fill="#451a03" fill-opacity="0.35" stroke="#f59e0b" stroke-width="1"/>
+  <text x="992" y="537" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Blood / Weapon: +2 pts</text>
+
+  <rect x="736" y="566" width="226" height="48" rx="8" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="750" y="595" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Loud / Suspicious: +2</text>
+
+  <rect x="978" y="566" width="226" height="48" rx="8" fill="#082f49" fill-opacity="0.55" stroke="#22d3ee" stroke-width="1"/>
+  <text x="992" y="595" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Agent Talk Verb: -2 pts</text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Design Payoff: One deterministic base tree + modular Trait Decorators creates varied puzzle dynamics · New Game Designer 2025 (3rd Place)
+  </text>
+</svg>

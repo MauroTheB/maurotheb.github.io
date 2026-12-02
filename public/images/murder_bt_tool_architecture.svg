@@ -1,0 +1,154 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="300" cy="360" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+  <circle cx="960" cy="340" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    MURDER MYSTERY INC. // TECHNICAL DESIGN &amp; CUSTOM TOOLING
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Visual Behavior Tree Editor: Designer Workflow &amp; Node Architecture
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    UNITY TOOL · 8-WK SPRINT
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: WORKFLOW EVOLUTION ==================== -->
+  <rect x="36" y="114" width="590" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. WHY BUILD A CUSTOM UNITY EDITOR TOOL?
+  </text>
+
+  <!-- Bottleneck -->
+  <rect x="58" y="160" width="546" height="164" rx="14" fill="#4c0519" fill-opacity="0.32" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="78" y="186" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    BOTTLENECK · HARDCODED C# LOGIC
+  </text>
+  <text x="78" y="212" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Nested if / switch Trees Hide AI Intent
+  </text>
+  <text x="78" y="240" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Slows down priority tweaks during rapid puzzle playtesting
+  </text>
+  <text x="78" y="264" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Requires digging into code just to verify branch ordering
+  </text>
+  <text x="78" y="294" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    Risk: High friction across an 8-week academic production sprint.
+  </text>
+
+  <line x1="331" y1="324" x2="331" y2="358" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <!-- Solution -->
+  <rect x="58" y="362" width="546" height="266" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="78" y="388" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    SOLUTION · VISUAL NODE-GRAPH EDITOR IN UNITY
+  </text>
+  <text x="78" y="414" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Author, Inspect &amp; Debug AI Decisions Graphically
+  </text>
+  <text x="78" y="446" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Create &amp; link Selectors, Conditions &amp; Tasks via nodes and edges
+  </text>
+  <text x="78" y="470" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Instant visual inspection of full decision hierarchy in-editor
+  </text>
+  <text x="78" y="494" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Reorder branches visually without touching gameplay verb scripts
+  </text>
+
+  <rect x="78" y="524" width="506" height="82" rx="10" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="96" y="552" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PRODUCTION OUTCOME:
+  </text>
+  <text x="96" y="576" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Accelerated AI prototyping and debugging across all NPC archetypes
+  </text>
+  <text x="96" y="594" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    all the way to the live WebGL build on itch.io.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: NODE TAXONOMY ==================== -->
+  <rect x="646" y="114" width="598" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="668" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. NODE TAXONOMY &amp; SEPARATION OF RESPONSIBILITIES
+  </text>
+
+  <!-- Node 1: Selector -->
+  <rect x="668" y="160" width="554" height="104" rx="14" fill="#1e1b4b" fill-opacity="0.6" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="688" y="186" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    NODE TYPE A · SELECTOR / COMPOSITE NODES
+  </text>
+  <text x="688" y="212" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Deterministic Priority Routing Across Child Branches
+  </text>
+  <text x="688" y="236" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Evaluates branches left-to-right; defines clear fallback priority order.
+  </text>
+
+  <!-- Node 2: Conditions -->
+  <rect x="668" y="278" width="554" height="104" rx="14" fill="#451a03" fill-opacity="0.34" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="688" y="304" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    NODE TYPE B · CONDITION NODES
+  </text>
+  <text x="688" y="330" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Modular Context &amp; Room-State Checks
+  </text>
+  <text x="688" y="354" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Queries Guest state &amp; room nodes (Lure? Corpse? Scheduled Event?) cleanly.
+  </text>
+
+  <!-- Node 3: Tasks -->
+  <rect x="668" y="396" width="554" height="104" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="688" y="422" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    NODE TYPE C · ACTION TASK NODES
+  </text>
+  <text x="688" y="448" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Atomic, Reusable Gameplay Verbs
+  </text>
+  <text x="688" y="472" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Encapsulates room movement, lure pickup, event execution &amp; suspicion ticks.
+  </text>
+
+  <!-- Decoupling Bridge -->
+  <rect x="668" y="516" width="554" height="112" rx="14" fill="#0f172a" stroke="#475569" stroke-width="1.2"/>
+  <text x="688" y="544" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    TECHNICAL DESIGN ARCHITECTURE: DECOUPLED LAYERS
+  </text>
+  <text x="688" y="572" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    [ Visual Graph Topology (Editor) ]  &lt;-&gt;  [ Atomic Verbs &amp; Checks (C#) ]
+  </text>
+  <text x="688" y="598" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Rewiring decision branches never forces rewrites of underlying action code.
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Tooling Principle: Empowering visual AI authoring &amp; live graph inspection unlocks fast iteration across the whole team
+  </text>
+</svg>

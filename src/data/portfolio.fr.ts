@@ -504,7 +504,13 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/murder_immagine2.png",
-            caption: "IA déterministe des invités pilotée par l'éditeur Behavior Tree conçu sous Unity"
+            caption: "Fenêtre Custom dans l'Éditeur Unity : graphe visuel Behavior Tree avec un arbre sélectionné"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_bt_tool_architecture.svg",
+            alt: "Murder Mystery Inc. — Architecture de l'Éditeur Visuel Behavior Tree",
+            caption: "Architecture de l'outil : édition nodale & séparation d'avec le code C# des actions"
           },
           whatAndWhy: "Coder en dur des arbres de décision en C# freine les itérations de design et masque les intentions IA. J'ai développé un éditeur graphique à nœuds et liaisons directement dans l'éditeur Unity—gérant Selectors, Conditions et Tasks—afin de créer, lire et déboguer les comportements visuellement.",
           processDetails: {
@@ -524,7 +530,14 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/murder_immagine1.png",
-            caption: "Phase de planification tactique sur timeline entre les nœuds de pièces"
+            transparent: true,
+            caption: "Interface de planification in-game : timeline tactique, traits des invités & objets"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_guest_ai_logic.svg",
+            alt: "Murder Mystery Inc. — Behavior Tree Déterministe & Économie de Suspicion",
+            caption: "Logique IA & équilibrage : sélecteur BT partagé, décorateurs de traits & jauge de suspicion 0–10"
           },
           whatAndWhy: "Dans un puzzle sur timeline, une IA aléatoire ruine la stratégie : un bon plan ne doit pas dépendre de la chance. J'ai conçu un Behavior Tree de base 100 % déterministe partagé par tous les invités, modulé par des décorateurs de traits (Suspicious, Greedy, Alcoholic) qui rendent chaque réaction prévisible et déductible.",
           processDetails: {
@@ -545,7 +558,13 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/murder_immagine3.png",
-            caption: "Lecture autonome de l'exécution et bilan de suspicion de la mission"
+            caption: "Vue in-game du Scénario 1 en exécution : pièces interconnectées, agents & niveau de suspicion"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_room_graph_coupling.svg",
+            alt: "Murder Mystery Inc. — Modèle Room-Graph & Matrice Verbes/Objets",
+            caption: "Équilibrage du scénario : graphe de pièces, modificateurs Loud/Slow/Guarded & coûts en slots"
           },
           whatAndWhy: "Pour garder la phase de planification lisible sans surcharge de grille, les entités interagissent au niveau du nœud-pièce tandis que les descripteurs d'objets modifient le coût en slots et la portée sonore. J'ai intégré l'IA, les déclencheurs de suspicion et le flux puzzle complet du Scénario 1.",
           processDetails: {

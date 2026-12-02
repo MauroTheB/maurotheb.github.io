@@ -615,7 +615,13 @@ export const PORTFOLIO_IT = {
           media: {
             type: "image",
             src: "/images/murder_immagine2.png",
-            caption: "IA deterministica dei Guest guidata dall'Editor Behavior Tree custom in Unity"
+            caption: "Finestra Custom nell'Editor di Unity: grafo visuale Behavior Tree con un albero selezionato"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_bt_tool_architecture.svg",
+            alt: "Murder Mystery Inc. — Architettura Editor Visuale Behavior Tree",
+            caption: "Architettura del tool: workflow a nodi nell'Editor & disaccoppiamento dai verbi C#"
           },
           whatAndWhy: "Scrivere alberi decisionali direttamente dentro script C# rallenta le iterazioni di design e nasconde la logica. Ho costruito un Editor grafico a nodi e archi direttamente dentro Unity—con Selector, Condition e Task—per creare, leggere e debuggare i Behavior Tree in modo visivo.",
           processDetails: {
@@ -635,7 +641,14 @@ export const PORTFOLIO_IT = {
           media: {
             type: "image",
             src: "/images/murder_immagine1.png",
-            caption: "Fase di pianificazione su timeline tattica tra i nodi delle stanze"
+            transparent: true,
+            caption: "UI di pianificazione in-game: timeline tattica, tratti dei Guest & descrittori oggetti"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_guest_ai_logic.svg",
+            alt: "Murder Mystery Inc. — Behavior Tree Deterministico & Economia del Sospetto",
+            caption: "Logica AI & bilanciamento: selettore Behavior Tree base, Decoratori di tratti & scala sospetto 0–10"
           },
           whatAndWhy: "In un puzzle su timeline l'IA casuale distrugge la strategia: un buon piano non deve dipendere dalla fortuna. Ho progettato un Behavior Tree base 100% deterministico condiviso da tutti i Guest, applicando i tratti caratteriali (Suspicious, Greedy, Alcoholic) come Decoratori modulari così le reazioni risultano leggibili come un orologio.",
           processDetails: {
@@ -656,7 +669,13 @@ export const PORTFOLIO_IT = {
           media: {
             type: "image",
             src: "/images/murder_immagine3.png",
-            caption: "Riproduzione autonoma dell'esecuzione e valutazione del sospetto"
+            caption: "Vista in-game dello Scenario 1 in esecuzione: stanze interconnesse, agenti e stato di sospetto"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_room_graph_coupling.svg",
+            alt: "Murder Mystery Inc. — Modello Room-Graph & Matrice Verbi/Oggetti",
+            caption: "Bilanciamento scenario: astrazione a nodi-stanza, modificatori Loud/Slow/Guarded & costi verbi"
           },
           whatAndWhy: "Per mantenere leggibile la pianificazione senza griglie dispersive, le entità interagiscono a livello di nodo-stanza mentre i descrittori degli oggetti modificano durata e propagazione del rumore. Ho integrato l'IA, i trigger di sospetto e il flusso puzzle nello Scenario 1 lasciando piena libertà di soluzione.",
           processDetails: {

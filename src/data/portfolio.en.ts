@@ -616,8 +616,14 @@ export const PORTFOLIO_EN = {
           scopeBadge: "Custom Unity Editor Tool",
           media: {
             type: "image",
-            src: "/images/murder_immagine2.png",
-            caption: "Deterministic guest AI driven by the custom Unity Behavior Tree Editor"
+            src: "/images/murder_immagine2.png", // (aggiorna col nome file della tua foto BT Editor se diverso)
+            caption: "Custom Unity Editor Window: visual Behavior Tree graph with a selected NPC tree"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_bt_tool_architecture.svg",
+            alt: "Murder Mystery Inc. — Visual Behavior Tree Editor Architecture",
+            caption: "Tooling breakdown: node-graph authoring workflow & separation from C# gameplay verbs"
           },
           whatAndWhy: "Hardcoding NPC decision trees in C# slows down design iteration and hides AI intent. I engineered a graphical node-and-edge Behavior Tree Editor directly inside the Unity Editor—supporting Selectors, Conditions, and Tasks—so behavior logic could be authored, read, and debugged visually.",
           processDetails: {
@@ -637,7 +643,14 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/murder_immagine1.png",
-            caption: "Tactical timeline planning phase across interconnected room nodes"
+            transparent: true,
+            caption: "In-game planning UI: tactical timeline, guest trait roster & item descriptors"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_guest_ai_logic.svg",
+            alt: "Murder Mystery Inc. — Deterministic Guest Behavior Tree & Suspicion Economy",
+            caption: "AI & balance logic: shared base Behavior Tree selector, Decorator traits & 0–10 suspicion economy"
           },
           whatAndWhy: "In a timeline puzzle game, random AI ruins strategy—a good plan shouldn't fail due to luck. I designed a 100% deterministic base Behavior Tree shared by all guests and layered personality traits (Suspicious, Greedy, Alcoholic) as modular Decorators, turning NPC reactions into readable puzzles.",
           processDetails: {
@@ -658,7 +671,13 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/murder_immagine3.png",
-            caption: "Autonomous execution playback & mission suspicion evaluation"
+            caption: "In-game Scenario 1 execution view: interconnected rooms, agents, and live suspicion state"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/murder_room_graph_coupling.svg",
+            alt: "Murder Mystery Inc. — Room-Graph Spatial Model & Verb/Item Matrix",
+            caption: "Scenario balance: room-node interaction model, Loud/Slow/Guarded modifiers & verb costs"
           },
           whatAndWhy: "To keep planning readable without grid clutter, entities interact strictly at the room-node level while item descriptors modify timeline costs and noise propagation. I integrated the AI, suspicion triggers, and distraction flow into Scenario 1 with open-ended puzzle solutions.",
           processDetails: {
