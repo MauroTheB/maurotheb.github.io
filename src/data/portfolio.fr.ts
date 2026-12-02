@@ -609,9 +609,16 @@ export const PORTFOLIO_FR = {
           title: "Fenêtre Mnésique 2D & Transition Fluide Cinemachine vers la 3D",
           scopeBadge: "Recherche Licence",
           media: {
+            type: "video",
+            src: "/videos/maze_transition.mp4",
+            caption: "Capture mobile : fin du timer 2D et transition fluide Cinemachine vers les couloirs 3D"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/maze_immagine1.png",
-            caption: "Phase de mémorisation 2D vue de dessus avec départ et sortie indiqués"
+            aspect: "landscape",
+            src: "/images/maze_cognitive_camera.svg",
+            alt: "Maze's Soul — Transition Cognitive 2D→3D via Cinemachine",
+            caption: "Design cognitif & caméra : fenêtre de mémorisation sur 3 labyrinthes & blend Cinemachine"
           },
           whatAndWhy: "Pour observer comment le joueur transpose une carte mentale 2D en navigation 3D, chaque niveau débute par une vue aérienne chronométrée (jusqu'à 30 secondes sur le labyrinthe le plus complexe) avant de fondre via Cinemachine vers une vue 3e personne restreinte au couloir.",
           processDetails: {
@@ -631,7 +638,14 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/maze_immagine3.png",
-            caption: "Interface mobile des marchands, potions et survie"
+            caption: "Boutique du marchand en jeu affichant les modèles 3D physiques des potions et objets"
+          },
+          processMedia: {
+            type: "image",
+            aspect: "landscape",
+            src: "/images/maze_economy_responsiveness.svg",
+            alt: "Maze's Soul — Détour Marchand & Réactivité liée aux PV",
+            caption: "Économie & ressenti tactile : dilemme des potions et réactivité des swipes indexée sur la santé"
           },
           whatAndWhy: "La mémorisation pure demandait des choix risque-récompense. Des marchands dissimulés vendent des potions (vitesse, boussole temporaire vers la sortie, soin), tandis que la santé restante affecte directement la réactivité des swipes : moins le joueur a de PV, plus ses virages répondent lentement.",
           processDetails: {
@@ -649,9 +663,16 @@ export const PORTFOLIO_FR = {
           title: "Locomotion Runner Tactile & Retour Critique d'Architecture (2021)",
           scopeBadge: "Premier Projet Solo",
           media: {
+            type: "video",
+            src: "/videos/maze_controls.mp4",
+            caption: "Course en couloir 3D mobile : virages au swipe et boutons de freinage manuel"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/maze_immagine2.png",
-            caption: "Parcours dans les couloirs 3D et commandes tactiles mobile"
+            aspect: "landscape",
+            src: "/images/maze_locomotion_postmortem.svg",
+            alt: "Maze's Soul — Prototype NavMesh 2021 vs. Refactoring CharacterController",
+            caption: "Post-mortem technique : limites du hack NavMesh « carotte » (2021) et refactoring moderne"
           },
           whatAndWhy: "Conçu exclusivement pour mobile avec course continue façon Maze Runner, swipes gauche/droite pour tourner et boutons d'arrêt manuel aux intersections. Avec le recul sur ce premier stage de 2021, ce projet a été mon école fondatrice sur l'ergonomie des contrôles.",
           processDetails: {
@@ -697,7 +718,13 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/water_immagine1.png",
-            caption: "Grille fluide haute densité accélérée par CUDA en temps réel"
+            caption: "Vue wireframe de la grille fluide dynamique haute densité en mouvement"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/water_cuda_benchmark.svg",
+            alt: "Simulation d'Eau — Benchmark CPU OpenGL vs. NVIDIA CUDA GPGPU",
+            caption: "Optimisation GPGPU : densité de grille 4× à 90+ FPS via kernels CUDA"
           },
           whatAndWhy: "La première version CPU sous OpenGL atteignait vite ses limites dès qu'on augmentait la densité du maillage. En transférant la propagation des sommets de vagues vers des kernels NVIDIA CUDA, la simulation a gagné une résolution 4× supérieure tout en restant au-dessus de 90 FPS dans les scènes les plus chargées.",
           processDetails: {
@@ -715,9 +742,15 @@ export const PORTFOLIO_FR = {
           title: "Couplage avec Objets 3D Arbitraires & Ondes Fidèles à la Forme",
           scopeBadge: "Moteur Custom C++",
           media: {
+            type: "video",
+            src: "/videos/water_coupling.mp4",
+            caption: "Ondes de sillage temps réel façonnées par la géométrie d'objets 3D arbitraires"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/water_immagine3.png",
-            caption: "Ondes de sillage temps réel générées par des géométries 3D immergées"
+            src: "/images/water_geometry_coupling.svg",
+            alt: "Simulation d'Eau — Couplage Height-Field Guidé par la Géométrie",
+            caption: "Modèle de propagation : empreinte 3D réelle vs. ondulations radiales factices"
           },
           whatAndWhy: "Au lieu de simuler de fausses ondulations circulaires uniformes, le champ de hauteur réagit à la géométrie réelle de n'importe quel objet 3D immergé, produisant un déplacement d'eau et des sillages fidèles à sa silhouette.",
           processDetails: {
@@ -737,7 +770,13 @@ export const PORTFOLIO_FR = {
           media: {
             type: "image",
             src: "/images/water_immagine2.png",
-            caption: "Rendu de la surface en OpenGL avec reflets et déplacement de sommets"
+            caption: "Surface OpenGL ombrée avec perturbations interactives et reflets autour de deux objets fixes"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/water_render_pipeline.svg",
+            alt: "Simulation d'Eau — Pipeline Découplé Simulation-Rendu",
+            caption: "Architecture modulaire : solveurs CPU/CUDA interchangeables alimentant le vertex displacement & GLSL"
           },
           whatAndWhy: "Architecture séparant nettement l'état physique de la simulation et la couche de rendu OpenGL, permettant d'injecter les mises à jour CUDA dans le déplacement de sommets et les shaders de surface sans friction.",
           processDetails: {

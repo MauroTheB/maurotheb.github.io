@@ -1,0 +1,173 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="300" cy="360" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+  <circle cx="980" cy="340" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    MAZE'S SOUL // SURVIVAL ECONOMY &amp; TACTILE HP FEEDBACK
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Merchant Detour Dilemma &amp; HP-Linked Swipe Responsiveness
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    MOBILE · 3 LABYRINTHS
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: DETOUR & POTIONS ==================== -->
+  <rect x="36" y="114" width="610" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. SHORTEST PATH vs. MERCHANT DETOUR LOOP
+  </text>
+
+  <!-- Nodo Bivio -->
+  <rect x="146" y="158" width="390" height="48" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.4"/>
+  <text x="341" y="187" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Labyrinth Fork: Risk-Reward Choice
+  </text>
+
+  <path d="M 250 206 L 250 218 L 194 218 L 194 232" stroke="#22d3ee" stroke-width="2" fill="none" marker-end="url(#arrowCyan)"/>
+  <path d="M 432 206 L 432 218 L 488 218 L 488 232" stroke="#a78bfa" stroke-width="2" fill="none" marker-end="url(#arrowViolet)"/>
+
+  <!-- Branch A: Shortest Path -->
+  <rect x="58" y="236" width="272" height="90" rx="12" fill="#082f49" fill-opacity="0.4" stroke="#0891b2" stroke-width="1.4"/>
+  <text x="74" y="260" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    OPTION A · PURE MEMORY
+  </text>
+  <text x="74" y="284" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Stick to memorized route
+  </text>
+  <text x="74" y="304" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    Fast, but zero safety net if lost
+  </text>
+
+  <!-- Branch B: Detour -->
+  <rect x="352" y="236" width="272" height="90" rx="12" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.4"/>
+  <text x="368" y="260" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    OPTION B · HIDDEN MERCHANT
+  </text>
+  <text x="368" y="284" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Detour off-path for 3D shop
+  </text>
+  <text x="368" y="304" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    Spend loot on survival potions
+  </text>
+
+  <!-- 3 Pozioni Implementate -->
+  <text x="58" y="354" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    IMPLEMENTED POTIONS IN BUILD:
+  </text>
+
+  <rect x="58" y="368" width="178" height="114" rx="12" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="72" y="394" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">SPEED POTION</text>
+  <text x="72" y="420" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Boosts corridor</text>
+  <text x="72" y="439" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">traversal speed</text>
+  <text x="72" y="462" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Saves run time</text>
+
+  <rect x="252" y="368" width="178" height="114" rx="12" fill="#451a03" fill-opacity="0.34" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="266" y="394" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">EXIT COMPASS</text>
+  <text x="266" y="420" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Shows right path</text>
+  <text x="266" y="439" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">to exit briefly</text>
+  <text x="266" y="462" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Memory rescue</text>
+
+  <rect x="446" y="368" width="178" height="114" rx="12" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.2"/>
+  <text x="460" y="394" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">HEALING POTION</text>
+  <text x="460" y="420" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Restores HP &amp;</text>
+  <text x="460" y="439" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">swipe crispness</text>
+  <text x="460" y="462" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Restores control</text>
+
+  <!-- Nota Scope Trasparente -->
+  <rect x="58" y="498" width="566" height="130" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="76" y="526" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    SCOPE TRANSPARENCY (IMPLEMENTED vs. PLANNED DESIGN)
+  </text>
+  <text x="76" y="552" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Active Gameplay: All 3 potion types work across the 3 finished mazes.
+  </text>
+  <text x="76" y="576" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Planned Expansion: 3D weapons displayed in shop were designed to fight
+  </text>
+  <text x="76" y="596" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    off future chaser enemies (remained unimplemented in final build).
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: HP -> RESPONSIVENESS ==================== -->
+  <rect x="666" y="114" width="578" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="688" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. HP-LINKED SWIPE RESPONSIVENESS
+  </text>
+
+  <!-- Visual 3 livelli HP -> Feel -->
+  <rect x="688" y="160" width="534" height="236" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="708" y="188" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    HOW PLAYER HEALTH MODULATES TOUCH INPUT FEEL
+  </text>
+
+  <!-- High HP -->
+  <rect x="708" y="206" width="494" height="50" rx="10" fill="#082f49" fill-opacity="0.5" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="724" y="236" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">HIGH HP:</text>
+  <text x="822" y="236" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Crisp, immediate left/right swipe cornering</text>
+
+  <!-- Mid HP -->
+  <rect x="708" y="266" width="494" height="50" rx="10" fill="#451a03" fill-opacity="0.34" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="724" y="296" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">MID HP:</text>
+  <text x="822" y="296" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Growing turn friction—requires earlier swipes</text>
+
+  <!-- Low HP -->
+  <rect x="708" y="326" width="494" height="50" rx="10" fill="#4c0519" fill-opacity="0.4" stroke="#e11d48" stroke-width="1.2"/>
+  <text x="724" y="356" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">LOW HP:</text>
+  <text x="822" y="356" fill="#ffe4e6" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Sluggish swipe response—high risk of missed turns</text>
+
+  <!-- Design Rationale -->
+  <rect x="688" y="412" width="534" height="106" rx="14" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.4"/>
+  <text x="708" y="440" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    WHY TIE HP TO CONTROL RESPONSIVENESS?
+  </text>
+  <text x="708" y="466" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Turns survival pressure into tactile kinesthetic feedback instead of a
+  </text>
+  <text x="708" y="486" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    binary UI bar—giving Healing Potions immediate gameplay urgency.
+  </text>
+
+  <!-- Feedback Loop Bottom -->
+  <rect x="688" y="534" width="534" height="94" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="708" y="562" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    CLOSED SURVIVAL LOOP
+  </text>
+  <text x="708" y="592" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    Damage -&gt; Sluggish Swipes -&gt; Risk Missed Turn -&gt; Buy Heal Potion
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Design Goal: Combine spatial recall tension with meaningful mid-run resource trade-offs
+  </text>
+</svg>

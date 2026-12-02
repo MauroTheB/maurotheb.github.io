@@ -1,0 +1,166 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="320" cy="280" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+  <circle cx="980" cy="360" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    REAL-TIME WATER SIMULATION // ARCHITECTURE &amp; GLSL SHADERS
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Decoupled Simulation-to-Render Pipeline &amp; OpenGL Surface Shading
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    C++ · OPENGL · GLSL
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== 1. SWAPPABLE SOLVER PIPELINE (TOP) ==================== -->
+  <rect x="36" y="114" width="1208" height="294" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. HOT-SWAPPABLE COMPUTE SOLVERS -&gt; UNTOUCHED RENDER PIPELINE
+  </text>
+
+  <!-- V1 CPU Solver -->
+  <rect x="56" y="162" width="336" height="92" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    V1 · CPU WAVE SOLVER (INITIAL)
+  </text>
+  <text x="76" y="212" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">
+    Pure C++ / OpenGL Grid Loop
+  </text>
+  <text x="76" y="234" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    1x density baseline · CPU-bound
+  </text>
+
+  <!-- V2 CUDA Solver -->
+  <rect x="56" y="274" width="336" height="110" rx="12" fill="#082f49" fill-opacity="0.5" stroke="#22d3ee" stroke-width="1.6"/>
+  <text x="76" y="300" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    V2 · NVIDIA CUDA SOLVER (UPGRADE)
+  </text>
+  <text x="76" y="324" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="800">
+    Parallel GPGPU Wave Kernels
+  </text>
+  <text x="76" y="347" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    Swapped in cleanly · 4x grid @ 90+ FPS
+  </text>
+  <text x="76" y="366" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
+    Zero changes to GLSL shaders!
+  </text>
+
+  <!-- Frecce verso Buffer -->
+  <path d="M 392 208 L 430 208 L 430 256 L 464 256" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3" fill="none" marker-end="url(#arrowViolet)"/>
+  <path d="M 392 329 L 430 329 L 430 286 L 464 286" stroke="#22d3ee" stroke-width="2.2" fill="none" marker-end="url(#arrowCyan)"/>
+
+  <!-- Shared Interface Buffer -->
+  <rect x="470" y="198" width="312" height="150" rx="14" fill="#1e1b4b" fill-opacity="0.65" stroke="#8b5cf6" stroke-width="1.8"/>
+  <text x="626" y="226" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    CLEAN INTERFACE BOUNDARY
+  </text>
+  <text x="626" y="256" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="800">
+    Shared Height-Field &amp;
+  </text>
+  <text x="626" y="278" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="800">
+    Vertex Buffer State
+  </text>
+  <text x="626" y="314" text-anchor="middle" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+    Decouples compute from rendering
+  </text>
+
+  <!-- Freccia verso OpenGL Render -->
+  <line x1="782" y1="273" x2="854" y2="273" stroke="#a78bfa" stroke-width="2.4" marker-end="url(#arrowViolet)"/>
+
+  <!-- OpenGL Render Box -->
+  <rect x="860" y="162" width="364" height="222" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="880" y="190" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+    OPENGL + GLSL RENDERING STAGE
+  </text>
+  <text x="880" y="218" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Real-Time Surface Visualization
+  </text>
+  <text x="880" y="250" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Vertex Displacement from fluid grid
+  </text>
+  <text x="880" y="276" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Dynamic surface normal updates
+  </text>
+  <text x="880" y="302" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Fresnel-style reflection shading
+  </text>
+  <text x="880" y="340" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    Remained 100% intact across CUDA migration
+  </text>
+
+  <!-- ==================== 2. DECOUPLING PAYOFF (BOTTOM LEFT) ==================== -->
+  <rect x="36" y="424" width="590" height="224" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="452" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. SEPARATION OF RESPONSIBILITIES PAYOFF
+  </text>
+
+  <rect x="58" y="470" width="546" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="499" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#22d3ee" font-weight="700">› Swappable Backends: </tspan>replaced CPU solver with CUDA cleanly.
+  </text>
+
+  <rect x="58" y="526" width="546" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="555" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#a78bfa" font-weight="700">› Isolated Debugging: </tspan>separated physics math from shader artifacts.
+  </text>
+
+  <rect x="58" y="582" width="546" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="611" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#fbbf24" font-weight="700">› Academic Report: </tspan>documented modular pipeline &amp; benchmarks (UniMi).
+  </text>
+
+  <!-- ==================== 3. GLSL WAVE READABILITY (BOTTOM RIGHT) ==================== -->
+  <rect x="646" y="424" width="598" height="224" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="668" y="452" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    3. GLSL SURFACE SHADING &amp; WAVE READABILITY
+  </text>
+
+  <rect x="668" y="470" width="554" height="48" rx="10" fill="#082f49" fill-opacity="0.4" stroke="#0891b2" stroke-width="1"/>
+  <text x="686" y="499" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#67e8f9" font-weight="700">› Vertex Displacement: </tspan>grid heights deform rendered mesh geometry live.
+  </text>
+
+  <rect x="668" y="526" width="554" height="48" rx="10" fill="#082f49" fill-opacity="0.4" stroke="#0891b2" stroke-width="1"/>
+  <text x="686" y="555" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#67e8f9" font-weight="700">› Realistic Reflections: </tspan>highlights steep ripples &amp; micro-disturbances.
+  </text>
+
+  <rect x="668" y="582" width="554" height="48" rx="10" fill="#082f49" fill-opacity="0.4" stroke="#0891b2" stroke-width="1"/>
+  <text x="686" y="611" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    <tspan fill="#67e8f9" font-weight="700">› Interactive Perturbation: </tspan>click ripples stay crisp around static bodies.
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Architecture Principle: Cleanly decoupling simulation state from OpenGL rendering turns a GPGPU upgrade into a drop-in swap
+  </text>
+</svg>

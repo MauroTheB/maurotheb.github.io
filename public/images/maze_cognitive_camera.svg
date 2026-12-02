@@ -1,0 +1,171 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="280" cy="280" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+  <circle cx="980" cy="340" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    MAZE'S SOUL // COGNITIVE &amp; CAMERA DESIGN
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    2D Allocentric Memory Window to 3D Egocentric Cinemachine Blend
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    CINEMACHINE · 3 LEVELS
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== 1. TRANSITION PIPELINE (TOP) ==================== -->
+  <rect x="36" y="114" width="1208" height="300" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. COGNITIVE PERSPECTIVE TRANSITION PIPELINE
+  </text>
+
+  <!-- Phase 1 -->
+  <rect x="56" y="160" width="360" height="234" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="76" y="186" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PHASE 1 · 2D TOP-DOWN STUDY
+  </text>
+  <!-- Mini pianta schematica -->
+  <rect x="76" y="200" width="320" height="84" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <path d="M 102 242 L 180 242 L 180 218 L 285 218 L 285 262 L 368 262" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/>
+  <circle cx="102" cy="242" r="7" fill="#22d3ee"/>
+  <text x="102" y="264" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">START</text>
+  <circle cx="368" cy="262" r="7" fill="#fbbf24"/>
+  <text x="368" y="226" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">EXIT</text>
+
+  <text x="76" y="310" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Allocentric Mental Mapping
+  </text>
+  <text x="76" y="334" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Timed overview (up to 30s on Lv.3)
+  </text>
+  <text x="76" y="354" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Start &amp; Exit highlighted before drop
+  </text>
+  <text x="76" y="374" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Builds route memory under countdown
+  </text>
+
+  <line x1="416" y1="277" x2="454" y2="277" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+
+  <!-- Phase 2 -->
+  <rect x="460" y="160" width="360" height="234" rx="14" fill="#1e1b4b" fill-opacity="0.6" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="480" y="186" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PHASE 2 · CINEMACHINE BLEND
+  </text>
+  <!-- Arco camera -->
+  <rect x="480" y="200" width="320" height="84" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <path d="M 526 216 Q 640 216 742 266" stroke="#a78bfa" stroke-width="2.5" fill="none" marker-end="url(#arrowViolet)"/>
+  <text x="526" y="246" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">2D Aerial</text>
+  <text x="748" y="246" text-anchor="end" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">3D Shoulder</text>
+
+  <text x="480" y="310" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Smooth Perspective Drop
+  </text>
+  <text x="480" y="334" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Continuous Cinemachine blend to start
+  </text>
+  <text x="480" y="354" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Avoids disorienting hard camera cuts
+  </text>
+  <text x="480" y="374" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Preserves initial spatial orientation
+  </text>
+
+  <line x1="820" y1="277" x2="858" y2="277" stroke="#a78bfa" stroke-width="2.2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Phase 3 -->
+  <rect x="864" y="160" width="360" height="234" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="884" y="186" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PHASE 3 · 3D CORRIDOR RECALL
+  </text>
+  <!-- Corridoio prospettico -->
+  <rect x="884" y="200" width="320" height="84" rx="8" fill="#020617" stroke="#334155" stroke-width="1"/>
+  <polygon points="940,206 1148,206 1094,274 994,274" fill="#1e293b" fill-opacity="0.5" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="1044" y="245" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">NO MINIMAP · PURE RECALL</text>
+
+  <text x="884" y="310" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Egocentric Blind Traversal
+  </text>
+  <text x="884" y="334" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Sight restricted to immediate corridor
+  </text>
+  <text x="884" y="354" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Minimap removed after study timer
+  </text>
+  <text x="884" y="374" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Spatial working memory drives every turn
+  </text>
+
+  <!-- ==================== 2. 3 LABIRINTI (BOTTOM LEFT) ==================== -->
+  <rect x="36" y="432" width="644" height="216" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="460" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. STUDY WINDOW SCALING (3 COMPLETED LABYRINTHS)
+  </text>
+
+  <rect x="58" y="478" width="600" height="44" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="505" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Level 1–2 (Early):</text>
+  <text x="234" y="505" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Shorter 2D study window · simpler branch topology</text>
+
+  <rect x="58" y="530" width="600" height="44" rx="10" fill="#451a03" fill-opacity="0.34" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="76" y="557" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Level 3 (Hardest):</text>
+  <text x="234" y="557" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">Full 30-second study phase · denser dead ends</text>
+
+  <text x="58" y="610" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Study time scales proportionally with maze complexity to avoid unfair overload.
+  </text>
+
+  <!-- ==================== 3. THESIS VALIDATION (BOTTOM RIGHT) ==================== -->
+  <rect x="700" y="432" width="544" height="216" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="722" y="460" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    3. COGNITIVE THESIS FINDINGS (ROMA TRE)
+  </text>
+
+  <rect x="722" y="478" width="500" height="72" rx="12" fill="#082f49" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.2"/>
+  <text x="740" y="504" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    › CORE MEMORY HOOK VALIDATED
+  </text>
+  <text x="740" y="528" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    2D-to-3D spatial recall actively engaged testers across all 3 levels.
+  </text>
+
+  <rect x="722" y="560" width="500" height="68" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="740" y="586" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    › KEY LESSON LEARNED
+  </text>
+  <text x="740" y="609" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">
+    Strong cognitive hook, while early control polish was refined in later projects.
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Bachelor's Thesis ('Player's memory, from 2d to 3d') · 238-Hour Internship at Nextrek S.r.l.
+  </text>
+</svg>

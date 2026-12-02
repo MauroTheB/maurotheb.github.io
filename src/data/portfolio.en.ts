@@ -760,10 +760,17 @@ export const PORTFOLIO_EN = {
           discipline: "Cognitive & Camera Design",
           title: "2D Blueprint Memory Window & Smooth Cinemachine 3D Blend",
           scopeBadge: "Bachelor's Thesis R&D",
-          media: {
+         media: {
+            type: "video",
+            src: "/videos/maze_transition.mp4",
+            caption: "Mobile capture: 2D top-down countdown blending smoothly via Cinemachine into 3D corridors"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/maze_immagine1.png",
-            caption: "2D top-down memorization phase with start and exit markers"
+            aspect: "landscape",
+            src: "/images/maze_cognitive_camera.svg",
+            alt: "Maze's Soul — 2D Allocentric to 3D Egocentric Cognitive Transition",
+            caption: "Cognitive & camera design: study timer scaling across 3 mazes & Cinemachine blend logic"
           },
           whatAndWhy: "To test how players translate allocentric map memory into egocentric navigation, each stage opens with a timed top-down 2D view (scaling up to 30 seconds on the hardest labyrinth) highlighting start and exit—before smoothly blending via Cinemachine into a tight over-the-shoulder 3D corridor view.",
           processDetails: {
@@ -783,7 +790,14 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/maze_immagine3.png",
-            caption: "Mobile merchant & potion survival UI"
+            caption: "In-run hidden merchant shop displaying physical 3D potions and items directly in the world"
+          },
+          processMedia: {
+            type: "image",
+            aspect: "landscape",
+            src: "/images/maze_economy_responsiveness.svg",
+            alt: "Maze's Soul — Merchant Detour Loop & HP-Linked Swipe Responsiveness",
+            caption: "Survival economy & tactile control curve: potion trade-offs and HP-driven swipe responsiveness"
           },
           whatAndWhy: "Pure memorization needed risk-reward detours. Hidden merchants scattered off the main path sell potions (speed boost, temporary exit-path guidance, healing)—while player health directly governs swipe responsiveness, making low-HP turns noticeably sluggish.",
           processDetails: {
@@ -801,9 +815,16 @@ export const PORTFOLIO_EN = {
           title: "Swipe Runner Locomotion & Early Career Architecture Reflection",
           scopeBadge: "2021 First Solo Build",
           media: {
+            type: "video", // (oppure "image" con "/images/maze_immagine2.png" se non tagli la clip)
+            src: "/videos/maze_controls.mp4",
+            caption: "Mobile runner traversal: swipe corridor turning & manual halt controls"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/maze_immagine2.png",
-            caption: "3D corridor traversal & mobile touch controls"
+            aspect: "landscape",
+            src: "/images/maze_locomotion_postmortem.svg",
+            alt: "Maze's Soul — 2021 NavMesh Prototype vs. CharacterController Refactor",
+            caption: "Architecture post-mortem: why the 2021 carrot-NavMesh hack lagged and how to refactor it cleanly"
           },
           whatAndWhy: "Built for mobile with continuous forward runner pacing, left/right directional swipes, and manual halt buttons to pause and rethink turns. Looking back at this 2021 internship project, it also served as my foundational lesson in control ergonomics and movement architecture.",
           processDetails: {
@@ -888,7 +909,13 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/water_immagine1.png",
-            caption: "High-density CUDA-accelerated fluid grid running smoothly in real time"
+            caption: "Wireframe view of the high-density dynamic water mesh grid in motion"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/water_cuda_benchmark.svg",
+            alt: "Water Simulation — CPU OpenGL vs. NVIDIA CUDA GPGPU Benchmark",
+            caption: "GPGPU optimization breakdown: 4× grid density running at 90+ FPS via CUDA kernels"
           },
           whatAndWhy: "The initial pure-OpenGL CPU prototype hit performance bottlenecks when scaling water grid density. By moving the heaviest wave-vertex propagation calculations onto NVIDIA CUDA kernels, the simulation gained 4× grid resolution while staying steadily above 90 FPS even in chaotic scenes.",
           processDetails: {
@@ -906,9 +933,15 @@ export const PORTFOLIO_EN = {
           title: "Arbitrary 3D Geometry Coupling & Shape-Driven Ripples",
           scopeBadge: "C++ Custom Engine",
           media: {
+            type: "video",
+            src: "/videos/water_coupling.mp4",
+            caption: "Real-time wake waves shaped directly by arbitrary immersed 3D geometries"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/water_immagine3.png",
-            caption: "Real-time wake ripples driven by arbitrary immersed 3D geometry"
+            src: "/images/water_geometry_coupling.svg",
+            alt: "Water Simulation — Geometry-Driven Height-Field Coupling",
+            caption: "Wave propagation model: true 3D footprint displacement vs. generic radial ripples"
           },
           whatAndWhy: "Instead of faking ripples with flat radial circles, the water height-field responds directly to the actual geometry of any immersed 3D object—allowing arbitrary shapes and sizes to displace fluid and trigger coherent wake waves.",
           processDetails: {
@@ -928,7 +961,13 @@ export const PORTFOLIO_EN = {
           media: {
             type: "image",
             src: "/images/water_immagine2.png",
-            caption: "OpenGL water surface shading with real-time reflections and vertex displacement"
+            caption: "OpenGL shaded surface with interactive ripple disturbances and reflections around static objects"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/water_render_pipeline.svg",
+            alt: "Water Simulation — Decoupled Simulation-to-Render Pipeline",
+            caption: "Pipeline breakdown: swappable CPU/CUDA compute feeding OpenGL vertex displacement & GLSL shading"
           },
           whatAndWhy: "Built a clean separation between physics simulation state and OpenGL surface rendering, allowing CUDA simulation updates to feed real-time vertex displacement and water surface shading smoothly.",
           processDetails: {

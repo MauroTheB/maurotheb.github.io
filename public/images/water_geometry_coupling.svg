@@ -1,0 +1,175 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="320" cy="360" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+  <circle cx="960" cy="340" r="240" fill="#8b5cf6" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    REAL-TIME WATER SIMULATION // PHYSICS &amp; GEOMETRY COUPLING
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Arbitrary 3D Mesh Displacement &amp; Height-Field Wave Propagation
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    ZERO PER-ASSET SETUP
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: FAKE VS GEOMETRY ==================== -->
+  <rect x="36" y="114" width="610" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. FAKE RADIAL CIRCLES vs. SHAPE-DRIVEN WAKES
+  </text>
+
+  <!-- Box A: Naive Circles -->
+  <rect x="58" y="160" width="566" height="172" rx="14" fill="#4c0519" fill-opacity="0.32" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="76" y="186" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    REJECTED · FAKE CONCENTRIC CIRCLE EMITTERS
+  </text>
+
+  <!-- Mini icona cerchi finti attorno a un rettangolo -->
+  <rect x="76" y="200" width="140" height="114" rx="10" fill="#0f172a" stroke="#e11d48" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="146" cy="257" r="44" stroke="#fb7185" stroke-opacity="0.35" stroke-dasharray="4 3" stroke-width="1.5"/>
+  <circle cx="146" cy="257" r="28" stroke="#fb7185" stroke-opacity="0.55" stroke-dasharray="4 3" stroke-width="1.5"/>
+  <rect x="122" y="246" width="48" height="22" rx="4" fill="#e11d48" fill-opacity="0.6"/>
+
+  <text x="236" y="220" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Ignores Actual Mesh Silhouette
+  </text>
+  <text x="236" y="246" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Always emits identical circular rings
+  </text>
+  <text x="236" y="268" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Unnatural for elongated or complex props
+  </text>
+  <text x="236" y="290" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Requires manual radius tweaks per object
+  </text>
+
+  <!-- Box B: Geometry-Driven -->
+  <rect x="58" y="348" width="566" height="280" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="76" y="374" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    IMPLEMENTED · GEOMETRY-DRIVEN HEIGHT-FIELD COUPLING
+  </text>
+
+  <!-- Mini icona scia a V coerente -->
+  <rect x="76" y="390" width="140" height="140" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1"/>
+  <path d="M 102 510 L 146 420 L 190 510" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="2" fill="none"/>
+  <path d="M 116 508 L 146 436 L 176 508" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="2" fill="none"/>
+  <polygon points="146,430 162,478 130,478" fill="#22d3ee" fill-opacity="0.85"/>
+
+  <text x="236" y="410" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700">
+    Surface Reacts to True 3D Footprint
+  </text>
+  <text x="236" y="438" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Samples immersed geometry profile live
+  </text>
+  <text x="236" y="462" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Arbitrary shapes produce natural wakes
+  </text>
+  <text x="236" y="486" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Handles boxes, hulls &amp; complex props
+  </text>
+  <text x="236" y="510" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    › Works out-of-the-box with zero rigging
+  </text>
+
+  <rect x="76" y="546" width="528" height="64" rx="10" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="94" y="573" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    SANDBOX RESULT:
+  </text>
+  <text x="94" y="594" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Drop any arbitrary 3D object into the tank for coherent wake ripples.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: GRID STENCIL SOLVER ==================== -->
+  <rect x="666" y="114" width="578" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="688" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. DISCRETE HEIGHT-FIELD GRID PROPAGATION
+  </text>
+
+  <!-- Visual Stencil Griglia -->
+  <rect x="688" y="160" width="534" height="236" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="708" y="188" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    NEIGHBOUR VERTEX WAVE DISTRIBUTION
+  </text>
+
+  <!-- Griglia 5x3 schematica -->
+  <g stroke="#334155" stroke-width="1.2">
+    <line x1="775" y1="224" x2="1135" y2="224"/>
+    <line x1="775" y1="278" x2="1135" y2="278"/>
+    <line x1="775" y1="332" x2="1135" y2="332"/>
+    <line x1="775" y1="210" x2="775" y2="346"/>
+    <line x1="865" y1="210" x2="865" y2="346"/>
+    <line x1="955" y1="210" x2="955" y2="346"/>
+    <line x1="1045" y1="210" x2="1045" y2="346"/>
+    <line x1="1135" y1="210" x2="1135" y2="346"/>
+  </g>
+
+  <!-- Frecce dal vertice centrale spostato -->
+  <line x1="955" y1="278" x2="875" y2="278" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+  <line x1="955" y1="278" x2="1035" y2="278" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+  <line x1="955" y1="278" x2="955" y2="234" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+  <line x1="955" y1="278" x2="955" y2="322" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+
+  <circle cx="955" cy="278" r="10" fill="#f59e0b" stroke="#fde68a" stroke-width="2"/>
+  <circle cx="865" cy="278" r="6" fill="#22d3ee"/>
+  <circle cx="1045" cy="278" r="6" fill="#22d3ee"/>
+  <circle cx="955" cy="224" r="6" fill="#22d3ee"/>
+  <circle cx="955" cy="332" r="6" fill="#22d3ee"/>
+
+  <text x="955" y="376" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    Displaced vertex (i, j) propagates wave delta to adjacent neighbours
+  </text>
+
+  <!-- 2 Card Tecniche sotto -->
+  <rect x="688" y="412" width="534" height="102" rx="14" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.4"/>
+  <text x="708" y="438" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    STEP 1 · BOUNDARY DISPLACEMENT INJECTION
+  </text>
+  <text x="708" y="464" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Overlapping 3D object geometry perturbs local fluid grid heights
+  </text>
+  <text x="708" y="484" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    proportionally to object size, shape, and movement.
+  </text>
+
+  <rect x="688" y="528" width="534" height="100" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="708" y="554" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    STEP 2 · CONTINUOUS PARALLEL PROPAGATION
+  </text>
+  <text x="708" y="580" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    CUDA solver distributes wave energy smoothly across adjacent
+  </text>
+  <text x="708" y="600" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    grid vertices every frame while holding 90+ FPS.
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Design Goal: Physically coherent surface response to arbitrary 3D geometries without faked radial emitters
+  </text>
+</svg>

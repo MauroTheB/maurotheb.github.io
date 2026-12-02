@@ -759,9 +759,16 @@ export const PORTFOLIO_IT = {
           title: "Finestra Mnemonica 2D & Transizione Fluida Cinemachine in 3D",
           scopeBadge: "Ricerca Tesi Triennale",
           media: {
+            type: "video",
+            src: "/videos/maze_transition.mp4",
+            caption: "Clip mobile: fine del timer in pianta 2D con transizione fluida Cinemachine nei corridoi 3D"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/maze_immagine1.png",
-            caption: "Fase di memorizzazione in pianta 2D con partenza e uscita evidenziate"
+            aspect: "landscape",
+            src: "/images/maze_cognitive_camera.svg",
+            alt: "Maze's Soul — Transizione Cognitiva 2D→3D con Cinemachine",
+            caption: "Design cognitivo e camera: finestra di studio scalata su 3 labirinti & blend Cinemachine"
           },
           whatAndWhy: "Per studiare come il giocatore traduce una mappa mentale 2D in navigazione 3D, ogni livello si apre con una vista dall'alto a tempo (fino a 30 secondi nel labirinto più difficile) con partenza e uscita evidenziate, prima di scendere fluidamente tramite Cinemachine nei corridoi in terza persona.",
           processDetails: {
@@ -781,7 +788,14 @@ export const PORTFOLIO_IT = {
           media: {
             type: "image",
             src: "/images/maze_immagine3.png",
-            caption: "UI mobile di mercanti, pozioni e sopravvivenza"
+            caption: "Negozio del mercante in-game con i modelli 3D fisici delle pozioni e oggetti davanti al mercante"
+          },
+          processMedia: {
+            type: "image",
+            aspect: "landscape",
+            src: "/images/maze_economy_responsiveness.svg",
+            alt: "Maze's Soul — Bivio Mercante & Reattività Swipe legata agli HP",
+            caption: "Economia & feel tattile: dilemma delle deviazioni per pozioni e reattività dei comandi legata alla vita"
           },
           whatAndWhy: "La sola memoria aveva bisogno di deviazioni rischio-ricompensa. Mercanti nascosti vendono pozioni (velocità, indicazione temporanea della via d'uscita, cura), mentre gli HP del giocatore influenzano direttamente la reattività agli swipe: meno vita hai, più le svolte rispondono lentamente.",
           processDetails: {
@@ -799,9 +813,16 @@ export const PORTFOLIO_IT = {
           title: "Controlli Runner a Swipe & Retrospettiva Architetturale (2021)",
           scopeBadge: "Primo Progetto Completo",
           media: {
+            type: "video",
+            src: "/videos/maze_controls.mp4",
+            caption: "Corsa nei corridoi mobile: svolte a swipe e tasti di frenata manuale"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/maze_immagine2.png",
-            caption: "Corsa nei corridoi 3D e controlli touch mobile"
+            aspect: "landscape",
+            src: "/images/maze_locomotion_postmortem.svg",
+            alt: "Maze's Soul — Prototipo NavMesh 2021 vs. Refactor CharacterController",
+            caption: "Post-mortem architetturale: limiti della 'carota' su NavMesh nel 2021 e refactor moderno"
           },
           whatAndWhy: "Pensato esclusivamente per mobile con avanzamento stile Maze Runner, slide a destra/sinistra per svoltare e tasti per arrestare la corsa. Riguardando questo primo tirocinio del 2021, è stato il progetto formativo che mi ha insegnato l'importanza cruciale di controlli reattivi e architetture pulite.",
           processDetails: {
@@ -886,7 +907,13 @@ export const PORTFOLIO_IT = {
           media: {
             type: "image",
             src: "/images/water_immagine1.png",
-            caption: "Griglia fluida ad alta densità accelerata via CUDA in tempo reale"
+            caption: "Vista wireframe della griglia fluida dinamica ad alta densità in movimento"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/water_cuda_benchmark.svg",
+            alt: "Simulazione Acqua — Benchmark CPU OpenGL vs. NVIDIA CUDA GPGPU",
+            caption: "Ottimizzazione GPGPU: risoluzione griglia 4× a 90+ FPS tramite kernel CUDA"
           },
           whatAndWhy: "La prima versione puramente CPU in OpenGL mostrava colli di bottiglia all'aumentare della densità della griglia. Spostando i calcoli più pesanti di propagazione dei vertici sui kernel NVIDIA CUDA, la simulazione ha raggiunto una risoluzione 4 volte superiore restando stabilmente sopra i 90 FPS anche nei momenti più caotici.",
           processDetails: {
@@ -904,9 +931,15 @@ export const PORTFOLIO_IT = {
           title: "Accoppiamento con Oggetti 3D Arbitrari & Onde Coerenti",
           scopeBadge: "Motore Custom C++",
           media: {
+            type: "video",
+            src: "/videos/water_coupling.mp4",
+            caption: "Onde di scia in tempo reale modellate dalla geometria di oggetti 3D arbitrari"
+          },
+          processMedia: {
             type: "image",
-            src: "/images/water_immagine3.png",
-            caption: "Onde di scia in tempo reale generate da geometrie 3D immerse"
+            src: "/images/water_geometry_coupling.svg",
+            alt: "Simulazione Acqua — Accoppiamento Height-Field Guidato dalla Geometria",
+            caption: "Modello di propagazione: displacement dalla sagoma 3D reale vs. cerchi radiali finti"
           },
           whatAndWhy: "Anziché simulare increspature finte con semplici cerchi concentrici, la superficie dell'acqua reagisce alla geometria reale di qualsiasi oggetto immerso, generando spostamento d'acqua e onde di scia coerenti con forma e dimensioni del corpo.",
           processDetails: {
@@ -926,7 +959,13 @@ export const PORTFOLIO_IT = {
           media: {
             type: "image",
             src: "/images/water_immagine2.png",
-            caption: "Superficie fluida renderizzata in OpenGL con riflessi e displacement vertici"
+            caption: "Superficie OpenGL ombreggiata con increspature interattive e riflessi attorno a due oggetti fermi"
+          },
+          processMedia: {
+            type: "image",
+            src: "/images/water_render_pipeline.svg",
+            alt: "Simulazione Acqua — Pipeline Disaccoppiata Simulazione-Rendering",
+            caption: "Architettura modulare: solver CPU/CUDA intercambiabili collegati a displacement OpenGL e shader GLSL"
           },
           whatAndWhy: "Architettura progettata separando nettamente lo stato della simulazione fisica dal rendering OpenGL, così da poter aggiornare i vertici dinamicamente e sostituire il solver CPU con CUDA senza toccare gli shader grafici.",
           processDetails: {

@@ -39,6 +39,7 @@ export interface DesignFeatureMedia {
   caption?: string;
   alt?: string;
   transparent?: boolean; // Rimuove box/sfondo per PNG scontornate
+  aspect?: 'landscape' | 'portrait';
 }
 
 export interface DesignFeatureSection {

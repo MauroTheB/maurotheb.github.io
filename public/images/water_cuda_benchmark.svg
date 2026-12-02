@@ -1,0 +1,154 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="320" cy="360" r="240" fill="#f43f5e" fill-opacity="0.05"/>
+  <circle cx="960" cy="340" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    REAL-TIME WATER SIMULATION // GPGPU OPTIMIZATION &amp; BENCHMARK
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Moving Per-Vertex Wave Physics from CPU OpenGL to NVIDIA CUDA
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    C++ · OPENGL · CUDA
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: TARGETED UPGRADE ==================== -->
+  <rect x="36" y="114" width="610" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. TARGETED BOTTLENECK OFFLOAD (NO GRAPHICS REWRITE)
+  </text>
+
+  <!-- Before Box -->
+  <rect x="58" y="160" width="566" height="164" rx="14" fill="#4c0519" fill-opacity="0.32" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="78" y="186" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    PRE-CUDA · CPU WAVE PROPAGATION (BOTTLENECK)
+  </text>
+  <text x="78" y="212" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Dense Fluid Grids Overload Sequential CPU Loops
+  </text>
+  <text x="78" y="242" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › CPU updates every wave vertex sequentially per simulation tick
+  </text>
+  <text x="78" y="266" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Scaling grid resolution causes sharp frame-time degradation
+  </text>
+  <text x="78" y="294" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    Constraint: Caps wave fidelity well below desired visual resolution.
+  </text>
+
+  <line x1="341" y1="324" x2="341" y2="358" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <!-- After Box -->
+  <rect x="58" y="362" width="566" height="266" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="78" y="388" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    CUDA UPGRADE · PARALLEL GPU KERNEL DISPATCH
+  </text>
+  <text x="78" y="414" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="800">
+    Thousands of Concurrent GPU Threads Solve Wave Grid
+  </text>
+  <text x="78" y="446" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Offloaded strictly the heavy per-vertex wave math to CUDA kernels
+  </text>
+  <text x="78" y="470" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Existing OpenGL surface rendering layer remained untouched
+  </text>
+  <text x="78" y="494" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Scales gracefully under multi-object dynamic wake collisions
+  </text>
+
+  <rect x="78" y="524" width="526" height="82" rx="10" fill="#0f172a" stroke="#0e7490" stroke-width="1"/>
+  <text x="96" y="552" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    ENGINEERING TRADE-OFF:
+  </text>
+  <text x="96" y="576" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Fixed the exact compute bottleneck via surgical GPGPU parallelization
+  </text>
+  <text x="96" y="594" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    instead of throwing away and rewriting the graphics pipeline.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: MEASURED GAIN ==================== -->
+  <rect x="666" y="114" width="578" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="688" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. MEASURED PERFORMANCE &amp; FIDELITY GAIN
+  </text>
+
+  <!-- KPI 1: 4x Grid Resolution -->
+  <rect x="688" y="160" width="534" height="172" rx="14" fill="#0f172a" stroke="#0891b2" stroke-width="1.4"/>
+  <text x="708" y="188" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    WATER GRID RESOLUTION SCALING
+  </text>
+
+  <text x="708" y="220" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Pre-CUDA (CPU)</text>
+  <rect x="838" y="206" width="90" height="20" rx="5" fill="#475569"/>
+  <text x="938" y="220" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">1x Baseline</text>
+
+  <text x="708" y="258" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">CUDA (GPGPU)</text>
+  <rect x="838" y="244" width="360" height="22" rx="5" fill="#22d3ee" fill-opacity="0.85"/>
+  <text x="852" y="259" fill="#020617" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800">4x GRID DENSITY</text>
+
+  <text x="708" y="306" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    4x higher simulation mesh resolution running smoothly in real time.
+  </text>
+
+  <!-- KPI 2: 90+ FPS -->
+  <rect x="688" y="348" width="534" height="156" rx="14" fill="#1e1b4b" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1.4"/>
+  <text x="708" y="376" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    FRAME BUDGET UNDER CHAOTIC SCENES
+  </text>
+  <text x="708" y="432" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="800">
+    90+ FPS
+  </text>
+  <text x="900" y="416" fill="#ddd6fe" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700">
+    Rock-Solid Frame Rate
+  </text>
+  <text x="900" y="436" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">
+    Held steadily even during peak
+  </text>
+  <text x="900" y="454" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">
+    multi-object wave chaos.
+  </text>
+
+  <!-- Takeaway -->
+  <rect x="688" y="520" width="534" height="108" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="708" y="548" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    RELEVANCE FOR TECHNICAL GAME DESIGN
+  </text>
+  <text x="708" y="574" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Demonstrates hands-on performance profiling and frame-budget
+  </text>
+  <text x="708" y="594" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    awareness—essential when designing heavy real-time gameplay systems.
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Real-Time Fluid Simulation (C++ / OpenGL / NVIDIA CUDA) · Individual Academic Project (University of Milan)
+  </text>
+</svg>

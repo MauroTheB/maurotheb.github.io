@@ -1,0 +1,154 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#090d1f"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="36" y1="0" x2="1244" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <!-- Sfondo -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="300" cy="360" r="240" fill="#f59e0b" fill-opacity="0.05"/>
+  <circle cx="960" cy="340" r="240" fill="#06b6d4" fill-opacity="0.06"/>
+
+  <!-- HEADER -->
+  <text x="36" y="54" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    MAZE'S SOUL // LOCOMOTION POST-MORTEM (2021 -&gt; TODAY)
+  </text>
+  <text x="36" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800">
+    Rapid-Prototype "Carrot" NavMesh vs. Modern CharacterController Refactor
+  </text>
+  <rect x="1022" y="42" width="222" height="32" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="1133" y="62" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    ARCHITECTURE POST-MORTEM
+  </text>
+  <rect x="36" y="96" width="1208" height="1.5" fill="url(#headerAccent)" fill-opacity="0.5"/>
+
+  <!-- ==================== PANNELLO SINISTRO: 2021 PROTOTYPE ==================== -->
+  <rect x="36" y="114" width="590" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="58" y="142" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    1. 2021 BUILD: "CARROT-ON-A-STICK" NAVMESH HACK
+  </text>
+
+  <!-- Diagramma Carota -->
+  <rect x="58" y="160" width="546" height="120" rx="14" fill="#0f172a" stroke="#475569" stroke-width="1.2"/>
+  <rect x="78" y="188" width="160" height="58" rx="10" fill="#1e293b" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="158" y="214" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="700">NavMeshAgent</text>
+  <text x="158" y="233" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Player Runner</text>
+
+  <line x1="238" y1="217" x2="328" y2="217" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowAmber)"/>
+  <text x="283" y="205" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Chases</text>
+
+  <rect x="334" y="188" width="176" height="58" rx="10" fill="#451a03" fill-opacity="0.5" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="422" y="214" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="700">Moving Target</text>
+  <text x="422" y="233" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Anchored ahead</text>
+
+  <text x="526" y="221" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">+ Brake</text>
+
+  <!-- Perché fu scelto -->
+  <rect x="58" y="296" width="546" height="118" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="76" y="324" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    WHY IT SHIPPED IN 2021 (FIRST SOLO PROJECT)
+  </text>
+  <text x="76" y="352" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Fast to wire inside a 238-hour solo internship deadline
+  </text>
+  <text x="76" y="376" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Handled corridor wall sliding automatically via NavMesh
+  </text>
+
+  <!-- Limiti emersi nei playtest -->
+  <rect x="58" y="430" width="546" height="198" rx="14" fill="#4c0519" fill-opacity="0.32" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="76" y="458" fill="#fda4af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    LIMITATIONS EXPOSED BY PLAYTESTS
+  </text>
+  <text x="76" y="488" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Indirect Steering: agent chases a point rather than snapping turns
+  </text>
+  <text x="76" y="514" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Clunky Touch Ergonomics: missing swipe buffering at intersections
+  </text>
+  <text x="76" y="540" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    › Required manual brake buttons to compensate for momentum drift
+  </text>
+  <text x="76" y="582" fill="#fda4af" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="700">
+    Honest Takeaway: Memory concept succeeded, control feel lagged behind.
+  </text>
+
+  <!-- ==================== PANNELLO DESTRO: MODERN REFACTOR ==================== -->
+  <rect x="646" y="114" width="598" height="534" rx="20" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="668" y="142" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    2. HOW I WOULD ARCHITECT IT TODAY (SENIOR REFACTOR)
+  </text>
+
+  <!-- Diagramma Moderno -->
+  <rect x="668" y="160" width="554" height="120" rx="14" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.4"/>
+  <rect x="688" y="188" width="150" height="58" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="763" y="214" text-anchor="middle" fill="#67e8f9" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="700">Swipe + Buffer</text>
+  <text x="763" y="233" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">150ms Queue</text>
+
+  <line x1="838" y1="217" x2="872" y2="217" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <rect x="876" y="188" width="166" height="58" rx="10" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="1.4"/>
+  <text x="959" y="214" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700">CharacterController</text>
+  <text x="959" y="233" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Direct Motor</text>
+
+  <line x1="1042" y1="217" x2="1076" y2="217" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <rect x="1080" y="188" width="124" height="58" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="1142" y="214" text-anchor="middle" fill="#67e8f9" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="700">Crisp Turn</text>
+  <text x="1142" y="233" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Zero Drift</text>
+
+  <!-- 3 Upgrade -->
+  <rect x="668" y="296" width="554" height="84" rx="12" fill="#0f172a" stroke="#0891b2" stroke-width="1.2"/>
+  <text x="686" y="322" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    UPGRADE 1 · DEDICATED CHARACTERCONTROLLER
+  </text>
+  <text x="686" y="348" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Direct velocity &amp; deterministic corridor turns without NavMesh steering lag.
+  </text>
+
+  <rect x="668" y="390" width="554" height="84" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="686" y="416" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    UPGRADE 2 · SWIPE INPUT BUFFERING
+  </text>
+  <text x="686" y="442" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Queues early swipes right before a fork so mobile turns feel snappy and fair.
+  </text>
+
+  <rect x="668" y="484" width="554" height="84" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="686" y="510" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    UPGRADE 3 · CLEAN HP-TURN CURVES
+  </text>
+  <text x="686" y="536" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5">
+    Modulates turn angular rate cleanly via AnimationCurves instead of agent drag.
+  </text>
+
+  <!-- Growth Strip -->
+  <rect x="668" y="578" width="554" height="50" rx="10" fill="#1e1b4b" fill-opacity="0.6" stroke="#8b5cf6" stroke-width="1.2"/>
+  <text x="945" y="608" text-anchor="middle" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">
+    Lessons directly applied to later titles (Puppeteer, Pomegranade, DDA)
+  </text>
+
+  <!-- FOOTER -->
+  <rect x="36" y="664" width="1208" height="34" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="58" y="685" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    Engineering Maturity: Recognizing early prototype trade-offs &amp; applying control rigor across later 2024–2026 titles
+  </text>
+</svg>

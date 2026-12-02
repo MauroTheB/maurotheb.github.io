@@ -51,6 +51,7 @@ const labels = {
         id={feat.id || `feature-${idx}`}
         class="breakdown-card rounded-3xl bg-slate-950/85 border border-slate-800/90 hover:border-cyan-500/40 p-5 sm:p-7 backdrop-blur-xl shadow-2xl transition-all duration-500 ease-out"
       >
+
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <!-- MEDIA (20s): sempre visibile -->
             <div class="breakdown-primary-media lg:col-span-5 space-y-2">            
@@ -99,7 +100,13 @@ const labels = {
                     data-zoomable
                     data-caption={feat.media.caption || ''}
                     loading="lazy"
-                    class={`w-full h-full ${isMobile ? 'object-contain bg-slate-950' : 'object-cover'} cursor-zoom-in transition-transform duration-300 group-hover/img:scale-[1.02]`}
+                    class={`w-full h-full ${
+                      isMobile
+                        ? 'object-contain bg-slate-950'
+                        : feat.media.transparent
+                          ? 'object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.8)]'
+                          : 'object-cover'
+                    } cursor-zoom-in transition-transform duration-300 group-hover/img:scale-[1.03]`}
                   />
                   <span class="pointer-events-none absolute bottom-2.5 right-2.5 px-2 py-1 rounded-lg bg-slate-950/80 border border-white/15 text-[10px] font-mono text-slate-200 opacity-0 group-hover/img:opacity-100 transition-opacity duration-200 backdrop-blur-md">
                     ⤢ Zoom
@@ -180,7 +187,7 @@ const labels = {
           {feat.processMedia && (
             <div class="process-extra-media hidden space-y-2">
               <div class={`group/img relative overflow-hidden bg-slate-900 border border-slate-800/90 ${
-                isMobile
+                (feat.processMedia.aspect === 'portrait')
                   ? 'aspect-[9/16] max-w-[240px] sm:max-w-[260px] mx-auto rounded-[1.8rem] border-2 border-slate-700/80 shadow-2xl'
                   : 'aspect-video w-full rounded-2xl'
               }`}>
@@ -191,7 +198,7 @@ const labels = {
                     muted
                     loop
                     playsinline
-                    class={`w-full h-full ${isMobile ? 'object-contain bg-slate-950' : 'object-cover'}`}
+                    class={`w-full h-full ${(feat.processMedia.aspect === 'portrait') ? 'object-contain bg-slate-950' : 'object-cover'}`}
                   />
                 ) : feat.processMedia.type === 'placeholder' || !feat.processMedia.src ? (
                   <div class="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-slate-950 bg-[radial-gradient(rgba(34,211,238,0.12)_1px,transparent_1px)] [background-size:16px_16px]">
@@ -210,7 +217,7 @@ const labels = {
                       data-zoomable
                       data-caption={feat.processMedia.caption || ''}
                       loading="lazy"
-                      class={`w-full h-full ${isMobile ? 'object-contain bg-slate-950' : 'object-cover'} cursor-zoom-in transition-transform duration-300 group-hover/img:scale-[1.02]`}
+                      class={`w-full h-full ${(feat.processMedia.aspect === 'portrait') ? 'object-contain bg-slate-950' : 'object-cover'} cursor-zoom-in transition-transform duration-300 group-hover/img:scale-[1.02]`}
                     />
                     <span class="pointer-events-none absolute bottom-2.5 right-2.5 px-2 py-1 rounded-lg bg-slate-950/80 border border-white/15 text-[10px] font-mono text-slate-200 opacity-0 group-hover/img:opacity-100 transition-opacity duration-200 backdrop-blur-md">
                       ⤢ Zoom
