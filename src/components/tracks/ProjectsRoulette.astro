@@ -16,7 +16,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
 ---
 
 <!-- Palcoscenico Roulette con Sidebar Ancorata al Bordo Esterno Sinistro -->
-<div class="relative w-full py-6 sm:py-10 flex items-center justify-center select-none overflow-visible" id="roulette-stage">
+<div class="relative w-full py-6 sm:py-10 flex items-center justify-center select-none overflow-visible transition-[padding] duration-500 ease-out" id="roulette-stage">
   
   <!-- ==========================================================================
        1. SIDEBAR FISSA AL BORDO ESTREMO SINISTRO DEL BROWSER
@@ -36,7 +36,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
   <!-- Pannello Sidebar Allargato (Banner 16:9 più grandi e leggibilità totale dei titoli) -->
 <aside 
   id="projects-sidebar"
-  class="fixed inset-y-0 left-0 z-40 w-80 sm:w-100 h-dvh overflow-hidden p-0 rounded-r-3xl bg-slate-950/80 border-y border-r border-white/15 backdrop-blur-2xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.85),inset_0_1px_0_0_rgba(255,255,255,0.1)] flex flex-col transition-transform duration-500 ease-out -translate-x-full">
+  class="fixed inset-y-0 left-0 z-40 w-80 h-dvh overflow-hidden p-0 rounded-r-3xl bg-slate-950/80 border-y border-r border-white/15 backdrop-blur-2xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.85),inset_0_1px_0_0_rgba(255,255,255,0.1)] flex flex-col transition-transform duration-500 ease-out -translate-x-full">
 
   <div class="flex-1 min-h-0 flex flex-col gap-1">
     {projects.map((proj, idx) => (
@@ -148,7 +148,18 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
     const nextBtn = document.getElementById('roulette-next-btn');
 
     let userManuallyClosed = false; 
-    const SIDEBAR_BTN_OFFSET = ['translate-x-80', 'sm:translate-x-100'];
+    
+    const SIDEBAR_BTN_OFFSET = ['translate-x-80'];
+
+    function syncStagePadding(isOpen: boolean) {
+      if (!stage) return;
+      if (isOpen && window.innerWidth >= 1280) {
+        const neededShift = Math.max(0, Math.round(336 - stage.getBoundingClientRect().left));
+        stage.style.paddingLeft = neededShift > 0 ? `${neededShift}px` : '';
+      } else {
+        stage.style.paddingLeft = '';
+      }
+    }
 
     function setSidebarOpen(isOpen: boolean, isManual = false) {
       if (!sidebar) return;
@@ -158,13 +169,21 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
         overlay?.classList.remove('opacity-0', 'pointer-events-none');
         toggleBtn?.classList.add(...SIDEBAR_BTN_OFFSET);
         if (isManual) userManuallyClosed = false;
+        syncStagePadding(true);
       } else {
         sidebar.classList.add('-translate-x-full');
         overlay?.classList.add('opacity-0', 'pointer-events-none');
         toggleBtn?.classList.remove(...SIDEBAR_BTN_OFFSET);
         if (isManual) userManuallyClosed = true;
+        syncStagePadding(false);
       }
     }
+
+    window.addEventListener('resize', () => {
+      const isOpen = sidebar ? !sidebar.classList.contains('-translate-x-full') : false;
+      syncStagePadding(isOpen);
+    });
+
     // 1. OSSERVATORE PROGETTI: Apertura quando la sezione è inquadrata, chiusura se risali nella Hero
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
