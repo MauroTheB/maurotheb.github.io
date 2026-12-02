@@ -449,7 +449,7 @@ export const PORTFOLIO_IT = {
       authors: "Mauro Brochier (Relatrice: Prof.ssa Laura Ripamonti)",
       teamRoles: "Ricercatore Unico, Technical Game Designer, Systems Programmer",
       tags: ["Dynamic Difficulty Adjustment", "System Design", "Telemetria Giocatore", "Combat Design", "Technical Art (MRT)", "Unity"],
-      gameplayId: "https://www.youtube.com/watch?v=yCxeOZm4RtE",
+      gameplayId: "yCxeOZm4RtE",
       designFeatures: [
         {
           id: "dda-architecture",
