@@ -108,7 +108,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
         <div 
           data-roulette-item={proj.id}
           data-index={idx}
-          class="roulette-slot-wrapper absolute w-full max-w-[340px] sm:max-w-[420px] lg:max-w-[480px] transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] will-change-transform"
+          class="roulette-slot-wrapper absolute w-full max-w-[340px] sm:max-w-[420px] lg:max-w-[480px] transition-[transform,opacity] duration-500 md:duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] will-change-transform"
         >
           <ProjectCard 
             proj={proj} 

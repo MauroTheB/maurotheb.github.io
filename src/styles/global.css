@@ -347,3 +347,42 @@ a,
   border-top: 1px solid rgba(255, 255, 255, 0.18) !important;
   box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
 }
+
+/* ==========================================================================
+   OTTIMIZZAZIONE GPU MOBILE: STOP BLUR PESANTI & BOX-SHADOW ANIMATI
+   ========================================================================== */
+@media (max-width: 767px), (pointer: coarse) {
+  /* 1. Ferma l'animazione infinita di box-shadow su tutte e 6 le card */
+  #projects-cards-container article {
+    animation: none !important;
+    will-change: auto !important;
+    transition: transform 0.22s ease-out !important;
+    border-color: rgba(56, 189, 248, 0.28);
+    box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.85);
+    background-color: rgba(15, 23, 42, 0.96) !important;
+  }
+
+  /* 2. Rimuove pseudo-elementi hover desktop e will-change superflui */
+  #projects-cards-container article::before,
+  #projects-cards-container article::after {
+    display: none !important;
+  }
+
+  #track-experience .bg-slate-900\/70,
+  #track-education > div > div,
+  #track-skills .grid > div {
+    will-change: auto !important;
+  }
+
+  /* 3. Disattiva backdrop-blur sulle card/pannelli grandi su mobile (zero stall GPU) */
+  #projects-cards-container article,
+  #projects-cards-container article > div,
+  #detail-card-container,
+  .breakdown-card,
+  #track-experience .bg-slate-900\/70,
+  #track-education > div > div,
+  #track-skills .grid > div {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
