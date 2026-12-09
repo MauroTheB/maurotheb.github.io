@@ -492,6 +492,15 @@ const fallbackCoverMap: Record<string, string> = {
       history.pushState(null, '', `#${clickedProjId}`);
     }
 
+    if (window.innerWidth < 768 && clickedProjId) {
+     openProjectInstantly(clickedProjId);
+     requestAnimationFrame(() => {
+       projectDetail?.scrollIntoView({ behavior: 'instant' as ScrollBehavior, block: 'start' });
+     });
+     isAnimating = false;
+     return;
+   }
+
       // Controlla se la pellicola d'oro è arrivata a fine corsa (>= 2.75s, corrispondente a --gold-rise-duration)
       const isGoldFullyCharged = hoverStartTime > 0 && (performance.now() - hoverStartTime >= 2750);
 
@@ -583,6 +592,16 @@ const fallbackCoverMap: Record<string, string> = {
     }
     if (detailBgVideo) {
       detailBgVideo.pause();
+    }
+
+    if (window.innerWidth < 768) {
+      if (projectDetail) projectDetail.classList.add('hidden');
+      if (projectsGrid) projectsGrid.classList.remove('hidden');
+      projectCards.forEach((card) => card.classList.remove('disintegrate', 'shattered-instant-reset'));
+      if (detailBgVideo) detailBgVideo.src = '';
+      isAnimating = false;
+      document.getElementById('roulette-stage')?.scrollIntoView({ behavior: 'instant' as ScrollBehavior, block: 'center' });
+      return;
     }
 
     detailBodyContent?.classList.add('blur-md', 'opacity-0');

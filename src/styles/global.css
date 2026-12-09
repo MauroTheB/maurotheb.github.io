@@ -6,6 +6,15 @@ body {
   touch-action: manipulation;
 }
 
+button,
+a,
+summary,
+[role="button"],
+.interactive-card {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
 /* 1. Cursore a manina su tutti gli elementi interattivi */
 button,
 a,
@@ -385,4 +394,22 @@ a,
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
   }
+
+  /* 4. Feedback tattile istantaneo a 75ms su tocco (usa "scale" CSS così non rompe translateX) */
+  button:active,
+  a:active,
+  summary:active,
+  [role="button"]:active,
+  .interactive-card:active {
+    scale: 0.965;
+    opacity: 0.88;
+    transition: scale 75ms ease-out, opacity 75ms ease-out !important;
+  }
+
+  /* 5. Niente filter:blur nelle transizioni tra tab di HudNav su mobile */
+  .track-exit,
+  .track-enter > * {
+    filter: none !important;
+  }
+
 }
