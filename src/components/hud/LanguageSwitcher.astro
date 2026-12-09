@@ -8,11 +8,11 @@ interface Props {
 const { currentLang = 'en' } = Astro.props;
 ---
 
-<aside class="fixed top-5 right-5 z-[60] data-current-lang={currentLang} flex items-center p-1 rounded-full bg-slate-900/90 border border-white/15 backdrop-blur-xl shadow-2xl">  
+<aside class="fixed top-3.5 right-3.5 md:top-5 md:right-5 z-[60] data-current-lang={currentLang} flex items-center p-1 rounded-full bg-slate-900/90 border border-white/15 backdrop-blur-xl shadow-2xl">  
   <a
     href="/"
     data-lang-switch="en"
-    class={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium transition-all duration-200 ${
+    class={`flex items-center gap-1 md:gap-1.5 px-2 md:px-3 py-1 rounded-full text-[11px] md:text-xs font-mono font-medium transition-all duration-200 ${
       currentLang === 'en'
         ? 'bg-violet-600 text-white shadow-md shadow-violet-600/30 font-bold'
         : 'text-slate-400 hover:text-white'
@@ -24,7 +24,7 @@ const { currentLang = 'en' } = Astro.props;
   <a
     href="/it/"
     data-lang-switch="it"
-    class={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium transition-all duration-200 ${
+    class={`flex items-center gap-1 md:gap-1.5 px-2 md:px-3 py-1 rounded-full text-[11px] md:text-xs font-mono font-medium transition-all duration-200 ${
       currentLang === 'it'
         ? 'bg-violet-600 text-white shadow-md shadow-violet-600/30 font-bold'
         : 'text-slate-400 hover:text-white'
@@ -36,7 +36,7 @@ const { currentLang = 'en' } = Astro.props;
   <a
     href="/fr/"
     data-lang-switch="fr"
-    class={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium transition-all duration-200 ${
+    class={`flex items-center gap-1 md:gap-1.5 px-2 md:px-3 py-1 rounded-full text-[11px] md:text-xs font-mono font-medium transition-all duration-200 ${
       currentLang === 'fr'
         ? 'bg-violet-600 text-white shadow-md shadow-violet-600/30 font-bold'
         : 'text-slate-400 hover:text-white'

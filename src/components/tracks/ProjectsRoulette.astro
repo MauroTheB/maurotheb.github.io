@@ -25,7 +25,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
 <button 
   id="mobile-sidebar-toggle"
   aria-label="Toggle Projects Menu"
-  class="fixed top-4 left-4 z-50 p-2.5 rounded-2xl bg-slate-900/95 border border-slate-700/80 hover:border-cyan-400 text-white backdrop-blur-xl shadow-2xl flex items-center justify-center cursor-pointer transition-all duration-500 ease-out translate-x-0"
+  class="hidden lg:flex fixed top-4 left-4 z-50 p-2.5 rounded-2xl bg-slate-900/95 border border-slate-700/80 hover:border-cyan-400 text-white backdrop-blur-xl shadow-2xl flex items-center justify-center cursor-pointer transition-all duration-500 ease-out translate-x-0"
 >
   <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
     <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -35,7 +35,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
   <!-- Pannello Sidebar Allargato (Banner 16:9 più grandi e leggibilità totale dei titoli) -->
 <aside 
   id="projects-sidebar"
-  class="fixed inset-y-0 left-0 z-40 w-80 h-dvh overflow-hidden p-0 rounded-r-3xl bg-slate-950/80 border-y border-r border-white/15 backdrop-blur-2xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.85),inset_0_1px_0_0_rgba(255,255,255,0.1)] flex flex-col transition-transform duration-500 ease-out -translate-x-full">
+  class="fixed inset-y-0 left-0 z-[70] lg:z-40 w-80 h-dvh overflow-hidden p-0 rounded-r-3xl bg-slate-950/80 border-y border-r border-white/15 backdrop-blur-2xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.85),inset_0_1px_0_0_rgba(255,255,255,0.1)] flex flex-col transition-transform duration-500 ease-out -translate-x-full">
 
   <div class="flex-1 min-h-0 flex flex-col gap-1">
     {projects.map((proj, idx) => (
@@ -62,13 +62,22 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
 </aside>
 
   <!-- Overlay scuro per chiudere la sidebar su mobile quando è aperta -->
-  <div id="sidebar-overlay" class="xl:hidden fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-30 opacity-0 pointer-events-none transition-opacity duration-300"></div>
+  <div id="sidebar-overlay" class="lg:hidden fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-[65] opacity-0 pointer-events-none transition-opacity duration-300"></div>
 
   <!-- ==========================================================================
        2. PALCOSCENICO CENTRALE DELLA ROULETTE (Torna a occupare il 100% dello spazio)
        ========================================================================== -->
   <div class="relative w-full flex flex-col items-center justify-center overflow-visible">
-    
+    <button
+      id="inline-sidebar-toggle"
+      type="button"
+      class="lg:hidden mb-4 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700/80 hover:border-cyan-400 text-xs font-mono font-bold text-slate-200 shadow-lg backdrop-blur-md cursor-pointer"
+    >
+      <svg class="w-4 h-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+      <span>{lang === 'it' ? `Indice Progetti (${projects.length})` : lang === 'fr' ? `Index Projets (${projects.length})` : `Project Index (${projects.length})`}</span>
+    </button>
     <!-- Frecce di Navigazione Fluttuanti (Sinistra / Destra) -->
     <button 
       id="roulette-prev-btn"
@@ -140,6 +149,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
     const items = stage.querySelectorAll<HTMLElement>('[data-roulette-item]');
     const sidebar = document.getElementById('projects-sidebar');
     const toggleBtn = document.getElementById('mobile-sidebar-toggle');
+    const inlineToggleBtn = document.getElementById('inline-sidebar-toggle');
     const overlay = document.getElementById('sidebar-overlay');
     const dots = stage.querySelectorAll<HTMLElement>('[data-roulette-dot]');
     const sidebarBtns = document.querySelectorAll<HTMLElement>('[data-sidebar-index]');
@@ -235,6 +245,11 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
       e.stopPropagation();
       const isClosed = sidebar?.classList.contains('-translate-x-full');
       setSidebarOpen(Boolean(isClosed), true);
+    });
+
+    inlineToggleBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setSidebarOpen(true, true);
     });
 
     overlay?.addEventListener('click', () => {
