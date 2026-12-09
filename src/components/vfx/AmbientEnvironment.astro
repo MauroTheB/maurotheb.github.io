@@ -4,34 +4,49 @@
 
 <!-- 1. Markup Parete e Contenitore Particelle -->
 <div id="parallax-wall" class="fixed inset-0 pointer-events-none z-0 wall-pattern will-change-transform"></div>
-<div id="dust-container" class="fixed inset-0 pointer-events-none z-0 overflow-hidden"></div>
+<div id="dust-container" class="hidden md:block fixed inset-0 pointer-events-none z-0 overflow-hidden"></div>
 
 <!-- 2. Logica Parallasse & Generatore Particelle VFX -->
 <script>
-  // Parallasse della parete rispetto al cursore del mouse
+  const isFinePointer = window.matchMedia('(pointer: fine)').matches;
+  const isDesktop = window.innerWidth >= 768;
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 1. Parallasse della parete: attiva solo con cursore reale (mouse) e on-demand
   const wall = document.getElementById('parallax-wall');
-  let targetX = 0, targetY = 0, currentX = 0, currentY = 0;
+  if (wall && isFinePointer && !prefersReducedMotion) {
+    let targetX = 0, targetY = 0, currentX = 0, currentY = 0;
+    let isParallaxRunning = false;
 
-  window.addEventListener('pointermove', (e) => {
-    const normX = (e.clientX / window.innerWidth - 0.5) * 2;
-    const normY = (e.clientY / window.innerHeight - 0.5) * 2;
-    targetX = normX * -14;
-    targetY = normY * -14;
-  });
+    function updateParallax() {
+      currentX += (targetX - currentX) * 0.05;
+      currentY += (targetY - currentY) * 0.05;
+      if (wall) {
+        wall.style.transform = `translate3d(${currentX}px, ${currentY}px, 0)`;
+      }
 
-  function updateParallax() {
-    currentX += (targetX - currentX) * 0.05;
-    currentY += (targetY - currentY) * 0.05;
-    if (wall) {
-      wall.style.transform = `translate3d(${currentX}px, ${currentY}px, 0)`;
+      if (Math.abs(targetX - currentX) > 0.05 || Math.abs(targetY - currentY) > 0.05) {
+        requestAnimationFrame(updateParallax);
+      } else {
+        isParallaxRunning = false;
+      }
     }
-    requestAnimationFrame(updateParallax);
-  }
-  updateParallax();
 
-  // Generatore di particelle volumetriche ambientali (Bokeh VFX)
+    window.addEventListener('pointermove', (e) => {
+      const normX = (e.clientX / window.innerWidth - 0.5) * 2;
+      const normY = (e.clientY / window.innerHeight - 0.5) * 2;
+      targetX = normX * -14;
+      targetY = normY * -14;
+      if (!isParallaxRunning) {
+        isParallaxRunning = true;
+        requestAnimationFrame(updateParallax);
+      }
+    }, { passive: true });
+  }
+
+  // 2. Particelle bokeh volumetriche: solo su desktop con GPU dedicata
   const dustContainer = document.getElementById('dust-container');
-  if (dustContainer) {
+  if (dustContainer && isFinePointer && isDesktop && !prefersReducedMotion) {
     const particleCount = 28;
     const palettes = [
       'radial-gradient(circle, rgba(196, 181, 253, 0.9) 0%, rgba(139, 92, 246, 0.3) 40%, transparent 75%)',
@@ -123,4 +138,14 @@
     mix-blend-mode: screen;
     will-change: transform, opacity, filter;
   }
+
+  @media (max-width: 767px), (pointer: coarse) {
+    #dust-container {
+      display: none !important;
+    }
+    #parallax-wall {
+      will-change: auto !important;
+    }
+  }
+
 </style>
