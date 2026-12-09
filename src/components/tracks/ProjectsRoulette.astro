@@ -16,8 +16,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
 ---
 
 <!-- Palcoscenico Roulette con Sidebar Ancorata al Bordo Esterno Sinistro -->
-<div class="relative w-full py-6 sm:py-10 flex items-center justify-center select-none overflow-visible transition-[padding] duration-500 ease-out" id="roulette-stage">
-  
+<div class="relative w-full py-6 sm:py-10 flex items-center justify-center select-none overflow-x-clip overflow-y-visible transition-[padding] duration-500 ease-out" id="roulette-stage">  
   <!-- ==========================================================================
        1. SIDEBAR FISSA AL BORDO ESTREMO SINISTRO DEL BROWSER
        ========================================================================== -->
@@ -194,7 +193,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
           const footerRect = document.querySelector('footer')?.getBoundingClientRect();
           const isFooterOnScreen = footerRect && footerRect.top < window.innerHeight;
           
-          if (!userManuallyClosed && !isFooterOnScreen) {
+          if (!userManuallyClosed && !isFooterOnScreen && window.innerWidth >= 1024) {
             setSidebarOpen(true);
           }
         } else if (entry.boundingClientRect.top > 80) {
@@ -221,7 +220,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
             // Se risali e il footer esce dallo schermo, se i progetti sono ancora visibili riapri
             const stageRect = stage.getBoundingClientRect();
             const isStageVisible = stageRect.top < window.innerHeight && stageRect.bottom > 0;
-            if (isStageVisible && !userManuallyClosed) {
+            if (isStageVisible && !userManuallyClosed && window.innerWidth >= 1024) {
               setSidebarOpen(true);
             }
           }

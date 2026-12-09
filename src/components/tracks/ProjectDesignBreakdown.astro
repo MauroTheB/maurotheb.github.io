@@ -57,7 +57,7 @@ const labels = {
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <!-- MEDIA (20s): sempre visibile -->
-            <div class="breakdown-primary-media lg:col-span-5 space-y-2">            
+            <div class="breakdown-primary-media min-w-0 lg:col-span-5 space-y-2">            
             <div class={`group/img relative ${
               isMobile
                 ? 'overflow-hidden bg-slate-900 aspect-[9/16] max-w-[240px] sm:max-w-[260px] mx-auto rounded-[1.8rem] border-2 border-slate-700/80 shadow-2xl'
@@ -123,7 +123,7 @@ const labels = {
           </div>
 
           <!-- TESTI (20s Header -> 1m Cosa/Perché -> 10m Processo) -->
-          <div class="breakdown-text-col lg:col-span-7 space-y-4">
+          <div class="breakdown-text-col min-w-0 lg:col-span-7 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 text-[11px] font-mono font-bold uppercase tracking-wider">
                 {feat.discipline}
@@ -206,7 +206,7 @@ const labels = {
             )}
           </div>
           {feat.processMedia && (
-            <div class="process-extra-media hidden space-y-2">
+            <div class="process-extra-media hidden min-w-0 space-y-2">
               <div class={`group/img relative overflow-hidden bg-slate-900 border border-slate-800/90 ${
                 (feat.processMedia.aspect === 'portrait')
                   ? 'aspect-[9/16] max-w-[240px] sm:max-w-[260px] mx-auto rounded-[1.8rem] border-2 border-slate-700/80 shadow-2xl'

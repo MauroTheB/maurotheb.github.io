@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+html,
+body {
+  overflow-x: clip;
+  touch-action: manipulation;
+}
+
 /* 1. Cursore a manina su tutti gli elementi interattivi */
 button,
 a,
