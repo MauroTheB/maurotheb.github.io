@@ -5,13 +5,13 @@
 <!-- 1. Canvas 2D per la pozza di sangue iper-definita (posizionato a z-0 dietro alla scheda) -->
 <canvas
     id="murder-blood-canvas"
-    class="fixed inset-0 pointer-events-none z-0 opacity-0 transition-opacity duration-700 select-none"
+    class="hidden xl:block fixed inset-0 pointer-events-none z-0 opacity-0 transition-opacity duration-700 select-none"
 ></canvas>
 
 <!-- 1.5 Canvas 2D IN PRIMO PIANO (z-40) per la fontanella di sangue visibile all'impatto -->
 <canvas
     id="murder-spurt-canvas"
-    class="fixed inset-0 pointer-events-none z-40 select-none"></canvas>
+    class="hidden xl:block fixed inset-0 pointer-events-none z-40 select-none"></canvas>
 
 <!-- 2. Palcoscenico delle armi nelle quinte laterali -->
 <div
@@ -138,6 +138,15 @@
 
         function resize() {
             if (!canvas || !ctx || !spurtCanvas || !spurtCtx) return;
+            
+            if (window.innerWidth < 1280) {
+                canvas.width = 0;
+                canvas.height = 0;
+                spurtCanvas.width = 0;
+                spurtCanvas.height = 0;
+                return;
+            }
+            
             const dpr = window.devicePixelRatio || 1;
             const w = window.innerWidth;
             const h = window.innerHeight;
@@ -726,6 +735,7 @@
         }
 
         window.addEventListener("murder:mystery:start", () => {
+            if (window.innerWidth < 1280) return;
             isActive = true;
             resize();
             spawnWeapons();

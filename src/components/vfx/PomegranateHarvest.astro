@@ -27,6 +27,8 @@ const { imageSrc = "/images/pomegranate.png" } = Astro.props;
     function spawnBatch() {
       stage.innerHTML = '';
 
+      if (window.innerWidth < 1280) return;
+
       // Calcola la posizione assoluta e la larghezza reale dello spazio laterale disponibile
         const detailCard = document.getElementById('detail-card-container');
         const cardRect = detailCard ? detailCard.getBoundingClientRect() : null;

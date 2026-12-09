@@ -4,7 +4,7 @@
 
 <canvas
   id="puppeteer-curse-canvas"
-  class="fixed inset-0 pointer-events-none z-20 opacity-0 transition-opacity duration-700 ease-out select-none"
+  class="hidden xl:block fixed inset-0 pointer-events-none z-20 opacity-0 transition-opacity duration-700 ease-out select-none"
 ></canvas>
 
 <script>
@@ -72,6 +72,11 @@
 
     function resize() {
       if (!canvas || !ctx) return;
+      if (window.innerWidth < 1280) {
+        canvas.width = 0;
+        canvas.height = 0;
+        return;
+      }
       const dpr = window.devicePixelRatio || 1;
       canvas.width = Math.round(window.innerWidth * dpr);
       canvas.height = Math.round(window.innerHeight * dpr);
@@ -994,6 +999,9 @@
     let clearTimer: number | undefined;
 
     window.addEventListener("puppeteer:curse:start", () => {
+      
+      if (window.innerWidth < 1280) return;
+
       // Annulla immediatamente qualsiasi timer di chiusura in corso
       if (clearTimer) clearTimeout(clearTimer);
 
