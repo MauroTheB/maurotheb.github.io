@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import MobileDesktopHint from '../components/hud/MobileDesktopHint.astro';
 
 interface Props {
   title?: string;
@@ -100,6 +101,7 @@ const socialImageURL = new URL(image, Astro.site || "https://maurotheb.github.io
       <!-- Contenuto dinamico delle pagine iniettato qui -->
       <slot />
     </div>
+    <MobileDesktopHint lang={lang} />
   </body>
 
   <!-- Tracker Visite Uniche Privacy-First -->

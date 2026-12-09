@@ -1,0 +1,163 @@
+---
+import type { Locale } from '../../data/portfolio';
+
+interface Props {
+  lang?: Locale;
+}
+
+const { lang = 'en' } = Astro.props;
+
+const copy = {
+  message:
+    lang === 'it'
+      ? 'Ottimizzato per Desktop (VFX interattivi e schemi estesi) · Vista mobile rapida attiva'
+      : lang === 'fr'
+        ? 'Pensé pour grand écran (VFX interactifs et schémas complets) · Vue mobile active'
+        : 'Built for widescreen VFX & full technical diagrams · Mobile quick-view active',
+  copyBtn:
+    lang === 'it'
+      ? 'Copia link PC'
+      : lang === 'fr'
+        ? 'Copier le lien PC'
+        : 'Save link for PC',
+  copiedBtn:
+    lang === 'it'
+      ? '✓ Link copiato!'
+      : lang === 'fr'
+        ? '✓ Lien copié !'
+        : '✓ Link copied!',
+  closeAria:
+    lang === 'it'
+      ? 'Chiudi avviso'
+      : lang === 'fr'
+        ? 'Fermer le message'
+        : 'Dismiss notice',
+};
+---
+
+<aside
+  id="mobile-desktop-hint"
+  role="status"
+  aria-live="polite"
+  data-copied-label={copy.copiedBtn}
+  class="md:hidden fixed bottom-3 inset-x-3 z-30 hidden opacity-0 translate-y-3 transition-all duration-300 ease-out"
+>
+  <div class="relative mx-auto max-w-md rounded-2xl bg-slate-900/95 border border-violet-400/35 backdrop-blur-xl px-3.5 py-3 shadow-[0_16px_40px_-8px_rgba(2,6,23,0.92),0_0_24px_-6px_rgba(139,92,246,0.35)]">
+    <div class="flex items-start gap-2.5">
+      <!-- Icona Monitor Sobria (Gain Frame, zero alert gialli/rossi) -->
+      <div class="mt-0.5 w-8 h-8 rounded-xl bg-violet-500/15 border border-violet-400/30 flex items-center justify-center text-cyan-300 shrink-0">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25A2.25 2.25 0 0 1 6 3h12a2.25 2.25 0 0 1 2.25 2.25v9A2.25 2.25 0 0 1 18 16.5H6a2.25 2.25 0 0 1-2.25-2.25v-9ZM8.25 21h7.5M12 16.5V21" />
+        </svg>
+      </div>
+
+      <!-- Testo + Bottone Utile -->
+      <div class="flex-1 min-w-0 space-y-2">
+        <p class="text-[11.5px] leading-snug font-mono text-slate-200 pr-5">
+          {copy.message}
+        </p>
+
+        <div class="flex items-center gap-2">
+          <button
+            id="mobile-hint-copy-btn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-violet-600/25 hover:bg-violet-600/40 border border-violet-400/40 text-[11px] font-mono font-bold text-violet-200 transition cursor-pointer"
+          >
+            <span>🔗</span>
+            <span id="mobile-hint-copy-label">{copy.copyBtn}</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Chiusura a 1 tap -->
+      <button
+        id="mobile-hint-close-btn"
+        type="button"
+        aria-label={copy.closeAria}
+        class="w-7 h-7 rounded-full hover:bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center text-sm shrink-0 transition cursor-pointer"
+      >
+        ✕
+      </button>
+    </div>
+  </div>
+</aside>
+
+<script>
+  function initMobileDesktopHint() {
+    const banner = document.getElementById('mobile-desktop-hint');
+    const closeBtn = document.getElementById('mobile-hint-close-btn');
+    const copyBtn = document.getElementById('mobile-hint-copy-btn');
+    const copyLabel = document.getElementById('mobile-hint-copy-label');
+
+    if (!banner) return;
+
+    const DISMISS_KEY = 'portfolio:mobile-hint-dismissed';
+    let isDismissed = false;
+    try {
+      isDismissed = sessionStorage.getItem(DISMISS_KEY) === 'true';
+    } catch {
+      isDismissed = false;
+    }
+
+    if (!isDismissed) {
+      banner.classList.remove('hidden');
+      setTimeout(() => {
+        banner.classList.remove('opacity-0', 'translate-y-3');
+        banner.classList.add('opacity-100', 'translate-y-0');
+      }, 450);
+    }
+
+    if (closeBtn && closeBtn.dataset.bound !== 'true') {
+      closeBtn.dataset.bound = 'true';
+      closeBtn.addEventListener('click', () => {
+        try {
+          sessionStorage.setItem(DISMISS_KEY, 'true');
+        } catch {}
+        banner.classList.add('opacity-0', 'translate-y-3');
+        banner.classList.remove('opacity-100', 'translate-y-0');
+        setTimeout(() => {
+          banner.classList.add('hidden');
+        }, 300);
+      });
+    }
+
+    if (copyBtn && copyLabel && copyBtn.dataset.bound !== 'true') {
+      copyBtn.dataset.bound = 'true';
+      const defaultText = copyLabel.textContent || '';
+      const copiedText = banner.getAttribute('data-copied-label') || '✓ Copied!';
+
+      copyBtn.addEventListener('click', async () => {
+        const urlToCopy = window.location.href;
+        let success = false;
+
+        try {
+          await navigator.clipboard.writeText(urlToCopy);
+          success = true;
+        } catch {
+          try {
+            const tmp = document.createElement('textarea');
+            tmp.value = urlToCopy;
+            tmp.style.position = 'fixed';
+            tmp.style.opacity = '0';
+            document.body.appendChild(tmp);
+            tmp.select();
+            success = document.execCommand('copy');
+            document.body.removeChild(tmp);
+          } catch {}
+        }
+
+        if (success) {
+          copyLabel.textContent = copiedText;
+          copyBtn.classList.add('border-emerald-400/60', 'text-emerald-300', 'bg-emerald-500/15');
+          setTimeout(() => {
+            copyLabel.textContent = defaultText;
+            copyBtn.classList.remove('border-emerald-400/60', 'text-emerald-300', 'bg-emerald-500/15');
+          }, 1800);
+        }
+      });
+    }
+  }
+
+  initMobileDesktopHint();
+  document.addEventListener('astro:page-load', initMobileDesktopHint);
+</script>
