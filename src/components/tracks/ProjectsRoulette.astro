@@ -82,7 +82,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
     <button 
       id="roulette-prev-btn"
       aria-label="Previous project"
-      class="absolute left-1 sm:left-4 z-20 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-slate-900/90 border border-slate-700/80 hover:border-cyan-400 text-slate-200 hover:text-cyan-300 backdrop-blur-xl shadow-2xl transition-all duration-300 flex items-center justify-center hover:scale-110 active:scale-95 group cursor-pointer"
+      class="absolute left-1 sm:left-4 z-20 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-slate-900/90 border border-slate-700/80 hover:border-cyan-400 text-slate-200 hover:text-cyan-300 backdrop-blur-xl shadow-2xl transition-all duration-300 hidden sm:flex items-center justify-center hover:scale-110 active:scale-95 group cursor-pointer"
     >
       <svg class="w-6 h-6 -translate-x-0.5 group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
         <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
@@ -92,7 +92,7 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
     <button 
       id="roulette-next-btn"
       aria-label="Next project"
-      class="absolute right-1 sm:right-4 z-20 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-slate-900/90 border border-slate-700/80 hover:border-cyan-400 text-slate-200 hover:text-cyan-300 backdrop-blur-xl shadow-2xl transition-all duration-300 flex items-center justify-center hover:scale-110 active:scale-95 group cursor-pointer"
+      class="absolute right-1 sm:right-4 z-20 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-slate-900/90 border border-slate-700/80 hover:border-cyan-400 text-slate-200 hover:text-cyan-300 backdrop-blur-xl shadow-2xl transition-all duration-300 hidden sm:flex items-center justify-center hover:scale-110 active:scale-95 group cursor-pointer"
     >
       <svg class="w-6 h-6 translate-x-0.5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
         <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -123,6 +123,9 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
 
     <!-- Indicatori in basso (Dots) -->
     <div class="mt-4 flex items-center gap-2 z-20" id="roulette-dots-bar">
+      <button id="roulette-mobile-prev" type="button" aria-label="Previous project" class="sm:hidden w-9 h-9 mr-1 rounded-xl bg-slate-900/90 border border-slate-700/80 text-slate-200 flex items-center justify-center cursor-pointer">
+       ‹
+      </button>
       {projects.map((proj, idx) => (
         <button 
           data-roulette-dot={idx}
@@ -132,6 +135,9 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
           }`}
         ></button>
       ))}
+      <button id="roulette-mobile-next" type="button" aria-label="Next project" class="sm:hidden w-9 h-9 ml-1 rounded-xl bg-slate-900/90 border border-slate-700/80 text-slate-200 flex items-center justify-center cursor-pointer">
+        ›
+      </button>
     </div>
   </div>
 
@@ -356,6 +362,9 @@ const getFallbackCover = (id: string) => fallbackCoverMap[id] || DEFAULT_FALLBAC
 
     prevBtn?.addEventListener('click', () => rotateTo(activeIndex - 1));
     nextBtn?.addEventListener('click', () => rotateTo(activeIndex + 1));
+
+    document.getElementById('roulette-mobile-prev')?.addEventListener('click', () => rotateTo(activeIndex - 1));
+    document.getElementById('roulette-mobile-next')?.addEventListener('click', () => rotateTo(activeIndex + 1));
 
     window.addEventListener('keydown', (e: KeyboardEvent) => {
       const isDetailOpen = document.getElementById('project-detail-view')?.classList.contains('hidden') === false;

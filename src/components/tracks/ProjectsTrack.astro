@@ -16,12 +16,12 @@ const { lang = 'en' } = Astro.props;
 const { projects: PROJECTS, ui: UI } = getPortfolio(lang);
 // Pannello di controllo dei margini interni del testo per ciascuna cornice tematica
 const textPaddingMap: Record<string, string> = {
-  puppeteer: 'pt-2 px-10',
-  pomegranade: 'pt-2 px-10',
-  'murder-mystery': 'pt-2 px-10',
-  'water-sim': 'pt-2 px-10',
-  'mazes-soul': 'pt-2 px-10',
-  'dda-thesis': 'pt-2 px-10',
+  puppeteer: 'pt-2 px-4 sm:px-10',
+  pomegranade: 'pt-2 px-4 sm:px-10',
+  'murder-mystery': 'pt-2 px-4 sm:px-10',
+  'water-sim': 'pt-2 px-4 sm:px-10',
+  'mazes-soul': 'pt-2 px-4 sm:px-10',
+  'dda-thesis': 'pt-2 px-4 sm:px-10',
 };
 
 const fallbackCoverMap: Record<string, string> = {
